@@ -1,0 +1,15 @@
+build/
+*.o
+*.so
+*.dylib
+lean4/.lake/
+__pycache__/
+*.pyc
+*.sage.py
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.toc
+.DS_Store

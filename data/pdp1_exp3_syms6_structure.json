@@ -1,0 +1,439 @@
+{
+  "experiment": "pdp1_exp3_syms6_structure",
+  "elapsed_sec": 124.203,
+  "field_main": "F_101",
+  "field_mu3_exact": "F_103 (yR_0=25, xR=0)",
+  "total_degree_verification": [
+    {
+      "curve": "j0_A0",
+      "A": 0,
+      "B": 7,
+      "res_degrees_5_lines": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "singular_gb_degrees_5_lines": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "exact_gb_res_matches": 5,
+      "exact_total_degree": 16
+    },
+    {
+      "curve": "gen_A3",
+      "A": 3,
+      "B": 7,
+      "res_degrees_5_lines": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "singular_gb_degrees_5_lines": [
+        16,
+        16,
+        16,
+        15,
+        16
+      ],
+      "exact_gb_res_matches": 4,
+      "exact_total_degree": 16
+    }
+  ],
+  "individual_degrees_e1_to_e5": {
+    "j0_A0": {
+      "e1": 16,
+      "e2": 16,
+      "e3": 16,
+      "e4": 16,
+      "e5": 16
+    },
+    "gen_A3": {
+      "e1": 16,
+      "e2": 16,
+      "e3": 16,
+      "e4": 16,
+      "e5": 16
+    }
+  },
+  "degree_in_xR": {
+    "j0_A0": 16,
+    "gen_A3": 16
+  },
+  "live_5pt_sum_asserts_passed": 5,
+  "slices_2d_fixed_R": {
+    "2D_e4_e5_at_e1=0": {
+      "j0_A0": {
+        "total_deg": 16,
+        "var_degs": [
+          16,
+          16
+        ],
+        "num_monomials": 151,
+        "dense_simplex_monoms": 153,
+        "density": 0.9869,
+        "singular_gb_asserted": true,
+        "time_sec": 0.058
+      },
+      "gen_A3": {
+        "total_deg": 16,
+        "var_degs": [
+          16,
+          16
+        ],
+        "num_monomials": 151,
+        "dense_simplex_monoms": 153,
+        "density": 0.9869,
+        "singular_gb_asserted": true,
+        "time_sec": 0.054
+      }
+    },
+    "2D_e4_e5_gen": {
+      "j0_A0": {
+        "total_deg": 16,
+        "var_degs": [
+          16,
+          16
+        ],
+        "num_monomials": 152,
+        "dense_simplex_monoms": 153,
+        "density": 0.9935,
+        "singular_gb_asserted": true,
+        "time_sec": 0.055
+      },
+      "gen_A3": {
+        "total_deg": 16,
+        "var_degs": [
+          16,
+          16
+        ],
+        "num_monomials": 151,
+        "dense_simplex_monoms": 153,
+        "density": 0.9869,
+        "singular_gb_asserted": true,
+        "time_sec": 0.054
+      }
+    },
+    "2D_e3_e5_at_e1=0": {
+      "j0_A0": {
+        "total_deg": 16,
+        "var_degs": [
+          16,
+          16
+        ],
+        "num_monomials": 153,
+        "dense_simplex_monoms": 153,
+        "density": 1.0,
+        "singular_gb_asserted": false,
+        "time_sec": 0.048
+      },
+      "gen_A3": {
+        "total_deg": 16,
+        "var_degs": [
+          16,
+          16
+        ],
+        "num_monomials": 152,
+        "dense_simplex_monoms": 153,
+        "density": 0.9935,
+        "singular_gb_asserted": false,
+        "time_sec": 0.043
+      }
+    },
+    "2D_e1_e2_gen": {
+      "j0_A0": {
+        "total_deg": 16,
+        "var_degs": [
+          16,
+          16
+        ],
+        "num_monomials": 153,
+        "dense_simplex_monoms": 153,
+        "density": 1.0,
+        "singular_gb_asserted": false,
+        "time_sec": 0.72
+      },
+      "gen_A3": {
+        "total_deg": 16,
+        "var_degs": [
+          16,
+          16
+        ],
+        "num_monomials": 153,
+        "dense_simplex_monoms": 153,
+        "density": 1.0,
+        "singular_gb_asserted": false,
+        "time_sec": 0.702
+      }
+    },
+    "2D_e1_e5_gen": {
+      "j0_A0": {
+        "total_deg": 16,
+        "var_degs": [
+          16,
+          16
+        ],
+        "num_monomials": 150,
+        "dense_simplex_monoms": 153,
+        "density": 0.9804,
+        "singular_gb_asserted": false,
+        "time_sec": 0.314
+      },
+      "gen_A3": {
+        "total_deg": 16,
+        "var_degs": [
+          16,
+          16
+        ],
+        "num_monomials": 153,
+        "dense_simplex_monoms": 153,
+        "density": 1.0,
+        "singular_gb_asserted": false,
+        "time_sec": 0.341
+      }
+    }
+  },
+  "slice_3d_e3_e4_e5_fixed_R": {
+    "j0_A0": {
+      "total_deg": 16,
+      "var_degs_e3_e4_e5": [
+        16,
+        16,
+        16
+      ],
+      "num_monomials": 960,
+      "dense_simplex_monoms": 969,
+      "density": 0.9907,
+      "time_sec": 2.925
+    },
+    "gen_A3": {
+      "total_deg": 16,
+      "var_degs_e3_e4_e5": [
+        16,
+        16,
+        16
+      ],
+      "num_monomials": 959,
+      "dense_simplex_monoms": 969,
+      "density": 0.9897,
+      "time_sec": 2.89
+    }
+  },
+  "mu3_sparsity_A0_vs_Aneq0": {
+    "3D_e3_e4_e5_at_xR0": {
+      "j0_A0": {
+        "total_deg": 16,
+        "var_degs": [
+          13,
+          14,
+          16
+        ],
+        "num_monomials": 253,
+        "mod3_weight_class_counts": [
+          0,
+          0,
+          253
+        ],
+        "num_active_mod3_classes": 1,
+        "newton_polytope_dim": 3,
+        "newton_polytope_vertices": 9,
+        "newton_polytope_vol": "556"
+      },
+      "gen_A3": {
+        "total_deg": 16,
+        "var_degs": [
+          16,
+          14,
+          16
+        ],
+        "num_monomials": 861,
+        "mod3_weight_class_counts": [
+          290,
+          282,
+          289
+        ],
+        "num_active_mod3_classes": 3,
+        "newton_polytope_dim": 3,
+        "newton_polytope_vertices": 8,
+        "newton_polytope_vol": "1910/3"
+      },
+      "monomial_ratio_j0_over_gen": 0.2938,
+      "sparsity_reduction_factor": 3.403
+    },
+    "3D_e1_e2_e5_at_xR0": {
+      "j0_A0": {
+        "total_deg": 16,
+        "var_degs": [
+          13,
+          13,
+          16
+        ],
+        "num_monomials": 286,
+        "mod3_weight_class_counts": [
+          0,
+          0,
+          286
+        ],
+        "num_active_mod3_classes": 1,
+        "newton_polytope_dim": 3,
+        "newton_polytope_vertices": 14,
+        "newton_polytope_vol": "615"
+      },
+      "gen_A3": {
+        "total_deg": 16,
+        "var_degs": [
+          16,
+          13,
+          16
+        ],
+        "num_monomials": 888,
+        "mod3_weight_class_counts": [
+          291,
+          296,
+          301
+        ],
+        "num_active_mod3_classes": 3,
+        "newton_polytope_dim": 3,
+        "newton_polytope_vertices": 11,
+        "newton_polytope_vol": "3913/6"
+      },
+      "monomial_ratio_j0_over_gen": 0.3221,
+      "sparsity_reduction_factor": 3.105
+    },
+    "3D_e2_e4_e5_at_xR0": {
+      "j0_A0": {
+        "total_deg": 16,
+        "var_degs": [
+          13,
+          14,
+          16
+        ],
+        "num_monomials": 280,
+        "mod3_weight_class_counts": [
+          0,
+          0,
+          280
+        ],
+        "num_active_mod3_classes": 1,
+        "newton_polytope_dim": 3,
+        "newton_polytope_vertices": 13,
+        "newton_polytope_vol": "1243/2"
+      },
+      "gen_A3": {
+        "total_deg": 16,
+        "var_degs": [
+          13,
+          14,
+          16
+        ],
+        "num_monomials": 863,
+        "mod3_weight_class_counts": [
+          286,
+          281,
+          296
+        ],
+        "num_active_mod3_classes": 3,
+        "newton_polytope_dim": 3,
+        "newton_polytope_vertices": 12,
+        "newton_polytope_vol": "3851/6"
+      },
+      "monomial_ratio_j0_over_gen": 0.3244,
+      "sparsity_reduction_factor": 3.082
+    },
+    "2D_e4_e5_at_xR0_e3=1": {
+      "j0_A0": {
+        "total_deg": 16,
+        "var_degs": [
+          14,
+          16
+        ],
+        "num_monomials": 43,
+        "mod3_weight_class_counts": [
+          0,
+          0,
+          43
+        ],
+        "num_active_mod3_classes": 1,
+        "newton_polytope_dim": 2,
+        "newton_polytope_vertices": 4,
+        "newton_polytope_vol": "108"
+      },
+      "gen_A3": {
+        "total_deg": 16,
+        "var_degs": [
+          14,
+          16
+        ],
+        "num_monomials": 129,
+        "mod3_weight_class_counts": [
+          43,
+          42,
+          44
+        ],
+        "num_active_mod3_classes": 3,
+        "newton_polytope_dim": 2,
+        "newton_polytope_vertices": 3,
+        "newton_polytope_vol": "112"
+      },
+      "monomial_ratio_j0_over_gen": 0.3333,
+      "sparsity_reduction_factor": 3.0
+    },
+    "2D_e1_e2_at_xR0_e3=1": {
+      "j0_A0": {
+        "total_deg": 16,
+        "var_degs": [
+          11,
+          13
+        ],
+        "num_monomials": 39,
+        "mod3_weight_class_counts": [
+          0,
+          0,
+          39
+        ],
+        "num_active_mod3_classes": 1,
+        "newton_polytope_dim": 2,
+        "newton_polytope_vertices": 5,
+        "newton_polytope_vol": "90"
+      },
+      "gen_A3": {
+        "total_deg": 16,
+        "var_degs": [
+          16,
+          13
+        ],
+        "num_monomials": 140,
+        "mod3_weight_class_counts": [
+          45,
+          47,
+          48
+        ],
+        "num_active_mod3_classes": 3,
+        "newton_polytope_dim": 2,
+        "newton_polytope_vertices": 4,
+        "newton_polytope_vol": "119"
+      },
+      "monomial_ratio_j0_over_gen": 0.2786,
+      "sparsity_reduction_factor": 3.59
+    }
+  },
+  "summary_verdict": {
+    "exact_total_degree_SymS6": 16,
+    "exact_deg_xR_SymS6": 16,
+    "individual_degrees_j0": {
+      "e1": 16,
+      "e2": 16,
+      "e3": 16,
+      "e4": 16,
+      "e5": 16
+    },
+    "mu3_sparsity": "j=0 (A=0) μ_3-derece ağırlığı (w_3(e_j)=j mod 3, w_3(xR)=1) altında SymS_6'nın 3 mod-3 ağırlık sınıfından yalnızca 1'i aktiftir (monomların ~2/3'ü özdeş 0, ~3.0x seyrelme!). Ancak sabit genel xR != 0 seçildiğinde xR kuvvetleri mod-3 sınıflarını karıştırdığı için seyrelme ortadan kalkar; ve xR=0'da bile Newton politopu hacmi korunduğu için Coppersmith γ(6)=1/48 bariyeri kırılmaz."
+  }
+}

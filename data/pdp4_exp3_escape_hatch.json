@@ -1,0 +1,303 @@
+{
+  "experiment": "exp3_escape_hatch_specification",
+  "elapsed_seconds": 2.13,
+  "cross_checks_exp1_exp2": {
+    "exp1_cauchy_schwarz_and_chi2_asserts": 360,
+    "exp2_dual_orthogonality_asserts": 30,
+    "max_AP_GP_E_E_over_rand_Bge12": 1.0422,
+    "min_EAP_E_E_over_rand_Bge12": 4.1774,
+    "max_EAP_cov5_across_all_primes": 0.0391,
+    "min_AP_GP_cov5_at_p_1_3": 0.8803,
+    "max_dual_orthogonality_min_non_GLV": 1.0704,
+    "max_dual_orthogonality_min_GLV_mu3": 2.8769,
+    "EAP_LC_seq_over_B_all_primes": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "live_secp256k1_256bit_B36": {
+    "AP": {
+      "B": 36,
+      "Bx": 36,
+      "E_add": 14272,
+      "E_add_over_rand": 5.5837,
+      "E_mul": 3660,
+      "E_mul_over_rand": 1.4319,
+      "E_E": 2556,
+      "E_E_over_rand": 1.0,
+      "k2": {
+        "support_size": 666,
+        "E_k": 2556,
+        "cs_lower_bound": 657.1268,
+        "tightness_ratio": 1.0135,
+        "max_unordered_possible": 666,
+        "collapse_factor_vs_max": 1.0
+      },
+      "k3": {
+        "support_size": 8436,
+        "E_k": 268416,
+        "cs_lower_bound": 8109.7339,
+        "tightness_ratio": 1.0402,
+        "max_unordered_possible": 8436,
+        "collapse_factor_vs_max": 1.0
+      }
+    },
+    "GP": {
+      "B": 36,
+      "Bx": 36,
+      "E_add": 2556,
+      "E_add_over_rand": 1.0,
+      "E_mul": 18576,
+      "E_mul_over_rand": 7.2676,
+      "E_E": 2556,
+      "E_E_over_rand": 1.0,
+      "k2": {
+        "support_size": 666,
+        "E_k": 2556,
+        "cs_lower_bound": 657.1268,
+        "tightness_ratio": 1.0135,
+        "max_unordered_possible": 666,
+        "collapse_factor_vs_max": 1.0
+      },
+      "k3": {
+        "support_size": 8436,
+        "E_k": 268416,
+        "cs_lower_bound": 8109.7339,
+        "tightness_ratio": 1.0402,
+        "max_unordered_possible": 8436,
+        "collapse_factor_vs_max": 1.0
+      }
+    },
+    "MU6": {
+      "B": 36,
+      "Bx": 18,
+      "E_add": 642,
+      "E_add_over_rand": 1.019,
+      "E_mul": 1782,
+      "E_mul_over_rand": 2.8286,
+      "E_E": 3780,
+      "E_E_over_rand": 1.4789,
+      "k2": {
+        "support_size": 649,
+        "E_k": 3780,
+        "cs_lower_bound": 444.3429,
+        "tightness_ratio": 1.4606,
+        "max_unordered_possible": 666,
+        "collapse_factor_vs_max": 1.0262
+      },
+      "k3": {
+        "support_size": 7237,
+        "E_k": 687240,
+        "cs_lower_bound": 3167.4267,
+        "tightness_ratio": 2.2848,
+        "max_unordered_possible": 8436,
+        "collapse_factor_vs_max": 1.1657
+      }
+    },
+    "EAP": {
+      "B": 36,
+      "Bx": 36,
+      "E_add": 2556,
+      "E_add_over_rand": 1.0,
+      "E_mul": 2556,
+      "E_mul_over_rand": 1.0,
+      "E_E": 31116,
+      "E_E_over_rand": 12.1737,
+      "k2": {
+        "support_size": 71,
+        "E_k": 31116,
+        "cs_lower_bound": 53.9792,
+        "tightness_ratio": 1.3153,
+        "max_unordered_possible": 666,
+        "collapse_factor_vs_max": 9.3803
+      },
+      "k3": {
+        "support_size": 106,
+        "E_k": 33268068,
+        "cs_lower_bound": 65.4316,
+        "tightness_ratio": 1.62,
+        "max_unordered_possible": 8436,
+        "collapse_factor_vs_max": 79.5849
+      }
+    },
+    "GLV_BALL": {
+      "B": 36,
+      "Bx": 18,
+      "E_add": 630,
+      "E_add_over_rand": 1.0,
+      "E_mul": 1782,
+      "E_mul_over_rand": 2.8286,
+      "E_E": 20580,
+      "E_E_over_rand": 8.0516,
+      "k2": {
+        "support_size": 127,
+        "E_k": 20580,
+        "cs_lower_bound": 81.614,
+        "tightness_ratio": 1.5561,
+        "max_unordered_possible": 666,
+        "collapse_factor_vs_max": 5.2441
+      },
+      "k3": {
+        "support_size": 271,
+        "E_k": 18206910,
+        "cs_lower_bound": 119.558,
+        "tightness_ratio": 2.2667,
+        "max_unordered_possible": 8436,
+        "collapse_factor_vs_max": 31.1292
+      }
+    },
+    "RANDOM": {
+      "B": 36,
+      "Bx": 36,
+      "E_add": 2556,
+      "E_add_over_rand": 1.0,
+      "E_mul": 2556,
+      "E_mul_over_rand": 1.0,
+      "E_E": 2556,
+      "E_E_over_rand": 1.0,
+      "k2": {
+        "support_size": 666,
+        "E_k": 2556,
+        "cs_lower_bound": 657.1268,
+        "tightness_ratio": 1.0135,
+        "max_unordered_possible": 666,
+        "collapse_factor_vs_max": 1.0
+      },
+      "k3": {
+        "support_size": 8436,
+        "E_k": 268416,
+        "cs_lower_bound": 8109.7339,
+        "tightness_ratio": 1.0402,
+        "max_unordered_possible": 8436,
+        "collapse_factor_vs_max": 1.0
+      }
+    }
+  },
+  "secp256k1_escape_hatch_k2_to_k8": [
+    {
+      "k": 2,
+      "alpha_logp_B": 0.502,
+      "log2_B_balanced": 128.5,
+      "K1_log2_T_LA": 258.0,
+      "K1_LA_below_128bit": false,
+      "K3_max_log2_T_PDP_budget": -0.5,
+      "MITM_log2_T_PDP": 128.5,
+      "MITM_log2_T_rel_total": 257.0,
+      "MITM_gap_above_budget_bits": 129.0,
+      "Semaev_deg_per_var": 2,
+      "Semaev_Phi_log2_Bezout": 259.0,
+      "EAP_paradox_log2_p_cov": -126.5,
+      "EAP_paradox_log2_T_rel": 255.0,
+      "GLV_paradox_log2_T_rel": 254.0
+    },
+    {
+      "k": 3,
+      "alpha_logp_B": 0.3367,
+      "log2_B_balanced": 86.19,
+      "K1_log2_T_LA": 173.97,
+      "K1_LA_below_128bit": false,
+      "K3_max_log2_T_PDP_budget": 41.81,
+      "MITM_log2_T_PDP": 172.39,
+      "MITM_log2_T_rel_total": 258.58,
+      "MITM_gap_above_budget_bits": 130.58,
+      "Semaev_deg_per_var": 4,
+      "Semaev_Phi_log2_Bezout": 264.58,
+      "EAP_paradox_log2_p_cov": -168.22,
+      "EAP_paradox_log2_T_rel": 254.42,
+      "GLV_paradox_log2_T_rel": 252.83
+    },
+    {
+      "k": 4,
+      "alpha_logp_B": 0.2545,
+      "log2_B_balanced": 65.15,
+      "K1_log2_T_LA": 132.29,
+      "K1_LA_below_128bit": false,
+      "K3_max_log2_T_PDP_budget": 62.85,
+      "MITM_log2_T_PDP": 130.29,
+      "MITM_log2_T_rel_total": 195.44,
+      "MITM_gap_above_budget_bits": 67.44,
+      "Semaev_deg_per_var": 8,
+      "Semaev_Phi_log2_Bezout": 272.58,
+      "EAP_paradox_log2_p_cov": -188.85,
+      "EAP_paradox_log2_T_rel": 254.0,
+      "GLV_paradox_log2_T_rel": 252.0
+    },
+    {
+      "k": 5,
+      "alpha_logp_B": 0.2054,
+      "log2_B_balanced": 52.58,
+      "K1_log2_T_LA": 107.48,
+      "K1_LA_below_128bit": true,
+      "K3_max_log2_T_PDP_budget": 75.42,
+      "MITM_log2_T_PDP": 157.74,
+      "MITM_log2_T_rel_total": 210.33,
+      "MITM_gap_above_budget_bits": 82.33,
+      "Semaev_deg_per_var": 16,
+      "Semaev_Phi_log2_Bezout": 282.91,
+      "EAP_paradox_log2_p_cov": -201.1,
+      "EAP_paradox_log2_T_rel": 253.68,
+      "GLV_paradox_log2_T_rel": 251.36
+    },
+    {
+      "k": 6,
+      "alpha_logp_B": 0.1728,
+      "log2_B_balanced": 44.25,
+      "K1_log2_T_LA": 91.08,
+      "K1_LA_below_128bit": true,
+      "K3_max_log2_T_PDP_budget": 83.75,
+      "MITM_log2_T_PDP": 132.75,
+      "MITM_log2_T_rel_total": 176.99,
+      "MITM_gap_above_budget_bits": 48.99,
+      "Semaev_deg_per_var": 32,
+      "Semaev_Phi_log2_Bezout": 295.49,
+      "EAP_paradox_log2_p_cov": -209.17,
+      "EAP_paradox_log2_T_rel": 253.42,
+      "GLV_paradox_log2_T_rel": 250.83
+    },
+    {
+      "k": 7,
+      "alpha_logp_B": 0.1497,
+      "log2_B_balanced": 38.33,
+      "K1_log2_T_LA": 79.46,
+      "K1_LA_below_128bit": true,
+      "K3_max_log2_T_PDP_budget": 89.67,
+      "MITM_log2_T_PDP": 153.31,
+      "MITM_log2_T_rel_total": 191.64,
+      "MITM_gap_above_budget_bits": 63.64,
+      "Semaev_deg_per_var": 64,
+      "Semaev_Phi_log2_Bezout": 310.3,
+      "EAP_paradox_log2_p_cov": -214.86,
+      "EAP_paradox_log2_T_rel": 253.19,
+      "GLV_paradox_log2_T_rel": 250.39
+    },
+    {
+      "k": 8,
+      "alpha_logp_B": 0.1325,
+      "log2_B_balanced": 33.91,
+      "K1_log2_T_LA": 70.82,
+      "K1_LA_below_128bit": true,
+      "K3_max_log2_T_PDP_budget": 94.09,
+      "MITM_log2_T_PDP": 135.65,
+      "MITM_log2_T_rel_total": 169.56,
+      "MITM_gap_above_budget_bits": 41.56,
+      "Semaev_deg_per_var": 128,
+      "Semaev_Phi_log2_Bezout": 327.3,
+      "EAP_paradox_log2_p_cov": -219.09,
+      "EAP_paradox_log2_T_rel": 253.0,
+      "GLV_paradox_log2_T_rel": 250.0
+    }
+  ],
+  "theorem_specification": {
+    "theorem_name": "Asal Cisimde sqrt(p)-Kırılımı İçin Gerek ve Yeter Escape-Hatch Teoremi",
+    "conditions": {
+      "K1_SubQuarter_Size_LA_Barrier": "B = |F| = p^alpha ile alpha < 1/4 (dolayısıyla k >= 5; 256-bit secp256k1'de k <= 4 için seyrek Wiedemann lineer cebri tek başına >= 130.3 bit > 128 bit).",
+      "K2_Energy_Coverage_Paradox": "Cauchy-Schwarz: |kF| >= B^(2k) / E_k(F) ve p_cov = |kF|/n > B * T_PDP / p^(1/2). Yüksek eliptik enerji (E_E ~ B^3, EAP/GLV) kF'yi O(k^d B) boyutuna çökerterek p_cov ~ B/n yapar ve T_PDP = O(1) olsa dahi T_rel >= n/k^d ~ 2^251 bit ile sqrt(p)'yi kırmayı imkânsız kılar. Dolayısıyla F eliptik grupta düşük enerjili (E_E ~ 2B^2, quasi-random) OLMAK ZORUNDADIR.",
+      "K3_Sub_CubeRoot_PDP_Solver": "p_cov = Omega(1) dengesinde (B = (k! n)^(1/k), k >= 5), her hedef R için k-PDP çözüm maliyeti T_PDP(k, B) = o(p^(1/2) / B) = o(p^(1/2 - 1/k)) olmalıdır (secp256k1'de k=5: <75.4 bit, k=6: <83.7 bit). Genel kara-kutu MITM B^(ceil(k/2)) >= 132.7 bit (bütçenin +49 ila +82 bit üstünde) kalır.",
+      "K4_Dual_World_Bridge_Non_Orthogonality": "K2 (eliptik yayılım: E_E ~ 2B^2) ile K3 (hızlı PDP çözümü) birlikte, F_x'in asal cisim F_p'de derecesi d << B olan ve Semaev f_{k+1}(x_1,...,x_k,x_R)=0 ile o(p^(1/2-1/k)) sürede etkileşen bir cebirsel/kombinatoryal tarifini gerektirir. Ancak F_p'de Weil inişi için alt-cisim yoktur; Deney 1 & 2, AP/GP'nin E_E'de tam rastgeleliğe (E_E/rnd = 1.00) çöktüğünü, EAP/GLV/GAP_2D'nin ise F_p'de tam rastgeleliğe (Phi yoğunluğu ~100%, BM LC = 0.50*B, E_+/rnd = 1.00) çöktüğünü kanıtlar."
+    },
+    "kill_switch_verdict": "NEGATİF (KAPALI DUVAR): Bilinen tüm taban-cisim (AP, GP, MU6) ve eliptik-grup (EAP, GLV_BALL, GAP_2D) aileleri K1-K4'ten en az ikisini eşzamanlı ihlal eder. Asal cisimde sqrt(p)'yi kırmak için Çift-Dünya Ortogonalliğini aşan yeni bir cebirsel köprü (K4) zorunludur."
+  }
+}

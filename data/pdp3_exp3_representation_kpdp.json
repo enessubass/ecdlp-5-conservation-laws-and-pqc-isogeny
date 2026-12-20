@@ -1,0 +1,514 @@
+{
+  "experiment": "exp3_representation_technique_kpdp",
+  "elapsed_sec": 0.67,
+  "verdict": {
+    "E_Fp_prime_order_min_E_total": "inf_{k,alpha} E_total = 0.5000 (kesin alt sınır: E_total(k,alpha) >= 1/2 + alpha > 1/2; batch/multi-target dahil >= 1/2!)",
+    "homomorphic_group_min_E_total_at_alpha_min": "0.5000 + 1/k > 0.5000 (tek çözüm eşiği alpha=1/k'da homomorfik grupta bile e_PDP = 1/2!)",
+    "homomorphic_group_wagner_excess_solutions": "min_{r in 0..d-1} (1 + 2^{-r}) / (d - r + 1) [d=floor(log2 k)] -> k=16'da 3/8=0.3750, k=32'de 3/10=0.3000, k=64'te 1/4=0.2500 < 0.5000 (YALNIZCA mod-M bölüm grubu / yaklaşık homomorfizm varsa!)",
+    "why_E_Fp_blocks_wagner_hgj_bcj": [
+      "1) Asal mertebe n => 1 < M < n mertebeli ara bölüm grubu (quotient) YOK.",
+      "2) x(P+Q) rasyonel bölme içerir => LSB/aralık projeksiyonu tam rastgele (TVD ~ 0.04, 0 bit korelasyon).",
+      "3) Shoup (1997) indirgemesi: bilinen skalerli F={a_i G} tabanında tek (veya batch) k-PDP çözücüsü doğrudan ECDLP'yi çözer => T_PDP = Omega(sqrt(p)).",
+      "4) Sabit k, B=p^alpha >> k rejiminde imzalı +-Q BCJ iptali entropisi (ell*alpha) liste şişmesiyle (ell*alpha) birebir sadeleşir."
+    ]
+  },
+  "asymptotic_optimization_table": [
+    {
+      "k": 3,
+      "alpha_min": 0.33333,
+      "at_alpha_min_hom_e_pdp": 0.5,
+      "MITM_and_SS": {
+        "E_total": 1.0,
+        "alpha_opt": 0.33333,
+        "e_pdp": 0.66667
+      },
+      "E_Fp_generic_lower_bound": {
+        "E_total": 0.83333,
+        "alpha_opt": 0.33333,
+        "e_pdp": 0.5
+      },
+      "Homomorphic_HGJ_2layer": {
+        "E_total": 0.83333,
+        "alpha_opt": 0.33333,
+        "e_pdp": 0.5
+      },
+      "Homomorphic_HGJ_3layer": {
+        "E_total": 0.83333,
+        "alpha_opt": 0.33333,
+        "e_pdp": 0.5
+      },
+      "Homomorphic_Wagner_ktree": {
+        "E_total": 0.83333,
+        "alpha_opt": 0.33333,
+        "e_pdp": 0.5,
+        "depth_d": 1
+      }
+    },
+    {
+      "k": 4,
+      "alpha_min": 0.25,
+      "at_alpha_min_hom_e_pdp": 0.5,
+      "MITM_and_SS": {
+        "E_total": 0.75,
+        "alpha_opt": 0.25,
+        "e_pdp": 0.5
+      },
+      "E_Fp_generic_lower_bound": {
+        "E_total": 0.75,
+        "alpha_opt": 0.25,
+        "e_pdp": 0.5
+      },
+      "Homomorphic_HGJ_2layer": {
+        "E_total": 0.66667,
+        "alpha_opt": 0.33333,
+        "e_pdp": 0.33333
+      },
+      "Homomorphic_HGJ_3layer": {
+        "E_total": 0.66667,
+        "alpha_opt": 0.33333,
+        "e_pdp": 0.33333
+      },
+      "Homomorphic_Wagner_ktree": {
+        "E_total": 0.66667,
+        "alpha_opt": 0.33333,
+        "e_pdp": 0.33333,
+        "depth_d": 2
+      }
+    },
+    {
+      "k": 5,
+      "alpha_min": 0.2,
+      "at_alpha_min_hom_e_pdp": 0.5,
+      "MITM_and_SS": {
+        "E_total": 0.75,
+        "alpha_opt": 0.25,
+        "e_pdp": 0.5
+      },
+      "E_Fp_generic_lower_bound": {
+        "E_total": 0.7,
+        "alpha_opt": 0.2,
+        "e_pdp": 0.5
+      },
+      "Homomorphic_HGJ_2layer": {
+        "E_total": 0.6,
+        "alpha_opt": 0.26667,
+        "e_pdp": 0.33333
+      },
+      "Homomorphic_HGJ_3layer": {
+        "E_total": 0.6,
+        "alpha_opt": 0.26667,
+        "e_pdp": 0.33333
+      },
+      "Homomorphic_Wagner_ktree": {
+        "E_total": 0.6,
+        "alpha_opt": 0.26667,
+        "e_pdp": 0.33333,
+        "depth_d": 2
+      }
+    },
+    {
+      "k": 6,
+      "alpha_min": 0.16667,
+      "at_alpha_min_hom_e_pdp": 0.5,
+      "MITM_and_SS": {
+        "E_total": 0.66667,
+        "alpha_opt": 0.16667,
+        "e_pdp": 0.5
+      },
+      "E_Fp_generic_lower_bound": {
+        "E_total": 0.66667,
+        "alpha_opt": 0.16667,
+        "e_pdp": 0.5
+      },
+      "Homomorphic_HGJ_2layer": {
+        "E_total": 0.55556,
+        "alpha_opt": 0.22222,
+        "e_pdp": 0.33333
+      },
+      "Homomorphic_HGJ_3layer": {
+        "E_total": 0.55556,
+        "alpha_opt": 0.22222,
+        "e_pdp": 0.33333
+      },
+      "Homomorphic_Wagner_ktree": {
+        "E_total": 0.55556,
+        "alpha_opt": 0.22222,
+        "e_pdp": 0.33333,
+        "depth_d": 2
+      }
+    },
+    {
+      "k": 8,
+      "alpha_min": 0.125,
+      "at_alpha_min_hom_e_pdp": 0.5,
+      "MITM_and_SS": {
+        "E_total": 0.625,
+        "alpha_opt": 0.125,
+        "e_pdp": 0.5
+      },
+      "E_Fp_generic_lower_bound": {
+        "E_total": 0.625,
+        "alpha_opt": 0.125,
+        "e_pdp": 0.5
+      },
+      "Homomorphic_HGJ_2layer": {
+        "E_total": 0.5,
+        "alpha_opt": 0.16667,
+        "e_pdp": 0.33333
+      },
+      "Homomorphic_HGJ_3layer": {
+        "E_total": 0.5,
+        "alpha_opt": 0.1715,
+        "e_pdp": 0.3285
+      },
+      "Homomorphic_Wagner_ktree": {
+        "E_total": 0.5,
+        "alpha_opt": 0.1715,
+        "e_pdp": 0.3285,
+        "depth_d": 3
+      }
+    },
+    {
+      "k": 10,
+      "alpha_min": 0.1,
+      "at_alpha_min_hom_e_pdp": 0.5,
+      "MITM_and_SS": {
+        "E_total": 0.6,
+        "alpha_opt": 0.1,
+        "e_pdp": 0.5
+      },
+      "E_Fp_generic_lower_bound": {
+        "E_total": 0.6,
+        "alpha_opt": 0.1,
+        "e_pdp": 0.5
+      },
+      "Homomorphic_HGJ_2layer": {
+        "E_total": 0.46667,
+        "alpha_opt": 0.13333,
+        "e_pdp": 0.33333
+      },
+      "Homomorphic_HGJ_3layer": {
+        "E_total": 0.45,
+        "alpha_opt": 0.2,
+        "e_pdp": 0.25
+      },
+      "Homomorphic_Wagner_ktree": {
+        "E_total": 0.45,
+        "alpha_opt": 0.2,
+        "e_pdp": 0.25,
+        "depth_d": 3
+      }
+    },
+    {
+      "k": 12,
+      "alpha_min": 0.08333,
+      "at_alpha_min_hom_e_pdp": 0.5,
+      "MITM_and_SS": {
+        "E_total": 0.58333,
+        "alpha_opt": 0.08333,
+        "e_pdp": 0.5
+      },
+      "E_Fp_generic_lower_bound": {
+        "E_total": 0.58333,
+        "alpha_opt": 0.08333,
+        "e_pdp": 0.5
+      },
+      "Homomorphic_HGJ_2layer": {
+        "E_total": 0.44444,
+        "alpha_opt": 0.11111,
+        "e_pdp": 0.33333
+      },
+      "Homomorphic_HGJ_3layer": {
+        "E_total": 0.41667,
+        "alpha_opt": 0.16667,
+        "e_pdp": 0.25
+      },
+      "Homomorphic_Wagner_ktree": {
+        "E_total": 0.41667,
+        "alpha_opt": 0.16667,
+        "e_pdp": 0.25,
+        "depth_d": 3
+      }
+    },
+    {
+      "k": 16,
+      "alpha_min": 0.0625,
+      "at_alpha_min_hom_e_pdp": 0.5,
+      "MITM_and_SS": {
+        "E_total": 0.5625,
+        "alpha_opt": 0.0625,
+        "e_pdp": 0.5
+      },
+      "E_Fp_generic_lower_bound": {
+        "E_total": 0.5625,
+        "alpha_opt": 0.0625,
+        "e_pdp": 0.5
+      },
+      "Homomorphic_HGJ_2layer": {
+        "E_total": 0.41667,
+        "alpha_opt": 0.08333,
+        "e_pdp": 0.33333
+      },
+      "Homomorphic_HGJ_3layer": {
+        "E_total": 0.375,
+        "alpha_opt": 0.125,
+        "e_pdp": 0.25
+      },
+      "Homomorphic_Wagner_ktree": {
+        "E_total": 0.375,
+        "alpha_opt": 0.125,
+        "e_pdp": 0.25,
+        "depth_d": 4
+      }
+    },
+    {
+      "k": 32,
+      "alpha_min": 0.03125,
+      "at_alpha_min_hom_e_pdp": 0.5,
+      "MITM_and_SS": {
+        "E_total": 0.53125,
+        "alpha_opt": 0.03125,
+        "e_pdp": 0.5
+      },
+      "E_Fp_generic_lower_bound": {
+        "E_total": 0.53125,
+        "alpha_opt": 0.03125,
+        "e_pdp": 0.5
+      },
+      "Homomorphic_HGJ_2layer": {
+        "E_total": 0.375,
+        "alpha_opt": 0.04167,
+        "e_pdp": 0.33333
+      },
+      "Homomorphic_HGJ_3layer": {
+        "E_total": 0.3125,
+        "alpha_opt": 0.0625,
+        "e_pdp": 0.25
+      },
+      "Homomorphic_Wagner_ktree": {
+        "E_total": 0.3,
+        "alpha_opt": 0.1,
+        "e_pdp": 0.2,
+        "depth_d": 5
+      }
+    },
+    {
+      "k": 64,
+      "alpha_min": 0.01562,
+      "at_alpha_min_hom_e_pdp": 0.5,
+      "MITM_and_SS": {
+        "E_total": 0.51562,
+        "alpha_opt": 0.01562,
+        "e_pdp": 0.5
+      },
+      "E_Fp_generic_lower_bound": {
+        "E_total": 0.51562,
+        "alpha_opt": 0.01562,
+        "e_pdp": 0.5
+      },
+      "Homomorphic_HGJ_2layer": {
+        "E_total": 0.35417,
+        "alpha_opt": 0.02083,
+        "e_pdp": 0.33333
+      },
+      "Homomorphic_HGJ_3layer": {
+        "E_total": 0.28125,
+        "alpha_opt": 0.03125,
+        "e_pdp": 0.25
+      },
+      "Homomorphic_Wagner_ktree": {
+        "E_total": 0.25,
+        "alpha_opt": 0.0505,
+        "e_pdp": 0.1995,
+        "depth_d": 6
+      }
+    }
+  ],
+  "finite_256bit_table": [
+    {
+      "k": 3,
+      "alpha_min_256bit": 0.3367,
+      "B_bits": 86.19,
+      "rep_bits_C_k_k2": 1.58,
+      "rep_exp_over_256": 0.00619,
+      "homomorphic_HGJ2_e_pdp_256bit": 0.3367,
+      "homomorphic_HGJ2_E_total_256bit": 0.6734,
+      "elliptic_Fp_generic_E_total_lb": 0.8367
+    },
+    {
+      "k": 4,
+      "alpha_min_256bit": 0.25448,
+      "B_bits": 65.15,
+      "rep_bits_C_k_k2": 2.58,
+      "rep_exp_over_256": 0.0101,
+      "homomorphic_HGJ2_e_pdp_256bit": 0.49886,
+      "homomorphic_HGJ2_E_total_256bit": 0.75333,
+      "elliptic_Fp_generic_E_total_lb": 0.75448
+    },
+    {
+      "k": 5,
+      "alpha_min_256bit": 0.2054,
+      "B_bits": 52.58,
+      "rep_bits_C_k_k2": 3.32,
+      "rep_exp_over_256": 0.01298,
+      "homomorphic_HGJ2_e_pdp_256bit": 0.39782,
+      "homomorphic_HGJ2_E_total_256bit": 0.60321,
+      "elliptic_Fp_generic_E_total_lb": 0.7054
+    },
+    {
+      "k": 6,
+      "alpha_min_256bit": 0.17285,
+      "B_bits": 44.25,
+      "rep_bits_C_k_k2": 4.32,
+      "rep_exp_over_256": 0.01688,
+      "homomorphic_HGJ2_e_pdp_256bit": 0.49156,
+      "homomorphic_HGJ2_E_total_256bit": 0.6644,
+      "elliptic_Fp_generic_E_total_lb": 0.67285
+    },
+    {
+      "k": 8,
+      "alpha_min_256bit": 0.13247,
+      "B_bits": 33.91,
+      "rep_bits_C_k_k2": 6.13,
+      "rep_exp_over_256": 0.02394,
+      "homomorphic_HGJ2_e_pdp_256bit": 0.49813,
+      "homomorphic_HGJ2_E_total_256bit": 0.6306,
+      "elliptic_Fp_generic_E_total_lb": 0.63247
+    },
+    {
+      "k": 10,
+      "alpha_min_256bit": 0.10851,
+      "B_bits": 27.78,
+      "rep_bits_C_k_k2": 7.98,
+      "rep_exp_over_256": 0.03116,
+      "homomorphic_HGJ2_e_pdp_256bit": 0.48442,
+      "homomorphic_HGJ2_E_total_256bit": 0.59293,
+      "elliptic_Fp_generic_E_total_lb": 0.60851
+    },
+    {
+      "k": 12,
+      "alpha_min_256bit": 0.09272,
+      "B_bits": 23.74,
+      "rep_bits_C_k_k2": 9.85,
+      "rep_exp_over_256": 0.03848,
+      "homomorphic_HGJ2_e_pdp_256bit": 0.49764,
+      "homomorphic_HGJ2_E_total_256bit": 0.59036,
+      "elliptic_Fp_generic_E_total_lb": 0.59272
+    },
+    {
+      "k": 16,
+      "alpha_min_256bit": 0.0733,
+      "B_bits": 18.77,
+      "rep_bits_C_k_k2": 13.65,
+      "rep_exp_over_256": 0.05333,
+      "homomorphic_HGJ2_e_pdp_256bit": 0.49728,
+      "homomorphic_HGJ2_E_total_256bit": 0.57058,
+      "elliptic_Fp_generic_E_total_lb": 0.5733
+    },
+    {
+      "k": 32,
+      "alpha_min_256bit": 0.04564,
+      "B_bits": 11.68,
+      "rep_bits_C_k_k2": 29.16,
+      "rep_exp_over_256": 0.11392,
+      "homomorphic_HGJ2_e_pdp_256bit": 0.4967,
+      "homomorphic_HGJ2_E_total_256bit": 0.54234,
+      "elliptic_Fp_generic_E_total_lb": 0.54564
+    },
+    {
+      "k": 64,
+      "alpha_min_256bit": 0.03413,
+      "B_bits": 8.74,
+      "rep_bits_C_k_k2": 60.67,
+      "rep_exp_over_256": 0.23699,
+      "homomorphic_HGJ2_e_pdp_256bit": 0.50624,
+      "homomorphic_HGJ2_E_total_256bit": 0.54037,
+      "elliptic_Fp_generic_E_total_lb": 0.53413
+    }
+  ],
+  "live_sim_1_wagner_vs_E7": {
+    "homomorphic_Z_2_27_Wagner_4SUM": {
+      "N": 134217728,
+      "sqrt_N": 11585,
+      "B": 1024,
+      "filter_M": 1024,
+      "L12_size": 1036,
+      "L34_size": 1013,
+      "merge_ops": 2109,
+      "total_work": 6205,
+      "speedup_vs_sqrtN": 1.867,
+      "solution_verified": true
+    },
+    "elliptic_E7_prime_order_homomorphism_test": {
+      "p": 1048783,
+      "order_n_prime": 1050337,
+      "filter_M": 64,
+      "homomorphic_LSB_match_rate": 1.0,
+      "E7_LSB_match_rate": 0.015352,
+      "uniform_random_expected": 0.015625,
+      "fixed_LSB_pair_count": 6400,
+      "E7_output_LSB_TVD_vs_uniform": 0.05766,
+      "homomorphic_TVD_vs_uniform": 0.98438,
+      "E7_max_bucket_prob": 0.02219,
+      "wagner_filter_bits_gained_in_E7": 0.0
+    }
+  },
+  "live_sim_2_sparse_vs_dense": {
+    "sparse_k4_B_growing": [
+      {
+        "log2_B": 4,
+        "exp_unsigned_L1_over_logp": 0.27012,
+        "exp_signed_ell1_L1_over_logp": 0.18496,
+        "diff_exp": -0.08516
+      },
+      {
+        "log2_B": 6,
+        "exp_unsigned_L1_over_logp": 0.34968,
+        "exp_signed_ell1_L1_over_logp": 0.28561,
+        "diff_exp": -0.06407
+      },
+      {
+        "log2_B": 8,
+        "exp_unsigned_L1_over_logp": 0.38779,
+        "exp_signed_ell1_L1_over_logp": 0.33862,
+        "diff_exp": -0.04917
+      },
+      {
+        "log2_B": 12,
+        "exp_unsigned_L1_over_logp": 0.42531,
+        "exp_signed_ell1_L1_over_logp": 0.3923,
+        "diff_exp": -0.03301
+      },
+      {
+        "log2_B": 16,
+        "exp_unsigned_L1_over_logp": 0.44398,
+        "exp_signed_ell1_L1_over_logp": 0.41922,
+        "diff_exp": -0.02476
+      },
+      {
+        "log2_B": 32,
+        "exp_unsigned_L1_over_logp": 0.47199,
+        "exp_signed_ell1_L1_over_logp": 0.45961,
+        "diff_exp": -0.01238
+      },
+      {
+        "log2_B": 64,
+        "exp_unsigned_L1_over_logp": 0.486,
+        "exp_signed_ell1_L1_over_logp": 0.4798,
+        "diff_exp": -0.00619
+      },
+      {
+        "log2_B": 128,
+        "exp_unsigned_L1_over_logp": 0.493,
+        "exp_signed_ell1_L1_over_logp": 0.4899,
+        "diff_exp": -0.0031
+      }
+    ],
+    "dense_subset_sum_comparison": {
+      "HGJ_L1_over_R_exp": 0.31128,
+      "BCJ_L1_over_R_exp": 0.1511,
+      "BCJ_optimal_beta": 0.103,
+      "why_sparse_fails": "Seyrek rejimde (B = p^alpha >> k) H2(m/B) ~ (m/B)*log(eB/m) doğrusaldır; iptal entropisi ell*alpha ile liste büyümesi ell*alpha birebir sadeleşir!"
+    }
+  }
+}

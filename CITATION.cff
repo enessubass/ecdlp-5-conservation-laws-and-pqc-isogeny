@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, certificates, or paper, please cite it as below."
+title: "Five Structural Conservation Laws of Prime-Field ECDLP on secp256k1 and Constructive Bridges to Post-Quantum Isogeny Cryptography (CSIDH & SQISign)"
+authors:
+  - family-names: "Subas"
+    given-names: "Enes"
+date-released: "2026-12-20"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/enessubass/ecdlp-5-conservation-laws-and-pqc-isogeny"
+keywords:
+  - secp256k1
+  - ecdlp
+  - conservation-laws
+  - csidh
+  - sqisign
+  - isogeny-cryptography
+  - post-quantum-cryptography

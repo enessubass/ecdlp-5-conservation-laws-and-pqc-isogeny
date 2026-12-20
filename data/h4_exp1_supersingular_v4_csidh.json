@@ -1,0 +1,1244 @@
+{
+  "experiment": "PQC-1A_supersingular_v4_and_csidh",
+  "primes": [
+    419,
+    839,
+    1667,
+    2579,
+    821
+  ],
+  "graphs": [
+    {
+      "p": 419,
+      "p_mod_8": 3,
+      "p_mod_12": 11,
+      "p_plus_1_factors": "2^2 * 3 * 5 * 7",
+      "n_supersingular": 36,
+      "expected_n_supersingular": 36,
+      "detailed_balance_err": 0.0,
+      "lambda_2_pos": 0.941229,
+      "lambda_min_neg": -0.905152,
+      "max_abs_nontrivial_mu": 0.941229,
+      "max_abs_adj_eigenvalue": 2.823686,
+      "ramanujan_bound_mu": 0.942809,
+      "ramanujan_bound_adj": 2.828427,
+      "spectral_gap": 0.058771,
+      "ramanujan_pass": true,
+      "twist_invariance_checked": 36,
+      "v4_node_best_class_counts": {
+        "A": 36
+      },
+      "v4_node_best_class_fracs": {
+        "A": 1.0,
+        "B": 0.0,
+        "C": 0.0
+      },
+      "v4_all_models_counts": {
+        "A": 108
+      },
+      "v4_profile_counts": {
+        "AAA": 36
+      },
+      "v4_2isogeny_trans_counts": {
+        "A": {
+          "A": 108,
+          "B": 0,
+          "C": 0
+        },
+        "B": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        }
+      },
+      "v4_2isogeny_trans_probs": {
+        "A": {
+          "A": 1.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "B": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "C": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        }
+      },
+      "v8_node_best_class_counts": {
+        "A4": 36
+      },
+      "v8_all_models_counts": {
+        "A4": 108
+      },
+      "v8_profile_counts": {
+        "A4,A4,A4": 36
+      },
+      "v8_2isogeny_trans_probs": {
+        "A8": {
+          "A8": 0.0,
+          "A4": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "A4": {
+          "A8": 0.0,
+          "A4": 1.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "B": {
+          "A8": 0.0,
+          "A4": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "C": {
+          "A8": 0.0,
+          "A4": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        }
+      },
+      "spectral_clustering_tests": {
+        "Class_A": {
+          "count": 36,
+          "fraction": 1.0,
+          "note": "trivial (empty or full)"
+        },
+        "Class_B": {
+          "count": 0,
+          "fraction": 0.0,
+          "note": "trivial (empty or full)"
+        },
+        "Class_C": {
+          "count": 0,
+          "fraction": 0.0,
+          "note": "trivial (empty or full)"
+        },
+        "V8_Class_A8": {
+          "count": 0,
+          "fraction": 0.0,
+          "note": "trivial (empty or full)"
+        },
+        "V8_Class_A4": {
+          "count": 36,
+          "fraction": 1.0,
+          "note": "trivial (empty or full)"
+        },
+        "Fp_CSIDH_subset": {
+          "count": 18,
+          "fraction": 0.5,
+          "pi_measure": 0.48325,
+          "rayleigh": 0.31023,
+          "perm_rayleigh_mean": -0.00212,
+          "perm_rayleigh_std": 0.13704,
+          "z_rayleigh": 2.279,
+          "p_rayleigh_2sided": 0.024,
+          "conductance": 0.35644,
+          "perm_cond_mean": 0.51034,
+          "exp_cond_iid": 0.51675,
+          "z_conductance": -2.192,
+          "top5_pos_energy": 0.22354,
+          "top5_neg_energy": 0.10646,
+          "expected_top5_rand": 0.14286,
+          "max_abs_eigvec_corr": 0.48599,
+          "max_corr_eigenvalue": 0.35115,
+          "p_maxcorr": 0.097
+        }
+      },
+      "csidh": {
+        "n_fp_j_invariants": 18,
+        "n_surface_j": 5,
+        "n_floor_j": 14,
+        "h_neg_p_surface": 9,
+        "h_neg_4p_floor": 27,
+        "v4_over_Fp2_floor": {
+          "A": 14
+        },
+        "v4_over_Fp2_surface": {
+          "A": 5
+        },
+        "Fp_rational_edwards_floor": {
+          "has_Fp_Ed": 14
+        },
+        "Fp_rational_edwards_surface": {
+          "no_Fp_Ed": 5
+        },
+        "odd_l_isogeny_v4_transitions": {
+          "l=3": {
+            "n_edges": 28,
+            "counts": {
+              "A": {
+                "A": 28,
+                "B": 0,
+                "C": 0
+              },
+              "B": {
+                "A": 0,
+                "B": 0,
+                "C": 0
+              },
+              "C": {
+                "A": 0,
+                "B": 0,
+                "C": 0
+              }
+            },
+            "probs": {
+              "A": {
+                "A": 1.0,
+                "B": 0.0,
+                "C": 0.0
+              },
+              "B": {
+                "A": 0.0,
+                "B": 0.0,
+                "C": 0.0
+              },
+              "C": {
+                "A": 0.0,
+                "B": 0.0,
+                "C": 0.0
+              }
+            }
+          },
+          "l=5": {
+            "n_edges": 28,
+            "counts": {
+              "A": {
+                "A": 28,
+                "B": 0,
+                "C": 0
+              },
+              "B": {
+                "A": 0,
+                "B": 0,
+                "C": 0
+              },
+              "C": {
+                "A": 0,
+                "B": 0,
+                "C": 0
+              }
+            },
+            "probs": {
+              "A": {
+                "A": 1.0,
+                "B": 0.0,
+                "C": 0.0
+              },
+              "B": {
+                "A": 0.0,
+                "B": 0.0,
+                "C": 0.0
+              },
+              "C": {
+                "A": 0.0,
+                "B": 0.0,
+                "C": 0.0
+              }
+            }
+          },
+          "l=7": {
+            "n_edges": 28,
+            "counts": {
+              "A": {
+                "A": 28,
+                "B": 0,
+                "C": 0
+              },
+              "B": {
+                "A": 0,
+                "B": 0,
+                "C": 0
+              },
+              "C": {
+                "A": 0,
+                "B": 0,
+                "C": 0
+              }
+            },
+            "probs": {
+              "A": {
+                "A": 1.0,
+                "B": 0.0,
+                "C": 0.0
+              },
+              "B": {
+                "A": 0.0,
+                "B": 0.0,
+                "C": 0.0
+              },
+              "C": {
+                "A": 0.0,
+                "B": 0.0,
+                "C": 0.0
+              }
+            }
+          }
+        }
+      },
+      "elapsed_s": 1.013
+    },
+    {
+      "p": 839,
+      "p_mod_8": 7,
+      "p_mod_12": 11,
+      "p_plus_1_factors": "2^3 * 3 * 5 * 7",
+      "n_supersingular": 71,
+      "expected_n_supersingular": 71,
+      "detailed_balance_err": 1.1102230246251565e-16,
+      "lambda_2_pos": 0.926511,
+      "lambda_min_neg": -0.934406,
+      "max_abs_nontrivial_mu": 0.934406,
+      "max_abs_adj_eigenvalue": 2.803217,
+      "ramanujan_bound_mu": 0.942809,
+      "ramanujan_bound_adj": 2.828427,
+      "spectral_gap": 0.065594,
+      "ramanujan_pass": true,
+      "twist_invariance_checked": 71,
+      "v4_node_best_class_counts": {
+        "A": 71
+      },
+      "v4_node_best_class_fracs": {
+        "A": 1.0,
+        "B": 0.0,
+        "C": 0.0
+      },
+      "v4_all_models_counts": {
+        "A": 213
+      },
+      "v4_profile_counts": {
+        "AAA": 71
+      },
+      "v4_2isogeny_trans_counts": {
+        "A": {
+          "A": 213,
+          "B": 0,
+          "C": 0
+        },
+        "B": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        }
+      },
+      "v4_2isogeny_trans_probs": {
+        "A": {
+          "A": 1.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "B": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "C": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        }
+      },
+      "v8_node_best_class_counts": {
+        "A8": 71
+      },
+      "v8_all_models_counts": {
+        "A8": 213
+      },
+      "v8_profile_counts": {
+        "A8,A8,A8": 71
+      },
+      "v8_2isogeny_trans_probs": {
+        "A8": {
+          "A8": 1.0,
+          "A4": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "A4": {
+          "A8": 0.0,
+          "A4": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "B": {
+          "A8": 0.0,
+          "A4": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "C": {
+          "A8": 0.0,
+          "A4": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        }
+      },
+      "spectral_clustering_tests": {
+        "Class_A": {
+          "count": 71,
+          "fraction": 1.0,
+          "note": "trivial (empty or full)"
+        },
+        "Class_B": {
+          "count": 0,
+          "fraction": 0.0,
+          "note": "trivial (empty or full)"
+        },
+        "Class_C": {
+          "count": 0,
+          "fraction": 0.0,
+          "note": "trivial (empty or full)"
+        },
+        "V8_Class_A8": {
+          "count": 71,
+          "fraction": 1.0,
+          "note": "trivial (empty or full)"
+        },
+        "V8_Class_A4": {
+          "count": 0,
+          "fraction": 0.0,
+          "note": "trivial (empty or full)"
+        },
+        "Fp_CSIDH_subset": {
+          "count": 33,
+          "fraction": 0.46479,
+          "pi_measure": 0.45585,
+          "rayleigh": 0.53816,
+          "perm_rayleigh_mean": 0.00485,
+          "perm_rayleigh_std": 0.09827,
+          "z_rayleigh": 5.427,
+          "p_rayleigh_2sided": 0.0,
+          "conductance": 0.25131,
+          "perm_cond_mean": 0.53277,
+          "exp_cond_iid": 0.54415,
+          "z_conductance": -5.327,
+          "top5_pos_energy": 0.40013,
+          "top5_neg_energy": 0.04685,
+          "expected_top5_rand": 0.07143,
+          "max_abs_eigvec_corr": 0.4237,
+          "max_corr_eigenvalue": 0.92651,
+          "p_maxcorr": 0.0135
+        }
+      },
+      "csidh": {
+        "n_fp_j_invariants": 33,
+        "n_surface_j": 17,
+        "n_floor_j": 17,
+        "h_neg_p_surface": 33,
+        "h_neg_4p_floor": 33,
+        "v4_over_Fp2_floor": {
+          "A": 17
+        },
+        "v4_over_Fp2_surface": {
+          "A": 17
+        },
+        "Fp_rational_edwards_floor": {
+          "has_Fp_Ed": 17
+        },
+        "Fp_rational_edwards_surface": {
+          "has_Fp_Ed": 17
+        },
+        "odd_l_isogeny_v4_transitions": {
+          "l=3": {
+            "n_edges": 34,
+            "counts": {
+              "A": {
+                "A": 34,
+                "B": 0,
+                "C": 0
+              },
+              "B": {
+                "A": 0,
+                "B": 0,
+                "C": 0
+              },
+              "C": {
+                "A": 0,
+                "B": 0,
+                "C": 0
+              }
+            },
+            "probs": {
+              "A": {
+                "A": 1.0,
+                "B": 0.0,
+                "C": 0.0
+              },
+              "B": {
+                "A": 0.0,
+                "B": 0.0,
+                "C": 0.0
+              },
+              "C": {
+                "A": 0.0,
+                "B": 0.0,
+                "C": 0.0
+              }
+            }
+          },
+          "l=5": {
+            "n_edges": 34,
+            "counts": {
+              "A": {
+                "A": 34,
+                "B": 0,
+                "C": 0
+              },
+              "B": {
+                "A": 0,
+                "B": 0,
+                "C": 0
+              },
+              "C": {
+                "A": 0,
+                "B": 0,
+                "C": 0
+              }
+            },
+            "probs": {
+              "A": {
+                "A": 1.0,
+                "B": 0.0,
+                "C": 0.0
+              },
+              "B": {
+                "A": 0.0,
+                "B": 0.0,
+                "C": 0.0
+              },
+              "C": {
+                "A": 0.0,
+                "B": 0.0,
+                "C": 0.0
+              }
+            }
+          },
+          "l=7": {
+            "n_edges": 34,
+            "counts": {
+              "A": {
+                "A": 34,
+                "B": 0,
+                "C": 0
+              },
+              "B": {
+                "A": 0,
+                "B": 0,
+                "C": 0
+              },
+              "C": {
+                "A": 0,
+                "B": 0,
+                "C": 0
+              }
+            },
+            "probs": {
+              "A": {
+                "A": 1.0,
+                "B": 0.0,
+                "C": 0.0
+              },
+              "B": {
+                "A": 0.0,
+                "B": 0.0,
+                "C": 0.0
+              },
+              "C": {
+                "A": 0.0,
+                "B": 0.0,
+                "C": 0.0
+              }
+            }
+          }
+        }
+      },
+      "elapsed_s": 0.738
+    },
+    {
+      "p": 1667,
+      "p_mod_8": 3,
+      "p_mod_12": 11,
+      "p_plus_1_factors": "2^2 * 3 * 139",
+      "n_supersingular": 140,
+      "expected_n_supersingular": 140,
+      "detailed_balance_err": 5.551115123125783e-17,
+      "lambda_2_pos": 0.924729,
+      "lambda_min_neg": -0.935916,
+      "max_abs_nontrivial_mu": 0.935916,
+      "max_abs_adj_eigenvalue": 2.807749,
+      "ramanujan_bound_mu": 0.942809,
+      "ramanujan_bound_adj": 2.828427,
+      "spectral_gap": 0.064084,
+      "ramanujan_pass": true,
+      "twist_invariance_checked": 140,
+      "v4_node_best_class_counts": {
+        "A": 140
+      },
+      "v4_node_best_class_fracs": {
+        "A": 1.0,
+        "B": 0.0,
+        "C": 0.0
+      },
+      "v4_all_models_counts": {
+        "A": 420
+      },
+      "v4_profile_counts": {
+        "AAA": 140
+      },
+      "v4_2isogeny_trans_counts": {
+        "A": {
+          "A": 420,
+          "B": 0,
+          "C": 0
+        },
+        "B": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        }
+      },
+      "v4_2isogeny_trans_probs": {
+        "A": {
+          "A": 1.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "B": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "C": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        }
+      },
+      "v8_node_best_class_counts": {
+        "A4": 140
+      },
+      "v8_all_models_counts": {
+        "A4": 420
+      },
+      "v8_profile_counts": {
+        "A4,A4,A4": 140
+      },
+      "v8_2isogeny_trans_probs": {
+        "A8": {
+          "A8": 0.0,
+          "A4": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "A4": {
+          "A8": 0.0,
+          "A4": 1.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "B": {
+          "A8": 0.0,
+          "A4": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "C": {
+          "A8": 0.0,
+          "A4": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        }
+      },
+      "spectral_clustering_tests": {
+        "Class_A": {
+          "count": 140,
+          "fraction": 1.0,
+          "note": "trivial (empty or full)"
+        },
+        "Class_B": {
+          "count": 0,
+          "fraction": 0.0,
+          "note": "trivial (empty or full)"
+        },
+        "Class_C": {
+          "count": 0,
+          "fraction": 0.0,
+          "note": "trivial (empty or full)"
+        },
+        "V8_Class_A8": {
+          "count": 0,
+          "fraction": 0.0,
+          "note": "trivial (empty or full)"
+        },
+        "V8_Class_A4": {
+          "count": 140,
+          "fraction": 1.0,
+          "note": "trivial (empty or full)"
+        },
+        "Fp_CSIDH_subset": {
+          "count": 26,
+          "fraction": 0.18571,
+          "pi_measure": 0.17887,
+          "rayleigh": 0.41152,
+          "perm_rayleigh_mean": -0.00731,
+          "perm_rayleigh_std": 0.06777,
+          "z_rayleigh": 6.18,
+          "p_rayleigh_2sided": 0.0,
+          "conductance": 0.48322,
+          "perm_cond_mean": 0.82032,
+          "exp_cond_iid": 0.82113,
+          "z_conductance": -6.113,
+          "top5_pos_energy": 0.04405,
+          "top5_neg_energy": 0.03381,
+          "expected_top5_rand": 0.03597,
+          "max_abs_eigvec_corr": 0.38593,
+          "max_corr_eigenvalue": 0.7052,
+          "p_maxcorr": 0.0
+        }
+      },
+      "csidh": {
+        "n_fp_j_invariants": 26,
+        "n_surface_j": 7,
+        "n_floor_j": 20,
+        "h_neg_p_surface": 13,
+        "h_neg_4p_floor": 39,
+        "v4_over_Fp2_floor": {
+          "A": 20
+        },
+        "v4_over_Fp2_surface": {
+          "A": 7
+        },
+        "Fp_rational_edwards_floor": {
+          "has_Fp_Ed": 20
+        },
+        "Fp_rational_edwards_surface": {
+          "no_Fp_Ed": 7
+        },
+        "odd_l_isogeny_v4_transitions": {
+          "l=3": {
+            "n_edges": 40,
+            "counts": {
+              "A": {
+                "A": 40,
+                "B": 0,
+                "C": 0
+              },
+              "B": {
+                "A": 0,
+                "B": 0,
+                "C": 0
+              },
+              "C": {
+                "A": 0,
+                "B": 0,
+                "C": 0
+              }
+            },
+            "probs": {
+              "A": {
+                "A": 1.0,
+                "B": 0.0,
+                "C": 0.0
+              },
+              "B": {
+                "A": 0.0,
+                "B": 0.0,
+                "C": 0.0
+              },
+              "C": {
+                "A": 0.0,
+                "B": 0.0,
+                "C": 0.0
+              }
+            }
+          }
+        }
+      },
+      "elapsed_s": 0.954
+    },
+    {
+      "p": 2579,
+      "p_mod_8": 3,
+      "p_mod_12": 11,
+      "p_plus_1_factors": "2^2 * 3 * 5 * 43",
+      "n_supersingular": 216,
+      "expected_n_supersingular": 216,
+      "detailed_balance_err": 1.1102230246251565e-16,
+      "lambda_2_pos": 0.921564,
+      "lambda_min_neg": -0.940401,
+      "max_abs_nontrivial_mu": 0.940401,
+      "max_abs_adj_eigenvalue": 2.821204,
+      "ramanujan_bound_mu": 0.942809,
+      "ramanujan_bound_adj": 2.828427,
+      "spectral_gap": 0.059599,
+      "ramanujan_pass": true,
+      "twist_invariance_checked": 216,
+      "v4_node_best_class_counts": {
+        "A": 216
+      },
+      "v4_node_best_class_fracs": {
+        "A": 1.0,
+        "B": 0.0,
+        "C": 0.0
+      },
+      "v4_all_models_counts": {
+        "A": 648
+      },
+      "v4_profile_counts": {
+        "AAA": 216
+      },
+      "v4_2isogeny_trans_counts": {
+        "A": {
+          "A": 648,
+          "B": 0,
+          "C": 0
+        },
+        "B": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        }
+      },
+      "v4_2isogeny_trans_probs": {
+        "A": {
+          "A": 1.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "B": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "C": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        }
+      },
+      "v8_node_best_class_counts": {
+        "A4": 216
+      },
+      "v8_all_models_counts": {
+        "A4": 648
+      },
+      "v8_profile_counts": {
+        "A4,A4,A4": 216
+      },
+      "v8_2isogeny_trans_probs": {
+        "A8": {
+          "A8": 0.0,
+          "A4": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "A4": {
+          "A8": 0.0,
+          "A4": 1.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "B": {
+          "A8": 0.0,
+          "A4": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "C": {
+          "A8": 0.0,
+          "A4": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        }
+      },
+      "spectral_clustering_tests": {
+        "Class_A": {
+          "count": 216,
+          "fraction": 1.0,
+          "note": "trivial (empty or full)"
+        },
+        "Class_B": {
+          "count": 0,
+          "fraction": 0.0,
+          "note": "trivial (empty or full)"
+        },
+        "Class_C": {
+          "count": 0,
+          "fraction": 0.0,
+          "note": "trivial (empty or full)"
+        },
+        "V8_Class_A8": {
+          "count": 0,
+          "fraction": 0.0,
+          "note": "trivial (empty or full)"
+        },
+        "V8_Class_A4": {
+          "count": 216,
+          "fraction": 1.0,
+          "note": "trivial (empty or full)"
+        },
+        "Fp_CSIDH_subset": {
+          "count": 42,
+          "fraction": 0.19444,
+          "pi_measure": 0.19007,
+          "rayleigh": 0.45574,
+          "perm_rayleigh_mean": -0.00098,
+          "perm_rayleigh_std": 0.05606,
+          "z_rayleigh": 8.147,
+          "p_rayleigh_2sided": 0.0,
+          "conductance": 0.44082,
+          "perm_cond_mean": 0.80635,
+          "exp_cond_iid": 0.80993,
+          "z_conductance": -8.087,
+          "top5_pos_energy": 0.06216,
+          "top5_neg_energy": 0.02708,
+          "expected_top5_rand": 0.02326,
+          "max_abs_eigvec_corr": 0.37094,
+          "max_corr_eigenvalue": 0.60426,
+          "p_maxcorr": 0.0
+        }
+      },
+      "csidh": {
+        "n_fp_j_invariants": 42,
+        "n_surface_j": 11,
+        "n_floor_j": 32,
+        "h_neg_p_surface": 21,
+        "h_neg_4p_floor": 63,
+        "v4_over_Fp2_floor": {
+          "A": 32
+        },
+        "v4_over_Fp2_surface": {
+          "A": 11
+        },
+        "Fp_rational_edwards_floor": {
+          "has_Fp_Ed": 32
+        },
+        "Fp_rational_edwards_surface": {
+          "no_Fp_Ed": 11
+        },
+        "odd_l_isogeny_v4_transitions": {
+          "l=3": {
+            "n_edges": 64,
+            "counts": {
+              "A": {
+                "A": 64,
+                "B": 0,
+                "C": 0
+              },
+              "B": {
+                "A": 0,
+                "B": 0,
+                "C": 0
+              },
+              "C": {
+                "A": 0,
+                "B": 0,
+                "C": 0
+              }
+            },
+            "probs": {
+              "A": {
+                "A": 1.0,
+                "B": 0.0,
+                "C": 0.0
+              },
+              "B": {
+                "A": 0.0,
+                "B": 0.0,
+                "C": 0.0
+              },
+              "C": {
+                "A": 0.0,
+                "B": 0.0,
+                "C": 0.0
+              }
+            }
+          },
+          "l=5": {
+            "n_edges": 64,
+            "counts": {
+              "A": {
+                "A": 64,
+                "B": 0,
+                "C": 0
+              },
+              "B": {
+                "A": 0,
+                "B": 0,
+                "C": 0
+              },
+              "C": {
+                "A": 0,
+                "B": 0,
+                "C": 0
+              }
+            },
+            "probs": {
+              "A": {
+                "A": 1.0,
+                "B": 0.0,
+                "C": 0.0
+              },
+              "B": {
+                "A": 0.0,
+                "B": 0.0,
+                "C": 0.0
+              },
+              "C": {
+                "A": 0.0,
+                "B": 0.0,
+                "C": 0.0
+              }
+            }
+          }
+        }
+      },
+      "elapsed_s": 1.672
+    },
+    {
+      "p": 821,
+      "p_mod_8": 5,
+      "p_mod_12": 5,
+      "p_plus_1_factors": "2 * 3 * 137",
+      "n_supersingular": 69,
+      "expected_n_supersingular": 69,
+      "detailed_balance_err": 1.1102230246251565e-16,
+      "lambda_2_pos": 0.929828,
+      "lambda_min_neg": -0.914433,
+      "max_abs_nontrivial_mu": 0.929828,
+      "max_abs_adj_eigenvalue": 2.789483,
+      "ramanujan_bound_mu": 0.942809,
+      "ramanujan_bound_adj": 2.828427,
+      "spectral_gap": 0.070172,
+      "ramanujan_pass": true,
+      "twist_invariance_checked": 69,
+      "v4_node_best_class_counts": {
+        "A": 69
+      },
+      "v4_node_best_class_fracs": {
+        "A": 1.0,
+        "B": 0.0,
+        "C": 0.0
+      },
+      "v4_all_models_counts": {
+        "A": 207
+      },
+      "v4_profile_counts": {
+        "AAA": 69
+      },
+      "v4_2isogeny_trans_counts": {
+        "A": {
+          "A": 207,
+          "B": 0,
+          "C": 0
+        },
+        "B": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        }
+      },
+      "v4_2isogeny_trans_probs": {
+        "A": {
+          "A": 1.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "B": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "C": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        }
+      },
+      "v8_node_best_class_counts": {
+        "A4": 69
+      },
+      "v8_all_models_counts": {
+        "A4": 207
+      },
+      "v8_profile_counts": {
+        "A4,A4,A4": 69
+      },
+      "v8_2isogeny_trans_probs": {
+        "A8": {
+          "A8": 0.0,
+          "A4": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "A4": {
+          "A8": 0.0,
+          "A4": 1.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "B": {
+          "A8": 0.0,
+          "A4": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "C": {
+          "A8": 0.0,
+          "A4": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        }
+      },
+      "spectral_clustering_tests": {
+        "Class_A": {
+          "count": 69,
+          "fraction": 1.0,
+          "note": "trivial (empty or full)"
+        },
+        "Class_B": {
+          "count": 0,
+          "fraction": 0.0,
+          "note": "trivial (empty or full)"
+        },
+        "Class_C": {
+          "count": 0,
+          "fraction": 0.0,
+          "note": "trivial (empty or full)"
+        },
+        "V8_Class_A8": {
+          "count": 0,
+          "fraction": 0.0,
+          "note": "trivial (empty or full)"
+        },
+        "V8_Class_A4": {
+          "count": 69,
+          "fraction": 1.0,
+          "note": "trivial (empty or full)"
+        },
+        "Fp_CSIDH_subset": {
+          "count": 15,
+          "fraction": 0.21739,
+          "pi_measure": 0.20976,
+          "rayleigh": 0.29371,
+          "perm_rayleigh_mean": -0.00838,
+          "perm_rayleigh_std": 0.0963,
+          "z_rayleigh": 3.137,
+          "p_rayleigh_2sided": 0.001,
+          "conductance": 0.55814,
+          "perm_cond_mean": 0.78924,
+          "exp_cond_iid": 0.79024,
+          "z_conductance": -3.058,
+          "top5_pos_energy": 0.10908,
+          "top5_neg_energy": 0.02581,
+          "expected_top5_rand": 0.07353,
+          "max_abs_eigvec_corr": 0.55366,
+          "max_corr_eigenvalue": 0.31827,
+          "p_maxcorr": 0.0
+        }
+      },
+      "csidh": {
+        "n_fp_j_invariants": 15,
+        "n_surface_j": 0,
+        "n_floor_j": 0,
+        "h_neg_p_surface": null,
+        "h_neg_4p_floor": null,
+        "v4_over_Fp2_floor": {},
+        "v4_over_Fp2_surface": {},
+        "Fp_rational_edwards_floor": {},
+        "Fp_rational_edwards_surface": {},
+        "odd_l_isogeny_v4_transitions": {}
+      },
+      "elapsed_s": 0.35
+    }
+  ],
+  "landen_psi4": {
+    "small_prime_verification": [
+      {
+        "p": 419,
+        "j1728_codomain_j": 62,
+        "j1728_codomain_supersingular": true,
+        "j0_codomain_supersingular": true,
+        "homomorphism_asserts": 15,
+        "dual_4P_asserts": 15,
+        "projective_eq_affine_asserts": 15
+      },
+      {
+        "p": 839,
+        "j1728_codomain_j": 558,
+        "j1728_codomain_supersingular": true,
+        "j0_codomain_supersingular": true,
+        "homomorphism_asserts": 15,
+        "dual_4P_asserts": 15,
+        "projective_eq_affine_asserts": 15
+      }
+    ],
+    "large_prime_speed_benchmarks": [
+      {
+        "bits": 128,
+        "p_hex": "0xa000000000000000000000000012d813",
+        "n_evals": 2400,
+        "landen_affine_ms": 11.713,
+        "landen_proj_ms": 6.541,
+        "velu_2plus2_eval_ms": 673.569,
+        "eval_speedup_proj_vs_velu": 102.97,
+        "eval_speedup_aff_vs_velu": 57.51,
+        "chain_steps_4iso": 48,
+        "chain_degree_bits": 96,
+        "chain_landen_ms": 43.824,
+        "chain_velu_ms": 1180.742,
+        "chain_speedup_landen_vs_velu": 26.94,
+        "landen_unique_j": 48,
+        "velu_unique_j": 48
+      },
+      {
+        "bits": 256,
+        "p_hex": "0xa00000000000000000000000000000000000000000000000000000000012d6e7",
+        "n_evals": 2400,
+        "landen_affine_ms": 13.851,
+        "landen_proj_ms": 9.177,
+        "velu_2plus2_eval_ms": 752.153,
+        "eval_speedup_proj_vs_velu": 81.96,
+        "eval_speedup_aff_vs_velu": 54.3,
+        "chain_steps_4iso": 48,
+        "chain_degree_bits": 96,
+        "chain_landen_ms": 128.786,
+        "chain_velu_ms": 6815.056,
+        "chain_speedup_landen_vs_velu": 52.92,
+        "landen_unique_j": 48,
+        "velu_unique_j": 48
+      }
+    ]
+  }
+}

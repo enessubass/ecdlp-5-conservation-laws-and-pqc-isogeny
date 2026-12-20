@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify-paper-and-certificates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Tectonic
+        uses: wtfjoke/setup-tectonic@v3
+      - name: Recompile LaTeX paper from source
+        working-directory: paper
+        run: |
+          tectonic paper.tex
+          test -s paper.pdf
+      - name: Validate Python syntax and 20 JSON certificates
+        run: |
+          python3 -m py_compile src/*.py
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          certs = sorted(Path("data").glob("*.json"))
+          assert len(certs) >= 20, f"Expected >=20 JSON certs, got {len(certs)}"
+          for c in certs:
+              assert json.loads(c.read_text(encoding="utf-8")), f"Empty JSON: {c}"
+          print(f"OK {len(certs)} JSON certificates and paper.tex build verified.")
+          PY

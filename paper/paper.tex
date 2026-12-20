@@ -1,0 +1,198 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=green!45!black,
+  urlcolor=blue!65!black,
+  pdftitle={Five Structural Conservation Laws of Prime-Field ECDLP on secp256k1 and Constructive Bridges to Post-Quantum Isogeny Cryptography (CSIDH and SQISign)},
+  pdfauthor={Enes Subas}
+}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\ZZ}{\mathbb{Z}}
+\newcommand{\QQ}{\mathbb{Q}}
+\newcommand{\FF}{\mathbb{F}}
+\newcommand{\CC}{\mathbb{C}}
+\newcommand{\OO}{\mathcal{O}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\SymS}{\mathrm{SymS}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\TVD}{\operatorname{TVD}}
+
+\title{\textbf{Five Structural Conservation Laws of Prime-Field ECDLP on \texttt{secp256k1} and Constructive Bridges to Post-Quantum Isogeny Cryptography (CSIDH \& SQISign)}}
+
+\author{Enes Subas\\
+  \small Independent Cryptography Researcher\\
+  \small\texttt{enessubass@gmail.com}\\
+  \small\url{https://github.com/enessubass/ecdlp-5-conservation-laws-and-pqc-isogeny}}
+\date{2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Despite three decades of algebraic cryptanalysis, the $\sqrt{p}$ complexity barrier for the prime-field Elliptic Curve Discrete Logarithm Problem (ECDLP) on $j=0$ curves such as \texttt{secp256k1} ($E_7: y^2 = x^3 + 7$ over $p = 2^{256}-2^{32}-977$) remains unbroken, yet no unified quantitative atlas explains \emph{why} each non-generic algebraic bypass fails or how the same algebraic machinery transfers constructively to post-quantum isogeny cryptography.
+
+This paper makes two unified contributions, backed by $100\%$ assertion-verified SageMath~10.9 and Python~3.14 certificates including live $256$-bit \texttt{secp256k1}, $128$/$256$-bit CSIDH, and $64$/$128$/$256$-bit NIST-I SQISign benchmarks. First, we establish \textbf{Five Structural Conservation Laws of Prime-Field ECDLP}:
+\begin{enumerate}
+  \item \emph{Solinas Norm Conservation \& White-Box $\Theta(\sqrt{n})$ Lock:} Lifting $E_7(\FF_p)$ to the Solinas number field $L = \QQ[T]/(T^8-T-977)$ compresses coordinates $8.23\times$ yet incurs ideal norm conservation plus Archimedean root inflation $|c|^{d-1}$ ($R^2 = 0.98614$), adding $+402$ to $+1{,}039$ bits to global discriminant norms; univariate Cauchy/Pad\'e degrees stay locked at $\lfloor M/2 \rfloor$ and bivariate relation ideals $I_{\mathrm{DLP}}$ at $\sqrt{2n}+O(1)$.
+  \item \emph{Coppersmith--Wiedemann Scissors \& Exact \texttt{secp256k1} Factors:} Across $11$ exact $\QQ$-polytope representations and all $m \ge 3$, $\gamma(m) = \alpha_{\mathrm{Copp}}/\alpha_{\mathrm{exist}} = \frac{1}{m\cdot 2^{m-3}} \to 0$ (invariant under symmetrization and Minkowski shifts); where Wiedemann drops below $\sqrt{p}$ ($m \ge 6$), Coppersmith collapses to $\gamma(6)=1/48$. Meanwhile $p-1$ has $0$ divisors in $[2^{20},2^{128}]$ and exact MOV degree $k_{\mathrm{MOV}} = (n-1)/6 \approx 2^{253.4}$ (while $n-1$ admits a $2^{85.35}$ Cheon oracle asymmetry only under $k^d G$ leakage).
+  \item \emph{Riemann--Roch, Divisor-Lift NFS, Birational \& Wagner Locks:} Uneliminated Riemann--Roch systems obey $\beta_{\max} = \frac{m-1}{2(m-2)} < 1$ ($\alpha(\beta=1) < 0$ for all $m \ge 4$); global LLL Divisor-Lift NFS yields $1{,}510/1{,}510$ ($100\%$) $\ZZ[x]$-irreducibility and $2^{-1030.9}$ small-split probability on \texttt{secp256k1}; birational coordinate maps obey $\gamma(N/D) = \gamma/\max(\deg N,\deg D)$; and prime-order $E(\FF_p)$ locks representation/Wagner $k$-PDP at $E_{\mathrm{total}} \ge 0.5000$ ($\TVD = 0.0577$).
+  \item \emph{Two-World Orthogonality \& Energy--Coverage Paradox:} Across $90$ Bluestein-exact FFT experiments ($2{,}064$ asserts) and live $256$-bit \texttt{secp256k1}, $\min(S_{\mathrm{field}}, S_{\mathrm{ell}}) \le 1.0704$: field-structured factor bases (AP/GP) randomize in $E(\FF_p)$, whereas elliptic-structured bases (EAP/GLV) collapse $3\cF$ coverage $79.58\times$ / $31.13\times$ via Cauchy--Schwarz $|k\cF| \ge B^{2k}/E_k$, yielding exact necessary-and-sufficient Escape-Hatch conditions (K1--K4).
+  \item \emph{Arithmetic Discontinuity \& Wraparound Barrier:} Smart's $p = n + a$ lift exhibits a sharp $1.0000 \to 0.0077$ phase transition at $a = 0 \to 1$; real vs.\ trick division exhibits $35{,}664/35{,}664$ $A_3$ Galois constancy and Weil $O(1/\sqrt{p})$ slopes ($0.491, 0.519$) across $68$ observables; pre-mod EDS/Theta wraparound occurs at $k_{\mathrm{wrap}} = 15.28$ ($E_{-7}$) and $k_{\mathrm{wrap}} = 2$ (\texttt{secp256k1} $G$), with post-wraparound Berlekamp--Massey complexity $\mathrm{LC} = 0.5000$.
+\end{enumerate}
+
+Second, we carry our $V_4$-isogeny and $j=0$ Eisenstein-lattice tools into \textbf{Post-Quantum Isogeny Cryptography}~\cite{castryck2018_csidh,defeo2020_sqisign}: we prove the \emph{Universal Supersingular $V_4$-Collapse Theorem} ($1{,}596/1{,}596$ Twisted Edwards models across $532/532$ supersingular nodes collapse to Class~A `\texttt{AAA}', closing $V_4$ spectral attacks while exposing strong CSIDH $\FF_p$-spine clustering $z=+2.28..+8.15$ and a $66/66$ vs.\ $0/23$ floor/surface dichotomy), accelerate $128$/$256$-bit CSIDH $4$-isogeny chains $82\times$--$103\times$ (point push) and $26.9\times$--$52.9\times$ ($2^{96}$-chain) via closed-form projective Landen $\psi_4$ ($7\mathbf{M}+4\mathbf{S}$), and compress $256$-bit NIST-I SQISign KLPT \texttt{EquivalentPrimeIdeal} quadratic degree by $3.09\times$ ($0/100$ misses vs.\ $37/100$ for \texttt{LLL99-box2}, in $39.5\,\mathrm{ms}$/ideal) via Exact $4$D Eisenstein-Quaternion BDD with $6.00\times$ $\mu_6$ deduplication and $V_2$-plane skipping.
+\end{abstract}
+
+\section{Introduction}
+
+Shoup's generic group lower bound~\cite{shoup1997} proves $\Omega(\sqrt{n})$ complexity for black-box ECDLP, leaving open whether \emph{white-box} arithmetic features of \texttt{secp256k1}---its Solinas prime $p = 2^{256}-2^{32}-977$, $j=0$ complex multiplication by $\ZZ[\omega]$, amicable companion \texttt{secq256k1}, Semaev summation polynomials~\cite{semaev2004}, or pre-modular lifting---harbor a sub-$\sqrt{p}$ crack. Rather than testing isolated heuristics, we systematically measure every algebraic mechanism on real \texttt{secp256k1} and prove five structural conservation laws that close each channel quantitatively, before demonstrating how our $V_4$ Landen and $j=0$ Eisenstein-quaternion methods deliver concrete theoretical theorems and $3\times$--$82\times$ speedups in post-quantum isogeny protocols (CSIDH and SQISign).
+
+\section{Law 1: Solinas Norm Conservation and White-Box $\Theta(\sqrt{n})$ Lock}
+\label{sec:law1}
+
+\begin{theorem}[Solinas--Xedni Norm Conservation and Archimedean Root Inflation]
+\label{thm:solinas}
+Let $L = \QQ[T]/(T^d - T - c)$ with prime ideal $\mathfrak{p} = (T - T_0)$ of norm $p = T_0^d - T_0 - c$ ($|c| \ll T_0^d$; for \texttt{secp256k1}, $d=8, c=977, T_0=2^{32}$ and $E_7(L_{\mathrm{secp}})_{\mathrm{tors}} = \{\OO\}$). Although Babai/LLL lifting compresses coordinate coefficients by a factor of $d$ ($8.23\times$, $\sim 31$ bits on \texttt{secp256k1}):
+\begin{enumerate}
+  \item Any integral Xedni lift~\cite{silverman_xedni2000} $\tilde{E}/\OO_L \neq E_7$ reducing to $E_7/\FF_p$ has some $a_k - a_{k,0} \in \mathfrak{p}\setminus\{0\}$, forcing $|N_{L/\QQ}(a_k - a_{k,0})| \ge p$: multiplying across $d$ embeddings exactly cancels the $1/d$ coefficient compression.
+  \item Because every complex root of $T^d - T - c = 0$ has modulus $|\rho_k| \approx |c|^{1/d} > 1$ ($2.364$ for \texttt{secp256k1}), lifted norms incur an additional Archimedean penalty $|c|^{d-1}$:
+  \[
+  \frac{\log_2|N_{L/\QQ}(\Delta(\tilde{E}_1))|}{\log_2 p} = 6 + 6(d-1)\frac{\log_2|c|}{\log_2 p} + \frac{d(\log_2 432 - 6\log_2(2e))}{\log_2 p}.
+  \]
+\end{enumerate}
+\end{theorem}
+
+Across $11$ Solinas fields ($d \in \{2,3,4,6,8\}$, $R^2 = 0.98614$), $\OO_L$-Xedni strictly worsens global discriminant norms over $\ZZ$-Xedni in $100\%$ of cases: on $256$-bit \texttt{secp256k1}, $\log_2|N(\Delta)|/\log_2 p$ rises from $5.98 \to 7.55$ ($+402$ bits) at $r=1$, $11.29 \to 14.01$ ($+696$ bits) at $r=2$ GW-LLL, and $19.36 \to 23.42$ ($+1{,}039$ bits) at $r=3$ GW-LLL.
+
+\paragraph{White-Box Pad\'e and Bivariate Ideal $I_{\mathrm{DLP}}$ Lock.} Extending Lange--Winterhof~\cite{lange_winterhof2002} across $35$ groups ($10$ $E_7$ curves including anomalous $p=61,127$ and amicable $(67,79)$, $10$ generic curves, $9$ breakable $\FF_p^\times$ controls, and $6$ random bijections):
+(i) univariate Cauchy/Pad\'e rational degree never drops below $\mu_{\min} = \lfloor M/2 \rfloor$ ($35/35$ instances);
+(ii) the $\mu_6$-quotient $t=x^3 \mapsto k^6 \bmod n$ collapses size by exactly $6\times$ with zero extra drop;
+(iii) anomalous $E_7$ ($n=p$) exhibits $2/3$-term sparsity ($\mathrm{density}=0.333$) because $\beta,\lambda \in \FF_p$ live in the same field, whereas non-anomalous \texttt{secp256k1}-family curves ($n\neq p$) break this cross-field symmetry ($\mathrm{density} \in [0.974, 1.000]$); and
+(iv) the bivariate ideal $I_{\mathrm{DLP}} \subset \FF_q[x,K]$ satisfies $\delta_{\min}(S_{\mathrm{full}}) = \delta_{\mathrm{sym}}(n-1) = \sqrt{2n}+O(1)$ across all $20/20$ elliptic curves ($\sqrt{n/3}+O(1)$ under $\mu_6$). Remarkably, even polynomial-time breakable anomalous curves and sub-exponential $\FF_p^\times$ remain locked at $\mu_{\min} \ge \lfloor M/2 \rfloor$ and $\delta_{\min} = \Theta(\sqrt{n})$, proving that direct white-box interpolation cannot detect algebraic attacks.
+
+\section{Law 2: Coppersmith--Wiedemann Scissors and Exact \texttt{secp256k1} Factors}
+\label{sec:law2}
+
+Evaluating exact $\QQ$-triangulated Newton polytopes $P_f = \operatorname{conv}(\operatorname{supp}(f))$ and Jochemsz--May bounds~\cite{jochemsz_may2006} across $11$ summation-polynomial representations ($S_3, \SymS_3, S_4, \SymS_4$, Norm-Semaev $\widetilde{\mathcal{S}}_3$, $y$-only $T_3, T_4$, and Twisted Edwards $\SymS_4^{\mathrm{Ed}}$) yields three exact laws:
+
+\begin{theorem}[Symmetry Invariance and Coppersmith--Wiedemann Scissors]
+\label{thm:scissors}
+For every $m \ge 3$ ($k=m-1$, $\deg = 2^{m-2}$, existence threshold $\alpha_{\mathrm{exist}} = \frac{1}{m-1}$):
+\begin{enumerate}
+  \item Passing to elementary symmetric variables ($x_i \mapsto e_i$ with weights $\mathbf{w}=(1,\dots,k)$) shrinks monomial counts ($125 \to 35$ for $S_4$; $997 \to 220$ for $T_4$) yet maps the hypercube $[0,D]^k$ to the simplex $D\Delta_k$ while preserving $\langle \mathbf{w}, \mathbf{c}(P_f)\rangle$ identically ($\Delta\gamma = 0.0000$). Extra Minkowski shifts $\boldsymbol{\tau} \ge 0$ yield zero gain across all $11$ representations.
+  \item Both $S_m$ and $\SymS_m$ satisfy the exponential collapse formula
+  \[
+  \alpha_{\mathrm{Copp}}(m) = \frac{1}{m(m-1)\cdot 2^{m-3}}, \qquad \gamma(m) = \frac{\alpha_{\mathrm{Copp}}(m)}{\alpha_{\mathrm{exist}}(m)} = \frac{1}{m\cdot 2^{m-3}} \xrightarrow{m\to\infty} 0.
+  \]
+  Thus $\gamma(3)=1/3, \gamma(4)=1/8, \gamma(5)=1/20, \gamma(6)=1/48$: where Coppersmith is closest to $1$ ($m=3$), Wiedemann linear algebra requires $B^2 = p$ (no sub-$\sqrt{p}$ gain); where Wiedemann first drops below $\sqrt{p}$ ($m=6$, $B = p^{1/5} \implies B^2 = p^{2/5} < p^{1/2}$), Coppersmith has collapsed to $\gamma(6) = 1/48$.
+\end{enumerate}
+\end{theorem}
+
+Live LLL shift-lattice experiments directly on $256$-bit \texttt{secp256k1} confirm $5/5$ positive recoveries below $\alpha_{\mathrm{Copp}}$ and $5/5$ kill-switches above it. Proved factorizations (\texttt{is\_prime(proof=True)}) of \texttt{secp256k1} parameters further establish:
+\begin{itemize}
+  \item $p - 1 = 2\cdot 3\cdot 7\cdot 13441\cdot P_{237}$ has \textbf{$0$ divisors in $[2^{20}, 2^{128}]$} (ruling out $x^B=1$ subgroup Semaev-FFT on $\FF_p^\times$; even on toy $B\mid p-1$ curves, $2$D-DFT normalized entropy is $H_{\mathrm{norm}} = 0.9558$ and $m=4$ Wiedemann costs $p^{2/3} = 2^{170.7}$);
+  \item $k_{\mathrm{MOV}}(\texttt{secp256k1}) = \ord_n(p) = (n-1)/6 \approx 2^{253.4}$ and $k_{\mathrm{MOV}}(\texttt{secq256k1}) = (p-1)/6 \approx 2^{253.4}$;
+  \item $n - 1 = 2^6\cdot 3\cdot 149\cdot 631\cdot P_{57}\cdot P_{68}\cdot P_{109}$ contains a divisor $d \approx 2^{85.35}$ within $0.02$ bits of $n^{1/3}$---harmless for standard ECDSA/Schnorr, but reducing security to $2^{85.35}$ ($-41.7$ bits) under Cheon's attack~\cite{cheon2006} if a faulty protocol exposes a $k^d G$ oracle.
+\end{itemize}
+
+\section{Law 3: Riemann--Roch, Divisor-Lift NFS, Birational \& Wagner Locks}
+\label{sec:law3}
+
+Targeting the sole classically open $m \ge 6$ Point Decomposition Problem (PDP) front, four natural bypasses hit exact algebraic barriers:
+\begin{enumerate}
+  \item \textbf{Uneliminated Riemann--Roch Barrier:} Eliminating $(c_3,c_1,c_0)$ linearly from $f = P(x)-L(x)y \in \mathcal{L}(6\OO)$ leaves $3$ equations $(F_3,F_4,F_5)$ ($20,38,43$ monomials) and $2$ irreducible $c_4$-equations $G_1$ ($\deg 16$, $220$ terms) and $G_2$ ($\deg 12$, $126$ terms). Yet for full-triangular quadratic shifts over $\mathcal{M}_t$, the Howgrave--Graham budget gives $\frac{m-2}{m-1}\beta + \frac{m}{4}\alpha < \frac{1}{2}$, hence
+  \[
+  \beta_{\max} = \frac{m-1}{2(m-2)} < 1 \quad (\forall m \ge 4; \;\; \beta_{\max}=5/8 \text{ at } m=6), \qquad \alpha(\beta=1) = -\frac{2(m-3)}{m(m-1)} < 0.
+  \]
+  Live $128$-bit LLL confirms $0/15$ $\ZZ$-zero polynomials ($\mathrm{HG} = 9.38$) when $(c_2,c_4)$ are full-size. Moreover, $\SymS_6$ retains $\deg = 16$ and $960/969$ ($99.1\%$) density at generic $x_R \neq 0$ despite $3.0\times$--$3.6\times$ $\mu_3$-sparsity at $x_R=0$.
+  \item \textbf{Global LLL Divisor-Lift NFS Wall:} Across $4$ curves ($40,60,80$-bit and live $256$-bit \texttt{secp256k1}) and $m \in \{6,8,10,12\}$, global LLL lifts $F(x_R,y_R) \equiv 0 \pmod p$ produce $1{,}510/1{,}510$ ($100.0\%$) $\ZZ[x]$-irreducible $U(x)$, uniform $\FF_p$-roots ($E[r/p]=0.502$, $\mathrm{std}=0.289$), and small-split probability $2^{-1030.9}$ at $m=6$ on \texttt{secp256k1}.
+  \item \textbf{Birational Coordinate Deterioration \& Split-Tree Bridge Wall:} For any coprime rational map $x_i = N(u_i)/D(u_i)$ of degree $r = \max(\deg N, \deg D)$ (including $3$-isogenies $\phi_3,\hat{\phi}_3$ with $r=3$ and RFC~9380 SVDW with $r=2,4$), $\gamma(N/D) = \gamma(x)/r$ ($\operatorname{PGL}_2$ invariant for $r=1$), while inverse covers $u = x^r$ deteriorate exponentially as $\gamma/r^{k-1}$. Split-tree lattices ($S_4+S_4$) collapse whenever bridge size $\beta \ge 1/d_T = 1/4$ (live $256$-bit \texttt{secp256k1} LLL: $\mathrm{HG}=3.9165$, $0$ roots).
+  \item \textbf{Representation / Wagner $k$-PDP Filter Lock:} While homomorphic $(\ZZ/2^n\ZZ, +)$ allows unbalanced Wagner $k$-trees~\cite{wagner2002} down to $E_{\mathrm{total}} = 0.2500$ ($k=64$), prime-order $E(\FF_p)$ possesses no non-trivial quotient subgroups ($\operatorname{LSB}_6$ additive match rate $0.01535 \approx 1/64$, $\TVD = 0.0577$, $0.0$ bits of filtering), locking all representation algorithms at $E_{\mathrm{total}} \ge \frac{1}{2} + \alpha > 0.5000$ (and $\ge 0.5000$ batched).
+\end{enumerate}
+
+\section{Law 4: Two-World Orthogonality and Energy--Coverage Paradox}
+\label{sec:law4}
+
+Measuring additive energy $E_+$, multiplicative energy $E_\times$, and elliptic energy $E_E$ via exact Bluestein DFT across $6$ primes ($p \le 46{,}351$, $90$ experiments, $2{,}064$ asserts) plus live $256$-bit \texttt{secp256k1} ($B=36$) establishes the \textbf{Two-World Orthogonality Principle}: writing $S_{\mathrm{field}} = \max(E_+/E_+^{\mathrm{rnd}}, E_\times/E_\times^{\mathrm{rnd}})$ and $S_{\mathrm{ell}} = E_E/E_E^{\mathrm{rnd}}$, every non-$\mu_3$ factor base (AP, GP, EAP, $\mathrm{GAP}_{2\mathrm{D}}$, RANDOM) satisfies $\min(S_{\mathrm{field}}, S_{\mathrm{ell}}) \le 1.0704$ ($\le 2.88$ for $\mu_3$-closed GLV balls, with Berlekamp--Massey $\mathrm{LC} = 0.500\,B$).
+
+By Cauchy--Schwarz and Parseval, $|k\cF| \ge B^{2k}/E_k(\cF)$ with $E_k(\cF) = \frac{B^{2k}}{n}(1 + \chi_k^2(\cF))$. Thus high elliptic energy destroys sumset coverage: on live $256$-bit \texttt{secp256k1} ($B=36$), EAP ($\{kG\}$) and $\mathrm{GLV\_BALL}$ shrink $|3\cF|$ by \textbf{$79.58\times$} and \textbf{$31.13\times$}, pushing relation cost to $\ge 2^{250}$.
+
+\begin{theorem}[Necessary-and-Sufficient Prime-Field $\sqrt{p}$ Escape-Hatch Conditions]
+A $k$-PDP index calculus over $\FF_p$ beats $p^{1/2}$ if and only if four conditions hold simultaneously:
+\textbf{(K1)} $\alpha = \log_p B < 1/4$ ($k \ge 5$, Wiedemann barrier);
+\textbf{(K2)} low elliptic energy $E_E \approx 2B^2$ (quasi-random coverage);
+\textbf{(K3)} $T_{\mathrm{PDP}}(k,B) = o(p^{1/2 - 1/k})$; and
+\textbf{(K4)} a non-orthogonal $\FF_p$-algebraic bridge bypassing both MITM ($\ge 2^{132.7}$ on \texttt{secp256k1}) and Semaev B\'ezout ($\ge 2^{282.9}$).
+\end{theorem}
+
+\section{Law 5: Smart $p=n+a$ Discontinuity, Real Division, and EDS Wraparound}
+\label{sec:law5}
+
+\begin{enumerate}
+  \item \textbf{Smart $p = n + a$ Discontinuity:} For $E_7(\FF_p)$ with prime $n$, $a = p - n = t_p - 1 \equiv 0 \pmod 6$ (verified on $43/43$ primes and \texttt{secp256k1}, where $a_{\mathrm{secp}} = 2\cdot 3^2\cdot 23\cdot P_{120}$). Lifting $\tilde{E} \pmod{p^3}$ satisfies $\Psi(\tilde{Q}) - k\Psi(\tilde{G}) \equiv -a\,\delta(Q,G,k) \pmod p$ ($100\%$ verified). Moving from anomalous $a=0$~\cite{smart1999} to $a=1,2,3,4,6,12,54$ triggers a sharp discontinuous $1.0000 \to 0.0077$ phase transition: lift ambiguity makes $\delta$ uniform mod $p$, acting as a one-time pad whenever $a \neq 0 \pmod p$. Furthermore, $\gcd(n_{\mathrm{secp}}, p_{\mathrm{secp}}-1) = 1$ splits the Rosenlicht $\mathbb{G}_m$ extension ($0$-bit leak, vs.\ $48/48$ $100\%$ leak on non-split control $E_7(\FF_{379})$).
+  \item \textbf{Real Division vs.\ Trick Halving ($[2^{-1}\bmod n]Q$):} Whereas $2\mid\#E$ and $3\mid\#E$ torsion controls leak $\operatorname{parity}(k)$ ($227/227$) and $k\bmod 3$ ($110/110$) at $100\%$, on prime-order $E_7(\FF_p)$ ($22$ primes, $35{,}664$ points) the residual cubic $C_Q(x)$ has square discriminant $35{,}664/35{,}664$ ($100\%$ $A_3$ Galois constancy), all $22$ even observables have identically $0$ parity correlation, and all $68$ observables follow Weil $O(1/\sqrt{p})$ scaling (log-log slopes $0.4906$ for parity and $0.5190$ for $k\bmod 3$).
+  \item \textbf{Pre-Mod EDS/Theta Wraparound:} On minimal rank-$1$ curve $E_{-7}: y^2=x^3-7$ with generator $P_0=(2,1)$ ($\hat{h}_{\mathrm{Silv}}=0.380047$), exact wraparound $k_{\mathrm{wrap}}(p) = \sqrt{(\log p)/(2\hat{h})}$ matches empirical $|A_k| \ge p$ verbatim: \textbf{$k_{\mathrm{wrap}}(2^{256}) = 15.28$} (empirical $k=16$); for the $\ZZ$-lift of \texttt{secp256k1}'s $G$, wraparound occurs immediately at \textbf{$k=2$} ($1{,}015$-bit $|A_2|$). Post-wraparound Jacobian overflows $\{q_k\}$ have Shannon entropy $0.999988$ bit and Berlekamp--Massey complexity $\mathrm{LC} = 512/1024 = 0.5000$. While complex $\CC/\Lambda$ division is exact (error $8.04\times 10^{-36}$), the $p$-adic formal group logarithm converges only on the $1/p$ disk ($2^{-256}$ on \texttt{secp256k1}).
+\end{enumerate}
+
+\section{Constructive Bridge to Post-Quantum Isogeny Cryptography (CSIDH \& SQISign)}
+\label{sec:pqc}
+
+\begin{theorem}[Universal Supersingular $V_4$-Collapse Theorem]
+\label{thm:ss_v4}
+For every odd prime $p > 3$, either $4\mid(p-1)$ or $4\mid(p+1)$, so every supersingular elliptic curve $E/\FF_{p^2}$ (or its quadratic twist $E^t$) has full rational $4$-torsion $E[4](\FF_{p^2}) \cong (\ZZ/4\ZZ)^2$. Because Twisted Edwards $V_4$-classes are twist-invariant, \textbf{all three Twisted Edwards models of every supersingular curve over $\FF_{p^2}$ collapse unconditionally to Class~A (\texttt{AAA})}.
+\end{theorem}
+
+Verified across $532/532$ supersingular nodes ($1{,}596/1{,}596$ models, $100\%$ \texttt{AAA}) for $p \in \{419, 839, 1667, 2579, 821\}$ (all $5/5$ Ramanujan $3|\mu_2| \le 2\sqrt{2}$; $V_8$ locks identically to \texttt{A4} for $p \equiv 3,5\pmod 8$ and \texttt{A8} for $p \equiv 1,7\pmod 8$), Theorem~\ref{thm:ss_v4} establishes an honest kill-switch closing $V_4$ spectral attacks on supersingular graphs while unlocking two constructive PQC breakthroughs (Table~\ref{tab:pqc}):
+
+\begin{enumerate}
+  \item \textbf{CSIDH $\FF_p$-Spine Clustering \& $82\times$/$53\times$ Landen $\psi_4$ Speedup:} The Delfs--Galbraith $\FF_p$-rational CSIDH spine clusters strongly inside $\mathcal{G}_2(p)$ ($2{,}000$ permutation tests: $z = +2.28, +5.43, +6.18, +8.15$, $p=0.000$), and for $p\equiv 3\pmod 8$ exactly $66/66$ ($100\%$) floor curves vs.\ $0/23$ ($0\%$) surface curves admit $\FF_p$-rational Edwards models. Crucially, because Theorem~\ref{thm:ss_v4} guarantees Class~A everywhere in $\mathcal{G}_2(p)$, our closed-form projective Landen $4$-isogeny $\psi_4: E_{a,d} \to E_{a-d,-d}$ ($7\mathbf{M}+4\mathbf{S}$, zero inversions) operates unconditionally across the entire supersingular graph, outperforming Sage V\'elu $2+2$ by \textbf{$103.0\times$ / $82.0\times$} in point pushing and \textbf{$26.9\times$ / $52.9\times$} on non-backtracking $2^{96}$-isogeny chains at $128$/$256$-bit CSIDH primes.
+  \item \textbf{SQISign / KLPT $4$D Eisenstein-Quaternion Exact BDD + $\mu_6$:} On the $j=0$ maximal order $\OO_0 \subset B_{p,\infty} = (\frac{-3,-p}{\QQ})$ ($p \equiv 11 \pmod{12}$), left multiplication by $\mu_6 = \{\pm 1,\pm\omega,\pm\omega^2\}$ is isometric on left ideals $I$, giving exact \textbf{$6.00\times$} full-sphere ($3.00\times$ half-space) primality-test deduplication. Combining Exact $4$D Fincke--Pohst enumeration (\texttt{RealField(400)} Cholesky) with algebraic $V_2$-plane skipping ($V_2 = \ZZ\alpha_0 + \ZZ\omega\alpha_0$ when $N(\alpha_0)$ is composite) eliminates the $37\%$ ($37/100$) miss rate of \texttt{LLL99-box2} at $256$-bit NIST-I SQISign ($0/100$ misses in $39.47\,\mathrm{ms}$/ideal) and compresses KLPT~\cite{kohel2014_klpt} \texttt{EquivalentPrimeIdeal} quadratic output degree by \textbf{$3.09\times$} ($12.76\times$ at $64$-bit, $7.89\times$ at $128$-bit, $300/300$ ideals verified).
+\end{enumerate}
+
+\begin{table}[ht]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Constructive PQC-1 benchmarks: Landen $\psi_4$ on $128$/$256$-bit CSIDH and Exact $4$D BDD + $\mu_6$ on SQISign KLPT ($300$ ideals).}
+\label{tab:pqc}
+\begin{tabular}{@{}llccc@{}}
+\toprule
+PQC Subsystem & Benchmark Level & Baseline & Our Method & Gain / Guarantee \\
+\midrule
+CSIDH Landen $\psi_4$ (point push) & $128$ / $256$-bit $p$ & $673.6$ / $752.2\,\mathrm{ms}$ & $6.54$ / $9.18\,\mathrm{ms}$ & $\mathbf{103.0\times}$ / $\mathbf{82.0\times}$ \\
+CSIDH Landen $\psi_4$ ($2^{96}$ chain) & $128$ / $256$-bit $p$ & $1{,}181$ / $6{,}815\,\mathrm{ms}$ & $43.8$ / $128.8\,\mathrm{ms}$ & $\mathbf{26.9\times}$ / $\mathbf{52.9\times}$ \\
+SQISign KLPT ($64$-bit, $100$ id.) & KLPT-Rand (\texttt{box3}) & $34.71\,$b & $32.87\,$b ($6.45\,\mathrm{ms}$) & $-1.84\,$b ($\mathbf{12.76\times}$ quad) \\
+SQISign KLPT ($128$-bit, $100$ id.) & KLPT-Rand (\texttt{box3}) & $66.85\,$b & $65.36\,$b ($12.99\,\mathrm{ms}$) & $-1.49\,$b ($\mathbf{7.89\times}$ quad) \\
+SQISign KLPT ($256$-bit, $100$ id.) & KLPT-Rand / \texttt{box2} & $130.84\,$b ($37\%$ miss) & $130.03\,$b ($0\%$ miss, $39.5\,\mathrm{ms}$) & $\mathbf{3.09\times}$ quad, $6.00\times\,\mu_6$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Conclusion}
+
+The prime-field $\sqrt{p}$ ECDLP barrier on \texttt{secp256k1} is protected by five mutually reinforcing conservation laws---norm conservation, Coppersmith--Wiedemann scissors, Riemann--Roch/Wagner rigidity, two-world orthogonality, and arithmetic wraparound discontinuity---leaving only the $k \ge 5$ Escape-Hatch (K1--K4) classically unclosed. Conversely, the same $V_4$-isogeny and $j=0$ Eisenstein-quaternion structures yield an unconditional supersingular $V_4$-collapse theorem, $82\times$/$53\times$ faster CSIDH $4$-isogeny chains, and $3.09\times$ tighter $256$-bit SQISign KLPT prime ideals with zero misses.
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}

@@ -1,0 +1,672 @@
+{
+  "experiment": "pdp1_exp2_divisor_lift_lll_nfs",
+  "elapsed_sec": 171.264,
+  "curves": {
+    "toy_40bit": {
+      "bits": 40,
+      "p_hex_prefix": "0x80001853db",
+      "by_d": {
+        "d=3_m=6": {
+          "d": 3,
+          "m": 6,
+          "hom_lll_bits_range": [
+            5.0,
+            7.5
+          ],
+          "ideal_p_over_m_bits": 6.67,
+          "monic_kannan_bits": 7.32,
+          "ideal_p_over_m1_bits": 8.0,
+          "Z_hilbert": {
+            "tested": 200,
+            "irreducible": 200,
+            "reducible": 0,
+            "reducible_rate": 0.0,
+            "has_Z_linear_factor": 0
+          },
+          "Fp_split": {
+            "tested": 2400,
+            "full_splits": 24,
+            "empirical_split_rate": 0.01,
+            "theoretical_1_over_fact": 0.008333333333333333,
+            "ratio_emp_over_theo": 1.2,
+            "split_ec_group_law_asserted": 5,
+            "mean_linear_roots_per_G": 1.0296,
+            "zero_root_rate_vs_1_over_e": 0.355
+          },
+          "roots_uniformity_and_collisions": {
+            "total_fp_roots": 2471,
+            "mean_r_over_p": 0.5037,
+            "std_r_over_p": 0.2875,
+            "single_roots_in_0_p_1_over_m1": 0,
+            "full_splits_all_in_0_p_1_over_m1": 0,
+            "log2_theo_prob_full_small_split": -166.91,
+            "root_collisions_observed": 0,
+            "root_collisions_expected_uniform": 5.550966579761556e-06
+          },
+          "elapsed_sec": 0.763
+        },
+        "d=4_m=8": {
+          "d": 4,
+          "m": 8,
+          "hom_lll_bits_range": [
+            4.39,
+            4.58
+          ],
+          "ideal_p_over_m_bits": 5.0,
+          "monic_kannan_bits": 4.81,
+          "ideal_p_over_m1_bits": 5.71,
+          "Z_hilbert": {
+            "tested": 150,
+            "irreducible": 150,
+            "reducible": 0,
+            "reducible_rate": 0.0,
+            "has_Z_linear_factor": 0
+          },
+          "Fp_split": {
+            "tested": 5040,
+            "full_splits": 0,
+            "empirical_split_rate": 0.0,
+            "theoretical_1_over_fact": 0.0001984126984126984,
+            "ratio_emp_over_theo": 0.0,
+            "split_ec_group_law_asserted": 0,
+            "mean_linear_roots_per_G": 1.0022,
+            "zero_root_rate_vs_1_over_e": 0.3635
+          },
+          "roots_uniformity_and_collisions": {
+            "total_fp_roots": 5051,
+            "mean_r_over_p": 0.499,
+            "std_r_over_p": 0.2902,
+            "single_roots_in_0_p_1_over_m1": 1,
+            "full_splits_all_in_0_p_1_over_m1": 0,
+            "log2_theo_prob_full_small_split": -252.3,
+            "root_collisions_observed": 0,
+            "root_collisions_expected_uniform": 2.319891430170494e-05
+          },
+          "elapsed_sec": 0.449
+        },
+        "d=5_m=10": {
+          "d": 5,
+          "m": 10,
+          "hom_lll_bits_range": [
+            3.32,
+            3.81
+          ],
+          "ideal_p_over_m_bits": 4.0,
+          "monic_kannan_bits": 3.32,
+          "ideal_p_over_m1_bits": 4.44,
+          "Z_hilbert": {
+            "tested": 100,
+            "irreducible": 100,
+            "reducible": 0,
+            "reducible_rate": 0.0,
+            "has_Z_linear_factor": 0
+          },
+          "Fp_split": {
+            "tested": 1000,
+            "full_splits": 0,
+            "empirical_split_rate": 0.0,
+            "theoretical_1_over_fact": 2.7557319223985893e-06,
+            "ratio_emp_over_theo": 0.0,
+            "split_ec_group_law_asserted": 0,
+            "mean_linear_roots_per_G": 0.963,
+            "zero_root_rate_vs_1_over_e": 0.369
+          },
+          "roots_uniformity_and_collisions": {
+            "total_fp_roots": 963,
+            "mean_r_over_p": 0.5002,
+            "std_r_over_p": 0.3048,
+            "single_roots_in_0_p_1_over_m1": 0,
+            "full_splits_all_in_0_p_1_over_m1": 0,
+            "log2_theo_prob_full_small_split": -338.47,
+            "root_collisions_observed": 0,
+            "root_collisions_expected_uniform": 8.425589052098404e-07
+          },
+          "elapsed_sec": 0.096
+        },
+        "d=6_m=12": {
+          "d": 6,
+          "m": 12,
+          "hom_lll_bits_range": [
+            2.58,
+            3.17
+          ],
+          "ideal_p_over_m_bits": 3.33,
+          "monic_kannan_bits": 2.81,
+          "ideal_p_over_m1_bits": 3.64,
+          "Z_hilbert": {
+            "tested": 80,
+            "irreducible": 80,
+            "reducible": 0,
+            "reducible_rate": 0.0,
+            "has_Z_linear_factor": 0
+          },
+          "Fp_split": {
+            "tested": 1000,
+            "full_splits": 0,
+            "empirical_split_rate": 0.0,
+            "theoretical_1_over_fact": 2.505210838544172e-08,
+            "ratio_emp_over_theo": 0.0,
+            "split_ec_group_law_asserted": 0,
+            "mean_linear_roots_per_G": 1.016,
+            "zero_root_rate_vs_1_over_e": 0.356
+          },
+          "roots_uniformity_and_collisions": {
+            "total_fp_roots": 1016,
+            "mean_r_over_p": 0.5026,
+            "std_r_over_p": 0.2889,
+            "single_roots_in_0_p_1_over_m1": 0,
+            "full_splits_all_in_0_p_1_over_m1": 0,
+            "log2_theo_prob_full_small_split": -425.25,
+            "root_collisions_observed": 0,
+            "root_collisions_expected_uniform": 9.379045962662114e-07
+          },
+          "elapsed_sec": 0.106
+        }
+      }
+    },
+    "toy_60bit": {
+      "bits": 60,
+      "p_hex_prefix": "0x8000000cfd41c89",
+      "by_d": {
+        "d=3_m=6": {
+          "d": 3,
+          "m": 6,
+          "hom_lll_bits_range": [
+            8.97,
+            9.76
+          ],
+          "ideal_p_over_m_bits": 10.0,
+          "monic_kannan_bits": 8.97,
+          "ideal_p_over_m1_bits": 12.0,
+          "Z_hilbert": {
+            "tested": 150,
+            "irreducible": 150,
+            "reducible": 0,
+            "reducible_rate": 0.0,
+            "has_Z_linear_factor": 0
+          },
+          "Fp_split": {
+            "tested": 2400,
+            "full_splits": 20,
+            "empirical_split_rate": 0.008333333333333333,
+            "theoretical_1_over_fact": 0.008333333333333333,
+            "ratio_emp_over_theo": 1.0,
+            "split_ec_group_law_asserted": 5,
+            "mean_linear_roots_per_G": 0.9867,
+            "zero_root_rate_vs_1_over_e": 0.3775
+          },
+          "roots_uniformity_and_collisions": {
+            "total_fp_roots": 2368,
+            "mean_r_over_p": 0.5005,
+            "std_r_over_p": 0.2874,
+            "single_roots_in_0_p_1_over_m1": 0,
+            "full_splits_all_in_0_p_1_over_m1": 0,
+            "log2_theo_prob_full_small_split": -246.91,
+            "root_collisions_observed": 0,
+            "root_collisions_expected_uniform": 4.861611084276353e-12
+          },
+          "elapsed_sec": 0.461
+        },
+        "d=4_m=8": {
+          "d": 4,
+          "m": 8,
+          "hom_lll_bits_range": [
+            6.34,
+            7.33
+          ],
+          "ideal_p_over_m_bits": 7.5,
+          "monic_kannan_bits": 7.59,
+          "ideal_p_over_m1_bits": 8.57,
+          "Z_hilbert": {
+            "tested": 100,
+            "irreducible": 100,
+            "reducible": 0,
+            "reducible_rate": 0.0,
+            "has_Z_linear_factor": 0
+          },
+          "Fp_split": {
+            "tested": 2520,
+            "full_splits": 0,
+            "empirical_split_rate": 0.0,
+            "theoretical_1_over_fact": 0.0001984126984126984,
+            "ratio_emp_over_theo": 0.0,
+            "split_ec_group_law_asserted": 0,
+            "mean_linear_roots_per_G": 0.9921,
+            "zero_root_rate_vs_1_over_e": 0.3762
+          },
+          "roots_uniformity_and_collisions": {
+            "total_fp_roots": 2500,
+            "mean_r_over_p": 0.5016,
+            "std_r_over_p": 0.2859,
+            "single_roots_in_0_p_1_over_m1": 0,
+            "full_splits_all_in_0_p_1_over_m1": 0,
+            "log2_theo_prob_full_small_split": -372.3,
+            "root_collisions_observed": 0,
+            "root_collisions_expected_uniform": 5.418842425306102e-12
+          },
+          "elapsed_sec": 0.225
+        },
+        "d=5_m=10": {
+          "d": 5,
+          "m": 10,
+          "hom_lll_bits_range": [
+            4.75,
+            5.93
+          ],
+          "ideal_p_over_m_bits": 6.0,
+          "monic_kannan_bits": 5.86,
+          "ideal_p_over_m1_bits": 6.67,
+          "Z_hilbert": {
+            "tested": 80,
+            "irreducible": 80,
+            "reducible": 0,
+            "reducible_rate": 0.0,
+            "has_Z_linear_factor": 0
+          },
+          "Fp_split": {
+            "tested": 800,
+            "full_splits": 0,
+            "empirical_split_rate": 0.0,
+            "theoretical_1_over_fact": 2.7557319223985893e-06,
+            "ratio_emp_over_theo": 0.0,
+            "split_ec_group_law_asserted": 0,
+            "mean_linear_roots_per_G": 0.99,
+            "zero_root_rate_vs_1_over_e": 0.395
+          },
+          "roots_uniformity_and_collisions": {
+            "total_fp_roots": 792,
+            "mean_r_over_p": 0.5112,
+            "std_r_over_p": 0.2934,
+            "single_roots_in_0_p_1_over_m1": 0,
+            "full_splits_all_in_0_p_1_over_m1": 0,
+            "log2_theo_prob_full_small_split": -498.47,
+            "root_collisions_observed": 0,
+            "root_collisions_expected_uniform": 5.433778394343921e-13
+          },
+          "elapsed_sec": 0.085
+        },
+        "d=6_m=12": {
+          "d": 6,
+          "m": 12,
+          "hom_lll_bits_range": [
+            4.17,
+            4.39
+          ],
+          "ideal_p_over_m_bits": 5.0,
+          "monic_kannan_bits": 4.91,
+          "ideal_p_over_m1_bits": 5.45,
+          "Z_hilbert": {
+            "tested": 60,
+            "irreducible": 60,
+            "reducible": 0,
+            "reducible_rate": 0.0,
+            "has_Z_linear_factor": 0
+          },
+          "Fp_split": {
+            "tested": 800,
+            "full_splits": 0,
+            "empirical_split_rate": 0.0,
+            "theoretical_1_over_fact": 2.505210838544172e-08,
+            "ratio_emp_over_theo": 0.0,
+            "split_ec_group_law_asserted": 0,
+            "mean_linear_roots_per_G": 1.0075,
+            "zero_root_rate_vs_1_over_e": 0.3875
+          },
+          "roots_uniformity_and_collisions": {
+            "total_fp_roots": 806,
+            "mean_r_over_p": 0.5098,
+            "std_r_over_p": 0.2864,
+            "single_roots_in_0_p_1_over_m1": 0,
+            "full_splits_all_in_0_p_1_over_m1": 0,
+            "log2_theo_prob_full_small_split": -625.25,
+            "root_collisions_observed": 0,
+            "root_collisions_expected_uniform": 5.627703130550393e-13
+          },
+          "elapsed_sec": 0.09
+        }
+      }
+    },
+    "toy_80bit": {
+      "bits": 80,
+      "p_hex_prefix": "0x80000000024fd3028015",
+      "by_d": {
+        "d=3_m=6": {
+          "d": 3,
+          "m": 6,
+          "hom_lll_bits_range": [
+            11.91,
+            13.27
+          ],
+          "ideal_p_over_m_bits": 13.33,
+          "monic_kannan_bits": 14.89,
+          "ideal_p_over_m1_bits": 16.0,
+          "Z_hilbert": {
+            "tested": 150,
+            "irreducible": 150,
+            "reducible": 0,
+            "reducible_rate": 0.0,
+            "has_Z_linear_factor": 0
+          },
+          "Fp_split": {
+            "tested": 2400,
+            "full_splits": 19,
+            "empirical_split_rate": 0.007916666666666667,
+            "theoretical_1_over_fact": 0.008333333333333333,
+            "ratio_emp_over_theo": 0.95,
+            "split_ec_group_law_asserted": 5,
+            "mean_linear_roots_per_G": 0.9942,
+            "zero_root_rate_vs_1_over_e": 0.365
+          },
+          "roots_uniformity_and_collisions": {
+            "total_fp_roots": 2386,
+            "mean_r_over_p": 0.5053,
+            "std_r_over_p": 0.292,
+            "single_roots_in_0_p_1_over_m1": 0,
+            "full_splits_all_in_0_p_1_over_m1": 0,
+            "log2_theo_prob_full_small_split": -326.91,
+            "root_collisions_observed": 0,
+            "root_collisions_expected_uniform": 4.707162265580591e-18
+          },
+          "elapsed_sec": 2.647
+        },
+        "d=4_m=8": {
+          "d": 4,
+          "m": 8,
+          "hom_lll_bits_range": [
+            8.18,
+            10.36
+          ],
+          "ideal_p_over_m_bits": 10.0,
+          "monic_kannan_bits": 9.93,
+          "ideal_p_over_m1_bits": 11.43,
+          "Z_hilbert": {
+            "tested": 100,
+            "irreducible": 100,
+            "reducible": 0,
+            "reducible_rate": 0.0,
+            "has_Z_linear_factor": 0
+          },
+          "Fp_split": {
+            "tested": 2520,
+            "full_splits": 0,
+            "empirical_split_rate": 0.0,
+            "theoretical_1_over_fact": 0.0001984126984126984,
+            "ratio_emp_over_theo": 0.0,
+            "split_ec_group_law_asserted": 0,
+            "mean_linear_roots_per_G": 0.9901,
+            "zero_root_rate_vs_1_over_e": 0.3655
+          },
+          "roots_uniformity_and_collisions": {
+            "total_fp_roots": 2495,
+            "mean_r_over_p": 0.5037,
+            "std_r_over_p": 0.2884,
+            "single_roots_in_0_p_1_over_m1": 0,
+            "full_splits_all_in_0_p_1_over_m1": 0,
+            "log2_theo_prob_full_small_split": -492.3,
+            "root_collisions_observed": 0,
+            "root_collisions_expected_uniform": 5.147156177007947e-18
+          },
+          "elapsed_sec": 2.88
+        },
+        "d=5_m=10": {
+          "d": 5,
+          "m": 10,
+          "hom_lll_bits_range": [
+            6.79,
+            7.99
+          ],
+          "ideal_p_over_m_bits": 8.0,
+          "monic_kannan_bits": 7.76,
+          "ideal_p_over_m1_bits": 8.89,
+          "Z_hilbert": {
+            "tested": 60,
+            "irreducible": 60,
+            "reducible": 0,
+            "reducible_rate": 0.0,
+            "has_Z_linear_factor": 0
+          },
+          "Fp_split": {
+            "tested": 800,
+            "full_splits": 0,
+            "empirical_split_rate": 0.0,
+            "theoretical_1_over_fact": 2.7557319223985893e-06,
+            "ratio_emp_over_theo": 0.0,
+            "split_ec_group_law_asserted": 0,
+            "mean_linear_roots_per_G": 0.9975,
+            "zero_root_rate_vs_1_over_e": 0.3525
+          },
+          "roots_uniformity_and_collisions": {
+            "total_fp_roots": 798,
+            "mean_r_over_p": 0.4955,
+            "std_r_over_p": 0.2959,
+            "single_roots_in_0_p_1_over_m1": 0,
+            "full_splits_all_in_0_p_1_over_m1": 0,
+            "log2_theo_prob_full_small_split": -658.47,
+            "root_collisions_observed": 0,
+            "root_collisions_expected_uniform": 5.260918326651887e-19
+          },
+          "elapsed_sec": 0.967
+        },
+        "d=6_m=12": {
+          "d": 6,
+          "m": 12,
+          "hom_lll_bits_range": [
+            5.75,
+            6.15
+          ],
+          "ideal_p_over_m_bits": 6.67,
+          "monic_kannan_bits": 6.83,
+          "ideal_p_over_m1_bits": 7.27,
+          "Z_hilbert": {
+            "tested": 50,
+            "irreducible": 50,
+            "reducible": 0,
+            "reducible_rate": 0.0,
+            "has_Z_linear_factor": 0
+          },
+          "Fp_split": {
+            "tested": 800,
+            "full_splits": 0,
+            "empirical_split_rate": 0.0,
+            "theoretical_1_over_fact": 2.505210838544172e-08,
+            "ratio_emp_over_theo": 0.0,
+            "split_ec_group_law_asserted": 0,
+            "mean_linear_roots_per_G": 0.9587,
+            "zero_root_rate_vs_1_over_e": 0.3862
+          },
+          "roots_uniformity_and_collisions": {
+            "total_fp_roots": 767,
+            "mean_r_over_p": 0.5192,
+            "std_r_over_p": 0.2944,
+            "single_roots_in_0_p_1_over_m1": 0,
+            "full_splits_all_in_0_p_1_over_m1": 0,
+            "log2_theo_prob_full_small_split": -825.25,
+            "root_collisions_observed": 0,
+            "root_collisions_expected_uniform": 4.859868078463363e-19
+          },
+          "elapsed_sec": 1.051
+        }
+      }
+    },
+    "secp256k1_256bit": {
+      "bits": 256,
+      "p_hex_prefix": "0xffffffffffffffffffff",
+      "by_d": {
+        "d=3_m=6": {
+          "d": 3,
+          "m": 6,
+          "hom_lll_bits_range": [
+            41.93,
+            42.35
+          ],
+          "ideal_p_over_m_bits": 42.67,
+          "monic_kannan_bits": 50.4,
+          "ideal_p_over_m1_bits": 51.2,
+          "Z_hilbert": {
+            "tested": 100,
+            "irreducible": 100,
+            "reducible": 0,
+            "reducible_rate": 0.0,
+            "has_Z_linear_factor": 0
+          },
+          "Fp_split": {
+            "tested": 2400,
+            "full_splits": 24,
+            "empirical_split_rate": 0.01,
+            "theoretical_1_over_fact": 0.008333333333333333,
+            "ratio_emp_over_theo": 1.2,
+            "split_ec_group_law_asserted": 5,
+            "mean_linear_roots_per_G": 0.9929,
+            "zero_root_rate_vs_1_over_e": 0.3713
+          },
+          "roots_uniformity_and_collisions": {
+            "total_fp_roots": 2383,
+            "mean_r_over_p": 0.5021,
+            "std_r_over_p": 0.2843,
+            "single_roots_in_0_p_1_over_m1": 0,
+            "full_splits_all_in_0_p_1_over_m1": 0,
+            "log2_theo_prob_full_small_split": -1030.91,
+            "root_collisions_observed": 0,
+            "root_collisions_expected_uniform": 2.4510767693146963e-71
+          },
+          "elapsed_sec": 66.957
+        },
+        "d=4_m=8": {
+          "d": 4,
+          "m": 8,
+          "hom_lll_bits_range": [
+            31.24,
+            31.31
+          ],
+          "ideal_p_over_m_bits": 32.0,
+          "monic_kannan_bits": 35.45,
+          "ideal_p_over_m1_bits": 36.57,
+          "Z_hilbert": {
+            "tested": 60,
+            "irreducible": 60,
+            "reducible": 0,
+            "reducible_rate": 0.0,
+            "has_Z_linear_factor": 0
+          },
+          "Fp_split": {
+            "tested": 2000,
+            "full_splits": 0,
+            "empirical_split_rate": 0.0,
+            "theoretical_1_over_fact": 0.0001984126984126984,
+            "ratio_emp_over_theo": 0.0,
+            "split_ec_group_law_asserted": 0,
+            "mean_linear_roots_per_G": 0.9775,
+            "zero_root_rate_vs_1_over_e": 0.3635
+          },
+          "roots_uniformity_and_collisions": {
+            "total_fp_roots": 1955,
+            "mean_r_over_p": 0.4932,
+            "std_r_over_p": 0.2888,
+            "single_roots_in_0_p_1_over_m1": 0,
+            "full_splits_all_in_0_p_1_over_m1": 0,
+            "log2_theo_prob_full_small_split": -1548.3,
+            "root_collisions_observed": 0,
+            "root_collisions_expected_uniform": 1.6495384206129818e-71
+          },
+          "elapsed_sec": 57.814
+        },
+        "d=5_m=10": {
+          "d": 5,
+          "m": 10,
+          "hom_lll_bits_range": [
+            25.04,
+            25.29
+          ],
+          "ideal_p_over_m_bits": 25.6,
+          "monic_kannan_bits": 27.91,
+          "ideal_p_over_m1_bits": 28.44,
+          "Z_hilbert": {
+            "tested": 40,
+            "irreducible": 40,
+            "reducible": 0,
+            "reducible_rate": 0.0,
+            "has_Z_linear_factor": 0
+          },
+          "Fp_split": {
+            "tested": 600,
+            "full_splits": 0,
+            "empirical_split_rate": 0.0,
+            "theoretical_1_over_fact": 2.7557319223985893e-06,
+            "ratio_emp_over_theo": 0.0,
+            "split_ec_group_law_asserted": 0,
+            "mean_linear_roots_per_G": 0.93,
+            "zero_root_rate_vs_1_over_e": 0.3917
+          },
+          "roots_uniformity_and_collisions": {
+            "total_fp_roots": 558,
+            "mean_r_over_p": 0.4984,
+            "std_r_over_p": 0.2915,
+            "single_roots_in_0_p_1_over_m1": 0,
+            "full_splits_all_in_0_p_1_over_m1": 0,
+            "log2_theo_prob_full_small_split": -2066.47,
+            "root_collisions_observed": 0,
+            "root_collisions_expected_uniform": 1.342086501967342e-72
+          },
+          "elapsed_sec": 17.34
+        },
+        "d=6_m=12": {
+          "d": 6,
+          "m": 12,
+          "hom_lll_bits_range": [
+            20.17,
+            20.93
+          ],
+          "ideal_p_over_m_bits": 21.33,
+          "monic_kannan_bits": 21.98,
+          "ideal_p_over_m1_bits": 23.27,
+          "Z_hilbert": {
+            "tested": 30,
+            "irreducible": 30,
+            "reducible": 0,
+            "reducible_rate": 0.0,
+            "has_Z_linear_factor": 0
+          },
+          "Fp_split": {
+            "tested": 600,
+            "full_splits": 0,
+            "empirical_split_rate": 0.0,
+            "theoretical_1_over_fact": 2.505210838544172e-08,
+            "ratio_emp_over_theo": 0.0,
+            "split_ec_group_law_asserted": 0,
+            "mean_linear_roots_per_G": 1.0283,
+            "zero_root_rate_vs_1_over_e": 0.355
+          },
+          "roots_uniformity_and_collisions": {
+            "total_fp_roots": 617,
+            "mean_r_over_p": 0.5027,
+            "std_r_over_p": 0.2952,
+            "single_roots_in_0_p_1_over_m1": 0,
+            "full_splits_all_in_0_p_1_over_m1": 0,
+            "log2_theo_prob_full_small_split": -2585.25,
+            "root_collisions_observed": 0,
+            "root_collisions_expected_uniform": 1.641182927535928e-72
+          },
+          "elapsed_sec": 18.914
+        }
+      }
+    }
+  },
+  "calibration_16bit": {
+    "p": 33013,
+    "valid_x_count": 16444,
+    "N_tested": 1500,
+    "total_roots": 1558,
+    "full_splits": 17,
+    "collisions_observed": 80,
+    "collisions_expected_birthday": 73.76,
+    "ratio_obs_over_exp": 1.085
+  },
+  "kill_switch_theorem": {
+    "verdict": "KAPALI (NEGATİF) — DIVISOR-LIFT NFS AÇILMAZ",
+    "three_barriers": [
+      "1. Mod-p Kök Karışma Duvarı: LLL katsayıları p^(1/m) / p^(1/(m-1)) ölçeğine indirse bile G_{m-1}(x) = (U(x) mod p)/(x-x_R) kökleri F_p içinde tam tekdüze dağılır (E[r/p]=0.500, std=0.289, E[#kök]=1.000, P(split)=1/(m-1)!). Tüm (m-1) kökün [0, p^(1/(m-1))] içine düşme olasılığı 1/((m-1)! * p^(m-2)) olup gerçek secp256k1'de m=6 için 2^(-1030.9), m=8 için 2^(-1548.3)'tür.",
+      "2. Hilbert İndirgenemezlik & Rank-0 Duvarı: Global U(x) in Z[x] örneklerin %100'üne yakınında indirgenemezdir (Z-lineer çarpan=0). NFS tarzı Q[x]/(U(x)) sayı cismi pürüzsüzlüğü, E_7(Q) rank=0 olduğundan eğri grup kanununa aktarılamaz.",
+      "3. Doğum Günü Çarpışma Duvarı: Farklı LLL taban kombinasyonları arasındaki ortak kök olasılığı yalnızca ~2/p (yalnızca x^3+7=□ olan ~p/2 nokta üzerinde tam rastgele doğum günü eşiği = sqrt(p/2)); 40/60/80/256-bit'te 0 çarpışma, 16-bit kalibrasyonda tam C(M,2)/(p/2) ile birebir doğrulanmıştır."
+    ]
+  }
+}

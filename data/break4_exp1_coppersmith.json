@@ -1,0 +1,932 @@
+{
+  "elapsed_sec": 132.2,
+  "representations": {
+    "1a_S3_classic": {
+      "label": "Klasik S_3(x_1, x_2; x_R) [E_7]",
+      "dim": 2,
+      "weights": [
+        1,
+        1
+      ],
+      "num_terms": 9,
+      "total_degree": 4,
+      "num_vertices": 4,
+      "vertices": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "2",
+          "2"
+        ],
+        [
+          "0",
+          "2"
+        ],
+        [
+          "2",
+          "0"
+        ]
+      ],
+      "volume_exact": "4",
+      "centroid_exact": [
+        "1",
+        "1"
+      ],
+      "alpha_exist_exact": "1/2",
+      "alpha_exist_float": 0.5,
+      "alpha_basic_exact": "1/6",
+      "alpha_basic_float": 0.16666666666666666,
+      "alpha_opt_exact": "1/6",
+      "alpha_opt_float": 0.16666666666666666,
+      "gamma_basic_exact": "1/3",
+      "gamma_basic_float": 0.3333333333333333,
+      "gamma_opt_exact": "1/3",
+      "gamma_opt_float": 0.3333333333333333,
+      "best_cfg": {
+        "corner": [
+          "0",
+          "0"
+        ],
+        "taus": [
+          "0",
+          "0"
+        ]
+      }
+    },
+    "1b_SymS3": {
+      "label": "Simetrik SymS_3(e_1, e_2; x_R) [E_7, w=(1,2)]",
+      "dim": 2,
+      "weights": [
+        1,
+        2
+      ],
+      "num_terms": 6,
+      "total_degree": 2,
+      "num_vertices": 3,
+      "vertices": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "2",
+          "0"
+        ],
+        [
+          "0",
+          "2"
+        ]
+      ],
+      "volume_exact": "2",
+      "centroid_exact": [
+        "2/3",
+        "2/3"
+      ],
+      "alpha_exist_exact": "1/2",
+      "alpha_exist_float": 0.5,
+      "alpha_basic_exact": "1/6",
+      "alpha_basic_float": 0.16666666666666666,
+      "alpha_opt_exact": "1/6",
+      "alpha_opt_float": 0.16666666666666666,
+      "gamma_basic_exact": "1/3",
+      "gamma_basic_float": 0.3333333333333333,
+      "gamma_opt_exact": "1/3",
+      "gamma_opt_float": 0.3333333333333333,
+      "best_cfg": {
+        "corner": [
+          "0",
+          "0"
+        ],
+        "taus": [
+          "0",
+          "0"
+        ]
+      }
+    },
+    "2_S4_classic": {
+      "label": "Klasik S_4(x_1, x_2, x_3; x_R) [E_7]",
+      "dim": 3,
+      "weights": [
+        1,
+        1,
+        1
+      ],
+      "num_terms": 125,
+      "total_degree": 12,
+      "num_vertices": 8,
+      "vertices": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "4",
+          "4",
+          "4"
+        ],
+        [
+          "4",
+          "4",
+          "0"
+        ],
+        [
+          "4",
+          "0",
+          "4"
+        ],
+        [
+          "0",
+          "0",
+          "4"
+        ],
+        [
+          "4",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "4",
+          "4"
+        ],
+        [
+          "0",
+          "4",
+          "0"
+        ]
+      ],
+      "volume_exact": "64",
+      "centroid_exact": [
+        "2",
+        "2",
+        "2"
+      ],
+      "alpha_exist_exact": "1/3",
+      "alpha_exist_float": 0.3333333333333333,
+      "alpha_basic_exact": "1/24",
+      "alpha_basic_float": 0.041666666666666664,
+      "alpha_opt_exact": "1/24",
+      "alpha_opt_float": 0.041666666666666664,
+      "gamma_basic_exact": "1/8",
+      "gamma_basic_float": 0.125,
+      "gamma_opt_exact": "1/8",
+      "gamma_opt_float": 0.125,
+      "best_cfg": {
+        "corner": [
+          "0",
+          "0",
+          "0"
+        ],
+        "taus": [
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    },
+    "3_SymS4_weierstrass": {
+      "label": "Simetrik SymS_4(e_1, e_2, e_3; x_R) [E_7, w=(1,2,3)]",
+      "dim": 3,
+      "weights": [
+        1,
+        2,
+        3
+      ],
+      "num_terms": 35,
+      "total_degree": 4,
+      "num_vertices": 4,
+      "vertices": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "4",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "4",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "4"
+        ]
+      ],
+      "volume_exact": "32/3",
+      "centroid_exact": [
+        "1",
+        "1",
+        "1"
+      ],
+      "alpha_exist_exact": "1/3",
+      "alpha_exist_float": 0.3333333333333333,
+      "alpha_basic_exact": "1/24",
+      "alpha_basic_float": 0.041666666666666664,
+      "alpha_opt_exact": "1/24",
+      "alpha_opt_float": 0.041666666666666664,
+      "gamma_basic_exact": "1/8",
+      "gamma_basic_float": 0.125,
+      "gamma_opt_exact": "1/8",
+      "gamma_opt_float": 0.125,
+      "best_cfg": {
+        "corner": [
+          "0",
+          "0",
+          "0"
+        ],
+        "taus": [
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    },
+    "4a_NormSemaev_T1T2": {
+      "label": "secp256k1 42-terimli Norm-Semaev S3_tilde(T_1, T_2; T_R) [T_i=x_i^3]",
+      "dim": 2,
+      "weights": [
+        1,
+        1
+      ],
+      "num_terms": 49,
+      "total_degree": 12,
+      "num_vertices": 4,
+      "vertices": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "6",
+          "6"
+        ],
+        [
+          "6",
+          "0"
+        ],
+        [
+          "0",
+          "6"
+        ]
+      ],
+      "volume_exact": "36",
+      "centroid_exact": [
+        "3",
+        "3"
+      ],
+      "alpha_exist_exact": "1/2",
+      "alpha_exist_float": 0.5,
+      "alpha_basic_exact": "1/18",
+      "alpha_basic_float": 0.05555555555555555,
+      "alpha_opt_exact": "1/18",
+      "alpha_opt_float": 0.05555555555555555,
+      "gamma_basic_exact": "1/9",
+      "gamma_basic_float": 0.1111111111111111,
+      "gamma_opt_exact": "1/9",
+      "gamma_opt_float": 0.1111111111111111,
+      "best_cfg": {
+        "corner": [
+          "0",
+          "0"
+        ],
+        "taus": [
+          "0",
+          "0"
+        ]
+      }
+    },
+    "4b_SymNormSemaev_s1s2": {
+      "label": "Simetrik Norm-Semaev Sym(S3_tilde)(s_1(T), s_2(T); T_R) [w=(1,2)]",
+      "dim": 2,
+      "weights": [
+        1,
+        2
+      ],
+      "num_terms": 28,
+      "total_degree": 6,
+      "num_vertices": 3,
+      "vertices": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "6",
+          "0"
+        ],
+        [
+          "0",
+          "6"
+        ]
+      ],
+      "volume_exact": "18",
+      "centroid_exact": [
+        "2",
+        "2"
+      ],
+      "alpha_exist_exact": "1/2",
+      "alpha_exist_float": 0.5,
+      "alpha_basic_exact": "1/18",
+      "alpha_basic_float": 0.05555555555555555,
+      "alpha_opt_exact": "1/18",
+      "alpha_opt_float": 0.05555555555555555,
+      "gamma_basic_exact": "1/9",
+      "gamma_basic_float": 0.1111111111111111,
+      "gamma_opt_exact": "1/9",
+      "gamma_opt_float": 0.1111111111111111,
+      "best_cfg": {
+        "corner": [
+          "0",
+          "0"
+        ],
+        "taus": [
+          "0",
+          "0"
+        ]
+      }
+    },
+    "5a_orig2_T3_yonly": {
+      "label": "orig2 j=0 y-only T_3(y_1, y_2; -y_R) [E_7]",
+      "dim": 2,
+      "weights": [
+        1,
+        1
+      ],
+      "num_terms": 16,
+      "total_degree": 6,
+      "num_vertices": 4,
+      "vertices": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "3",
+          "3"
+        ],
+        [
+          "3",
+          "0"
+        ],
+        [
+          "0",
+          "3"
+        ]
+      ],
+      "volume_exact": "9",
+      "centroid_exact": [
+        "3/2",
+        "3/2"
+      ],
+      "alpha_exist_exact": "1/2",
+      "alpha_exist_float": 0.5,
+      "alpha_basic_exact": "1/9",
+      "alpha_basic_float": 0.1111111111111111,
+      "alpha_opt_exact": "1/9",
+      "alpha_opt_float": 0.1111111111111111,
+      "gamma_basic_exact": "2/9",
+      "gamma_basic_float": 0.2222222222222222,
+      "gamma_opt_exact": "2/9",
+      "gamma_opt_float": 0.2222222222222222,
+      "best_cfg": {
+        "corner": [
+          "0",
+          "0"
+        ],
+        "taus": [
+          "0",
+          "0"
+        ]
+      }
+    },
+    "5a_orig2_SymT3_yonly": {
+      "label": "orig2 j=0 y-only SymY_3(s_1, s_2; -y_R) [w=(1,2)]",
+      "dim": 2,
+      "weights": [
+        1,
+        2
+      ],
+      "num_terms": 10,
+      "total_degree": 3,
+      "num_vertices": 3,
+      "vertices": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "3",
+          "0"
+        ],
+        [
+          "0",
+          "3"
+        ]
+      ],
+      "volume_exact": "9/2",
+      "centroid_exact": [
+        "1",
+        "1"
+      ],
+      "alpha_exist_exact": "1/2",
+      "alpha_exist_float": 0.5,
+      "alpha_basic_exact": "1/9",
+      "alpha_basic_float": 0.1111111111111111,
+      "alpha_opt_exact": "1/9",
+      "alpha_opt_float": 0.1111111111111111,
+      "gamma_basic_exact": "2/9",
+      "gamma_basic_float": 0.2222222222222222,
+      "gamma_opt_exact": "2/9",
+      "gamma_opt_float": 0.2222222222222222,
+      "best_cfg": {
+        "corner": [
+          "0",
+          "0"
+        ],
+        "taus": [
+          "0",
+          "0"
+        ]
+      }
+    },
+    "5b_orig2_T4_yonly": {
+      "label": "orig2 j=0 y-only T_4(y_1, y_2, y_3; -y_R) [E_7]",
+      "dim": 3,
+      "weights": [
+        1,
+        1,
+        1
+      ],
+      "num_terms": 997,
+      "total_degree": 27,
+      "num_vertices": 8,
+      "vertices": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "9",
+          "9",
+          "9"
+        ],
+        [
+          "9",
+          "9",
+          "0"
+        ],
+        [
+          "9",
+          "0",
+          "9"
+        ],
+        [
+          "9",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "9",
+          "9"
+        ],
+        [
+          "0",
+          "9",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "9"
+        ]
+      ],
+      "volume_exact": "729",
+      "centroid_exact": [
+        "9/2",
+        "9/2",
+        "9/2"
+      ],
+      "alpha_exist_exact": "1/3",
+      "alpha_exist_float": 0.3333333333333333,
+      "alpha_basic_exact": "1/54",
+      "alpha_basic_float": 0.018518518518518517,
+      "alpha_opt_exact": "1/54",
+      "alpha_opt_float": 0.018518518518518517,
+      "gamma_basic_exact": "1/18",
+      "gamma_basic_float": 0.05555555555555555,
+      "gamma_opt_exact": "1/18",
+      "gamma_opt_float": 0.05555555555555555,
+      "best_cfg": {
+        "corner": [
+          "0",
+          "0",
+          "0"
+        ],
+        "taus": [
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    },
+    "5c_orig2_SymT4_parabola_yonly": {
+      "label": "orig2 j=0 y-only / T_4 Parabol Bileşkesi SymY_4(s_1, s_2, s_3; -y_R) [w=(1,2,3)]",
+      "dim": 3,
+      "weights": [
+        1,
+        2,
+        3
+      ],
+      "num_terms": 220,
+      "total_degree": 9,
+      "num_vertices": 4,
+      "vertices": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "9",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "9",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "9"
+        ]
+      ],
+      "volume_exact": "243/2",
+      "centroid_exact": [
+        "9/4",
+        "9/4",
+        "9/4"
+      ],
+      "alpha_exist_exact": "1/3",
+      "alpha_exist_float": 0.3333333333333333,
+      "alpha_basic_exact": "1/54",
+      "alpha_basic_float": 0.018518518518518517,
+      "alpha_opt_exact": "1/54",
+      "alpha_opt_float": 0.018518518518518517,
+      "gamma_basic_exact": "1/18",
+      "gamma_basic_float": 0.05555555555555555,
+      "gamma_opt_exact": "1/18",
+      "gamma_opt_float": 0.05555555555555555,
+      "best_cfg": {
+        "corner": [
+          "0",
+          "0",
+          "0"
+        ],
+        "taus": [
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    },
+    "5d_TwistedEdwards_SymS4": {
+      "label": "Twisted Edwards SymS_4^{Ed}(e_1, e_2, e_3; y_R) [25 monom, w=(1,2,3)]",
+      "dim": 3,
+      "weights": [
+        1,
+        2,
+        3
+      ],
+      "num_terms": 25,
+      "total_degree": 4,
+      "num_vertices": 4,
+      "vertices": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "4",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "4",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "4"
+        ]
+      ],
+      "volume_exact": "32/3",
+      "centroid_exact": [
+        "1",
+        "1",
+        "1"
+      ],
+      "alpha_exist_exact": "1/3",
+      "alpha_exist_float": 0.3333333333333333,
+      "alpha_basic_exact": "1/24",
+      "alpha_basic_float": 0.041666666666666664,
+      "alpha_opt_exact": "1/24",
+      "alpha_opt_float": 0.041666666666666664,
+      "gamma_basic_exact": "1/8",
+      "gamma_basic_float": 0.125,
+      "gamma_opt_exact": "1/8",
+      "gamma_opt_float": 0.125,
+      "best_cfg": {
+        "corner": [
+          "0",
+          "0",
+          "0"
+        ],
+        "taus": [
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    }
+  },
+  "asymptotic_m_law": [
+    {
+      "m": 3,
+      "k": 2,
+      "deg_d_m": 2,
+      "alpha_exist": "1/2",
+      "alpha_basic": "1/6",
+      "alpha_basic_float": 0.16666666666666666,
+      "gamma_basic_exact": "1/3",
+      "gamma_basic_float": 0.3333333333333333,
+      "gamma_univar_upper_exact": "1",
+      "gamma_univar_upper_float": 1.0,
+      "log2_gamma_basic": -1.585
+    },
+    {
+      "m": 4,
+      "k": 3,
+      "deg_d_m": 4,
+      "alpha_exist": "1/3",
+      "alpha_basic": "1/24",
+      "alpha_basic_float": 0.041666666666666664,
+      "gamma_basic_exact": "1/8",
+      "gamma_basic_float": 0.125,
+      "gamma_univar_upper_exact": "3/4",
+      "gamma_univar_upper_float": 0.75,
+      "log2_gamma_basic": -3
+    },
+    {
+      "m": 5,
+      "k": 4,
+      "deg_d_m": 8,
+      "alpha_exist": "1/4",
+      "alpha_basic": "1/80",
+      "alpha_basic_float": 0.0125,
+      "gamma_basic_exact": "1/20",
+      "gamma_basic_float": 0.05,
+      "gamma_univar_upper_exact": "1/2",
+      "gamma_univar_upper_float": 0.5,
+      "log2_gamma_basic": -4.3219
+    },
+    {
+      "m": 6,
+      "k": 5,
+      "deg_d_m": 16,
+      "alpha_exist": "1/5",
+      "alpha_basic": "1/240",
+      "alpha_basic_float": 0.004166666666666667,
+      "gamma_basic_exact": "1/48",
+      "gamma_basic_float": 0.020833333333333332,
+      "gamma_univar_upper_exact": "5/16",
+      "gamma_univar_upper_float": 0.3125,
+      "log2_gamma_basic": -5.585
+    },
+    {
+      "m": 7,
+      "k": 6,
+      "deg_d_m": 32,
+      "alpha_exist": "1/6",
+      "alpha_basic": "1/672",
+      "alpha_basic_float": 0.001488095238095238,
+      "gamma_basic_exact": "1/112",
+      "gamma_basic_float": 0.008928571428571428,
+      "gamma_univar_upper_exact": "3/16",
+      "gamma_univar_upper_float": 0.1875,
+      "log2_gamma_basic": -6.8074
+    },
+    {
+      "m": 8,
+      "k": 7,
+      "deg_d_m": 64,
+      "alpha_exist": "1/7",
+      "alpha_basic": "1/1792",
+      "alpha_basic_float": 0.0005580357142857143,
+      "gamma_basic_exact": "1/256",
+      "gamma_basic_float": 0.00390625,
+      "gamma_univar_upper_exact": "7/64",
+      "gamma_univar_upper_float": 0.109375,
+      "log2_gamma_basic": -8
+    },
+    {
+      "m": 9,
+      "k": 8,
+      "deg_d_m": 128,
+      "alpha_exist": "1/8",
+      "alpha_basic": "1/4608",
+      "alpha_basic_float": 0.00021701388888888888,
+      "gamma_basic_exact": "1/576",
+      "gamma_basic_float": 0.001736111111111111,
+      "gamma_univar_upper_exact": "1/16",
+      "gamma_univar_upper_float": 0.0625,
+      "log2_gamma_basic": -9.1699
+    },
+    {
+      "m": 10,
+      "k": 9,
+      "deg_d_m": 256,
+      "alpha_exist": "1/9",
+      "alpha_basic": "1/11520",
+      "alpha_basic_float": 8.680555555555556e-05,
+      "gamma_basic_exact": "1/1280",
+      "gamma_basic_float": 0.00078125,
+      "gamma_univar_upper_exact": "9/256",
+      "gamma_univar_upper_float": 0.03515625,
+      "log2_gamma_basic": -10.3219
+    }
+  ],
+  "live_lll_experiments": {
+    "curve": "GERÇEK secp256k1 (E_7 / F_p)",
+    "prime_p": "115792089237316195423570985008687907853269984665640564039457584007908834671663",
+    "prime_bits": 256,
+    "tests": [
+      {
+        "dim_L": 49,
+        "t": 3,
+        "extra_shifts": [
+          0,
+          0
+        ],
+        "hg_det_ratio_to_pt": 0.9819,
+        "best_l1_logp_over_t": 0.9611,
+        "num_exact_Z_zero_polys": 10,
+        "recovered_true_root": true,
+        "case": "S3_classic_secp256k1_alpha_0.110000000000000",
+        "alpha_tested": 0.11,
+        "expected_success": true
+      },
+      {
+        "dim_L": 49,
+        "t": 3,
+        "extra_shifts": [
+          0,
+          0
+        ],
+        "hg_det_ratio_to_pt": 1.2019,
+        "best_l1_logp_over_t": 1,
+        "num_exact_Z_zero_polys": 0,
+        "recovered_true_root": false,
+        "case": "S3_classic_secp256k1_alpha_0.220000000000000",
+        "alpha_tested": 0.22,
+        "expected_success": false
+      },
+      {
+        "dim_L": 45,
+        "t": 4,
+        "extra_shifts": [
+          0,
+          0
+        ],
+        "hg_det_ratio_to_pt": 0.9748,
+        "best_l1_logp_over_t": 0.9777,
+        "num_exact_Z_zero_polys": 10,
+        "recovered_true_root": true,
+        "case": "SymS3_secp256k1_alpha_0.125000000000000",
+        "alpha_tested": 0.125,
+        "expected_success": true
+      },
+      {
+        "dim_L": 45,
+        "t": 4,
+        "extra_shifts": [
+          0,
+          0
+        ],
+        "hg_det_ratio_to_pt": 1.1648,
+        "best_l1_logp_over_t": 1,
+        "num_exact_Z_zero_polys": 0,
+        "recovered_true_root": false,
+        "case": "SymS3_secp256k1_alpha_0.220000000000000",
+        "alpha_tested": 0.22,
+        "expected_success": false
+      },
+      {
+        "dim_L": 49,
+        "t": 2,
+        "extra_shifts": [
+          0,
+          0
+        ],
+        "hg_det_ratio_to_pt": 1.0065,
+        "best_l1_logp_over_t": 0.9897,
+        "num_exact_Z_zero_polys": 10,
+        "recovered_true_root": true,
+        "case": "orig2_T3_yonly_secp256k1_alpha_0.0600000000000000",
+        "alpha_tested": 0.06,
+        "expected_success": true
+      },
+      {
+        "dim_L": 49,
+        "t": 2,
+        "extra_shifts": [
+          0,
+          0
+        ],
+        "hg_det_ratio_to_pt": 1.2465,
+        "best_l1_logp_over_t": 1,
+        "num_exact_Z_zero_polys": 0,
+        "recovered_true_root": false,
+        "case": "orig2_T3_yonly_secp256k1_alpha_0.140000000000000",
+        "alpha_tested": 0.14,
+        "expected_success": false
+      },
+      {
+        "dim_L": 91,
+        "t": 2,
+        "extra_shifts": [
+          0,
+          0
+        ],
+        "hg_det_ratio_to_pt": 0.9801,
+        "best_l1_logp_over_t": 0.9906,
+        "num_exact_Z_zero_polys": 10,
+        "recovered_true_root": true,
+        "case": "SymNormSemaev_secp256k1_alpha_0.0220000000000000",
+        "alpha_tested": 0.022,
+        "expected_success": true
+      },
+      {
+        "dim_L": 91,
+        "t": 2,
+        "extra_shifts": [
+          0,
+          0
+        ],
+        "hg_det_ratio_to_pt": 1.2985,
+        "best_l1_logp_over_t": 1,
+        "num_exact_Z_zero_polys": 0,
+        "recovered_true_root": false,
+        "case": "SymNormSemaev_secp256k1_alpha_0.0750000000000000",
+        "alpha_tested": 0.075,
+        "expected_success": false
+      },
+      {
+        "dim_L": 165,
+        "t": 2,
+        "extra_shifts": [
+          0,
+          0,
+          0
+        ],
+        "hg_det_ratio_to_pt": 0.9843,
+        "best_l1_logp_over_t": 0.9299,
+        "num_exact_Z_zero_polys": 30,
+        "recovered_true_root": true,
+        "case": "SymS4_3var_E7_200b_alpha_0.0130000000000000",
+        "alpha_tested": 0.013,
+        "expected_success": true
+      },
+      {
+        "dim_L": 165,
+        "t": 2,
+        "extra_shifts": [
+          0,
+          0,
+          0
+        ],
+        "hg_det_ratio_to_pt": 1.2668,
+        "best_l1_logp_over_t": 1,
+        "num_exact_Z_zero_polys": 0,
+        "recovered_true_root": false,
+        "case": "SymS4_3var_E7_200b_alpha_0.0600000000000000",
+        "alpha_tested": 0.06,
+        "expected_success": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,1101 @@
+{
+  "experiment": "exp2_reverse_engineering_high_ee",
+  "elapsed_seconds": 1.06,
+  "total_assertions_passed": 885,
+  "reference_unfiltered_lc": {
+    "pure_AP_LC": 2,
+    "pure_GP_LC": 1
+  },
+  "results": [
+    {
+      "p": 1249,
+      "n": 1303,
+      "is_amicable": true,
+      "B_target": 36,
+      "eds_and_divpoly": {
+        "verified_k_up_to": 36,
+        "eds_ward_recurrence_verified": true,
+        "sum_deg_psi_1_to_B": 9462,
+        "deg_psi_B": 646,
+        "lc_eds_seq": 18,
+        "lc_eds_over_B": 0.5,
+        "lc_x_kG_seq": 18,
+        "lc_x_kG_over_B": 0.5
+      },
+      "bases": {
+        "EAP": {
+          "B": 36,
+          "Bx": 36,
+          "meta": {},
+          "energies": {
+            "E_add": 3812,
+            "E_add_over_rand": 0.9961,
+            "E_mul": 3820,
+            "E_mul_over_rand": 0.9979,
+            "E_E": 31116,
+            "E_E_over_rand": 8.2439,
+            "S_field": 0.9979,
+            "S_ell": 8.2439,
+            "dual_orthogonality_min": 0.9979
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 2.7957,
+            "M_mul_over_sqrtBx": 2.5629,
+            "M_E_over_sqrtB": 5.9925,
+            "M_E_over_B": 0.9987
+          },
+          "vanishing_poly": {
+            "degree": 36,
+            "nnz_ratio": 1.0,
+            "lc_phi": 19,
+            "lc_phi_ratio": 0.5135,
+            "lc_seq": 18,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": null
+          }
+        },
+        "GLV_BALL": {
+          "B": 36,
+          "Bx": 18,
+          "meta": {
+            "R2": 9
+          },
+          "energies": {
+            "E_add": 738,
+            "E_add_over_rand": 1.0469,
+            "E_mul": 1782,
+            "E_mul_over_rand": 2.5276,
+            "E_E": 20580,
+            "E_E_over_rand": 5.4525,
+            "S_field": 2.5276,
+            "S_ell": 5.4525,
+            "dual_orthogonality_min": 2.5276
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 2.4572,
+            "M_mul_over_sqrtBx": 3.614,
+            "M_E_over_sqrtB": 5.6921,
+            "M_E_over_B": 0.9487
+          },
+          "vanishing_poly": {
+            "degree": 18,
+            "nnz_ratio": 0.3684,
+            "lc_phi": 10,
+            "lc_phi_ratio": 0.5263,
+            "lc_seq": 9,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": {
+              "num_c_orbits": 6,
+              "exact_x3j_vanishing_asserted": true,
+              "reduced_Phi_c_nnz_ratio": 1.0,
+              "reduced_Phi_c_lc_ratio": 0.5714
+            }
+          }
+        },
+        "GAP_2D": {
+          "B": 36,
+          "Bx": 36,
+          "meta": {
+            "B1": 6,
+            "B2": 6,
+            "step": 36
+          },
+          "energies": {
+            "E_add": 3700,
+            "E_add_over_rand": 0.9668,
+            "E_mul": 3948,
+            "E_mul_over_rand": 1.0313,
+            "E_E": 21316,
+            "E_E_over_rand": 5.6475,
+            "S_field": 1.0313,
+            "S_ell": 5.6475,
+            "dual_orthogonality_min": 1.0313
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 2.7641,
+            "M_mul_over_sqrtBx": 2.6466,
+            "M_E_over_sqrtB": 5.7394,
+            "M_E_over_B": 0.9566
+          },
+          "vanishing_poly": {
+            "degree": 36,
+            "nnz_ratio": 1.0,
+            "lc_phi": 19,
+            "lc_phi_ratio": 0.5135,
+            "lc_seq": 18,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": null
+          }
+        },
+        "AP": {
+          "B": 36,
+          "Bx": 36,
+          "meta": {},
+          "energies": {
+            "E_add": 19568,
+            "E_add_over_rand": 5.113,
+            "E_mul": 4068,
+            "E_mul_over_rand": 1.0627,
+            "E_E": 3664,
+            "E_E_over_rand": 0.9707,
+            "S_field": 5.113,
+            "S_ell": 0.9707,
+            "dual_orthogonality_min": 0.9707
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 5.9778,
+            "M_mul_over_sqrtBx": 3.0253,
+            "M_E_over_sqrtB": 2.6957,
+            "M_E_over_B": 0.4493
+          },
+          "vanishing_poly": {
+            "degree": 36,
+            "nnz_ratio": 1.0,
+            "lc_phi": 19,
+            "lc_phi_ratio": 0.5135,
+            "lc_seq": 18,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": null
+          }
+        },
+        "GP": {
+          "B": 36,
+          "Bx": 36,
+          "meta": {
+            "kind": "multiplicative_subgroup",
+            "subgroup_order": 96
+          },
+          "energies": {
+            "E_add": 3764,
+            "E_add_over_rand": 0.9835,
+            "E_mul": 19146,
+            "E_mul_over_rand": 5.0014,
+            "E_E": 4040,
+            "E_E_over_rand": 1.0704,
+            "S_field": 5.0014,
+            "S_ell": 1.0704,
+            "dual_orthogonality_min": 1.0704
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 2.5124,
+            "M_mul_over_sqrtBx": 6.0,
+            "M_E_over_sqrtB": 2.9105,
+            "M_E_over_B": 0.4851
+          },
+          "vanishing_poly": {
+            "degree": 36,
+            "nnz_ratio": 1.0,
+            "lc_phi": 19,
+            "lc_phi_ratio": 0.5135,
+            "lc_seq": 16,
+            "lc_seq_ratio": 0.4444,
+            "glv_reduced": null
+          }
+        },
+        "RANDOM": {
+          "B": 36,
+          "Bx": 36,
+          "meta": {},
+          "energies": {
+            "E_add": 3780,
+            "E_add_over_rand": 0.9877,
+            "E_mul": 3752,
+            "E_mul_over_rand": 0.9801,
+            "E_E": 3560,
+            "E_E_over_rand": 0.9432,
+            "S_field": 0.9877,
+            "S_ell": 0.9432,
+            "dual_orthogonality_min": 0.9432
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 2.7909,
+            "M_mul_over_sqrtBx": 2.4488,
+            "M_E_over_sqrtB": 2.297,
+            "M_E_over_B": 0.3828
+          },
+          "vanishing_poly": {
+            "degree": 36,
+            "nnz_ratio": 1.0,
+            "lc_phi": 19,
+            "lc_phi_ratio": 0.5135,
+            "lc_seq": 18,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": null
+          }
+        }
+      }
+    },
+    {
+      "p": 5953,
+      "n": 6091,
+      "is_amicable": true,
+      "B_target": 48,
+      "eds_and_divpoly": {
+        "verified_k_up_to": 48,
+        "eds_ward_recurrence_verified": true,
+        "sum_deg_psi_1_to_B": 21400,
+        "deg_psi_B": 1150,
+        "lc_eds_seq": 24,
+        "lc_eds_over_B": 0.5,
+        "lc_x_kG_seq": 24,
+        "lc_x_kG_over_B": 0.5
+      },
+      "bases": {
+        "EAP": {
+          "B": 48,
+          "Bx": 48,
+          "meta": {},
+          "energies": {
+            "E_add": 5344,
+            "E_add_over_rand": 0.9869,
+            "E_mul": 5368,
+            "E_mul_over_rand": 0.9913,
+            "E_E": 73744,
+            "E_E_over_rand": 13.6675,
+            "S_field": 0.9913,
+            "S_ell": 13.6675,
+            "dual_orthogonality_min": 0.9913
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 2.889,
+            "M_mul_over_sqrtBx": 2.9443,
+            "M_E_over_sqrtB": 6.9275,
+            "M_E_over_B": 0.9999
+          },
+          "vanishing_poly": {
+            "degree": 48,
+            "nnz_ratio": 1.0,
+            "lc_phi": 25,
+            "lc_phi_ratio": 0.5102,
+            "lc_seq": 24,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": null
+          }
+        },
+        "GLV_BALL": {
+          "B": 42,
+          "Bx": 21,
+          "meta": {
+            "R2": 12
+          },
+          "energies": {
+            "E_add": 885,
+            "E_add_over_rand": 0.9937,
+            "E_mul": 2457,
+            "E_mul_over_rand": 2.7587,
+            "E_E": 32190,
+            "E_E_over_rand": 8.1025,
+            "S_field": 2.7587,
+            "S_ell": 8.1025,
+            "dual_orthogonality_min": 2.7587
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 2.9046,
+            "M_mul_over_sqrtBx": 4.0675,
+            "M_E_over_sqrtB": 6.3951,
+            "M_E_over_B": 0.9868
+          },
+          "vanishing_poly": {
+            "degree": 21,
+            "nnz_ratio": 0.3636,
+            "lc_phi": 12,
+            "lc_phi_ratio": 0.5455,
+            "lc_seq": 11,
+            "lc_seq_ratio": 0.5238,
+            "glv_reduced": {
+              "num_c_orbits": 7,
+              "exact_x3j_vanishing_asserted": true,
+              "reduced_Phi_c_nnz_ratio": 1.0,
+              "reduced_Phi_c_lc_ratio": 0.5
+            }
+          }
+        },
+        "GAP_2D": {
+          "B": 42,
+          "Bx": 42,
+          "meta": {
+            "B1": 7,
+            "B2": 6,
+            "step": 78
+          },
+          "energies": {
+            "E_add": 3922,
+            "E_add_over_rand": 0.9844,
+            "E_mul": 3866,
+            "E_mul_over_rand": 0.9703,
+            "E_E": 33726,
+            "E_E_over_rand": 8.4892,
+            "S_field": 0.9844,
+            "S_ell": 8.4892,
+            "dual_orthogonality_min": 0.9844
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 2.6591,
+            "M_mul_over_sqrtBx": 2.5965,
+            "M_E_over_sqrtB": 6.4197,
+            "M_E_over_B": 0.9906
+          },
+          "vanishing_poly": {
+            "degree": 42,
+            "nnz_ratio": 1.0,
+            "lc_phi": 22,
+            "lc_phi_ratio": 0.5116,
+            "lc_seq": 21,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": null
+          }
+        },
+        "AP": {
+          "B": 48,
+          "Bx": 48,
+          "meta": {},
+          "energies": {
+            "E_add": 39576,
+            "E_add_over_rand": 7.3087,
+            "E_mul": 6472,
+            "E_mul_over_rand": 1.1952,
+            "E_E": 5552,
+            "E_E_over_rand": 1.029,
+            "S_field": 7.3087,
+            "S_ell": 1.029,
+            "dual_orthogonality_min": 1.029
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 6.9255,
+            "M_mul_over_sqrtBx": 3.3894,
+            "M_E_over_sqrtB": 2.972,
+            "M_E_over_B": 0.429
+          },
+          "vanishing_poly": {
+            "degree": 48,
+            "nnz_ratio": 1.0,
+            "lc_phi": 25,
+            "lc_phi_ratio": 0.5102,
+            "lc_seq": 24,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": null
+          }
+        },
+        "GP": {
+          "B": 48,
+          "Bx": 48,
+          "meta": {
+            "kind": "multiplicative_subgroup",
+            "subgroup_order": 124
+          },
+          "energies": {
+            "E_add": 5740,
+            "E_add_over_rand": 1.06,
+            "E_mul": 47080,
+            "E_mul_over_rand": 8.6942,
+            "E_E": 5408,
+            "E_E_over_rand": 1.0023,
+            "S_field": 8.6942,
+            "S_ell": 1.0023,
+            "dual_orthogonality_min": 1.0023
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 3.1143,
+            "M_mul_over_sqrtBx": 6.9282,
+            "M_E_over_sqrtB": 3.0597,
+            "M_E_over_B": 0.4416
+          },
+          "vanishing_poly": {
+            "degree": 48,
+            "nnz_ratio": 1.0,
+            "lc_phi": 25,
+            "lc_phi_ratio": 0.5102,
+            "lc_seq": 24,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": null
+          }
+        },
+        "RANDOM": {
+          "B": 48,
+          "Bx": 48,
+          "meta": {},
+          "energies": {
+            "E_add": 5428,
+            "E_add_over_rand": 1.0024,
+            "E_mul": 5398,
+            "E_mul_over_rand": 0.9968,
+            "E_E": 5308,
+            "E_E_over_rand": 0.9838,
+            "S_field": 1.0024,
+            "S_ell": 0.9838,
+            "dual_orthogonality_min": 0.9838
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 3.2316,
+            "M_mul_over_sqrtBx": 2.7822,
+            "M_E_over_sqrtB": 2.8541,
+            "M_E_over_B": 0.4119
+          },
+          "vanishing_poly": {
+            "degree": 48,
+            "nnz_ratio": 1.0,
+            "lc_phi": 25,
+            "lc_phi_ratio": 0.5102,
+            "lc_seq": 24,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": null
+          }
+        }
+      }
+    },
+    {
+      "p": 14629,
+      "n": 14401,
+      "is_amicable": false,
+      "B_target": 54,
+      "eds_and_divpoly": {
+        "verified_k_up_to": 54,
+        "eds_ward_recurrence_verified": true,
+        "sum_deg_psi_1_to_B": 29988,
+        "deg_psi_B": 1456,
+        "lc_eds_seq": 27,
+        "lc_eds_over_B": 0.5,
+        "lc_x_kG_seq": 27,
+        "lc_x_kG_over_B": 0.5
+      },
+      "bases": {
+        "EAP": {
+          "B": 54,
+          "Bx": 54,
+          "meta": {},
+          "energies": {
+            "E_add": 6262,
+            "E_add_over_rand": 0.988,
+            "E_mul": 6298,
+            "E_mul_over_rand": 0.9937,
+            "E_E": 104994,
+            "E_E_over_rand": 16.5429,
+            "S_field": 0.9937,
+            "S_ell": 16.5429,
+            "dual_orthogonality_min": 0.9937
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 2.8272,
+            "M_mul_over_sqrtBx": 3.2516,
+            "M_E_over_sqrtB": 7.3483,
+            "M_E_over_B": 1.0
+          },
+          "vanishing_poly": {
+            "degree": 54,
+            "nnz_ratio": 1.0,
+            "lc_phi": 28,
+            "lc_phi_ratio": 0.5091,
+            "lc_seq": 27,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": null
+          }
+        },
+        "GLV_BALL": {
+          "B": 54,
+          "Bx": 27,
+          "meta": {
+            "R2": 13
+          },
+          "energies": {
+            "E_add": 1479,
+            "E_add_over_rand": 1.0098,
+            "E_mul": 4131,
+            "E_mul_over_rand": 2.8204,
+            "E_E": 70170,
+            "E_E_over_rand": 11.056,
+            "S_field": 2.8204,
+            "S_ell": 11.056,
+            "dual_orthogonality_min": 2.8204
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 2.7939,
+            "M_mul_over_sqrtBx": 4.3659,
+            "M_E_over_sqrtB": 7.2971,
+            "M_E_over_B": 0.993
+          },
+          "vanishing_poly": {
+            "degree": 27,
+            "nnz_ratio": 0.3571,
+            "lc_phi": 15,
+            "lc_phi_ratio": 0.5357,
+            "lc_seq": 14,
+            "lc_seq_ratio": 0.5185,
+            "glv_reduced": {
+              "num_c_orbits": 9,
+              "exact_x3j_vanishing_asserted": true,
+              "reduced_Phi_c_nnz_ratio": 1.0,
+              "reduced_Phi_c_lc_ratio": 0.5
+            }
+          }
+        },
+        "GAP_2D": {
+          "B": 49,
+          "Bx": 49,
+          "meta": {
+            "B1": 7,
+            "B2": 7,
+            "step": 120
+          },
+          "energies": {
+            "E_add": 5169,
+            "E_add_over_rand": 1.0074,
+            "E_mul": 5073,
+            "E_mul_over_rand": 0.9887,
+            "E_E": 53361,
+            "E_E_over_rand": 10.3873,
+            "S_field": 1.0074,
+            "S_ell": 10.3873,
+            "dual_orthogonality_min": 1.0074
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 2.9573,
+            "M_mul_over_sqrtBx": 3.098,
+            "M_E_over_sqrtB": 6.9617,
+            "M_E_over_B": 0.9945
+          },
+          "vanishing_poly": {
+            "degree": 49,
+            "nnz_ratio": 1.0,
+            "lc_phi": 25,
+            "lc_phi_ratio": 0.5,
+            "lc_seq": 25,
+            "lc_seq_ratio": 0.5102,
+            "glv_reduced": null
+          }
+        },
+        "AP": {
+          "B": 54,
+          "Bx": 54,
+          "meta": {},
+          "energies": {
+            "E_add": 60882,
+            "E_add_over_rand": 9.606,
+            "E_mul": 7482,
+            "E_mul_over_rand": 1.1805,
+            "E_E": 6398,
+            "E_E_over_rand": 1.0081,
+            "S_field": 9.606,
+            "S_ell": 1.0081,
+            "dual_orthogonality_min": 1.0081
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 7.348,
+            "M_mul_over_sqrtBx": 3.5645,
+            "M_E_over_sqrtB": 2.9755,
+            "M_E_over_B": 0.4049
+          },
+          "vanishing_poly": {
+            "degree": 54,
+            "nnz_ratio": 1.0,
+            "lc_phi": 28,
+            "lc_phi_ratio": 0.5091,
+            "lc_seq": 27,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": null
+          }
+        },
+        "GP": {
+          "B": 54,
+          "Bx": 54,
+          "meta": {
+            "kind": "multiplicative_subgroup",
+            "subgroup_order": 106
+          },
+          "energies": {
+            "E_add": 6698,
+            "E_add_over_rand": 1.0568,
+            "E_mul": 81480,
+            "E_mul_over_rand": 12.8559,
+            "E_E": 6238,
+            "E_E_over_rand": 0.9829,
+            "S_field": 12.8559,
+            "S_ell": 0.9829,
+            "dual_orthogonality_min": 0.9829
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 2.9416,
+            "M_mul_over_sqrtBx": 7.3485,
+            "M_E_over_sqrtB": 3.1831,
+            "M_E_over_B": 0.4332
+          },
+          "vanishing_poly": {
+            "degree": 54,
+            "nnz_ratio": 1.0,
+            "lc_phi": 28,
+            "lc_phi_ratio": 0.5091,
+            "lc_seq": 27,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": null
+          }
+        },
+        "RANDOM": {
+          "B": 54,
+          "Bx": 54,
+          "meta": {},
+          "energies": {
+            "E_add": 6318,
+            "E_add_over_rand": 0.9969,
+            "E_mul": 6244,
+            "E_mul_over_rand": 0.9852,
+            "E_E": 6350,
+            "E_E_over_rand": 1.0005,
+            "S_field": 0.9969,
+            "S_ell": 1.0005,
+            "dual_orthogonality_min": 0.9969
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 3.3028,
+            "M_mul_over_sqrtBx": 2.9172,
+            "M_E_over_sqrtB": 3.4005,
+            "M_E_over_B": 0.4627
+          },
+          "vanishing_poly": {
+            "degree": 54,
+            "nnz_ratio": 1.0,
+            "lc_phi": 28,
+            "lc_phi_ratio": 0.5091,
+            "lc_seq": 27,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": null
+          }
+        }
+      }
+    },
+    {
+      "p": 24151,
+      "n": 23929,
+      "is_amicable": true,
+      "B_target": 60,
+      "eds_and_divpoly": {
+        "verified_k_up_to": 60,
+        "eds_ward_recurrence_verified": true,
+        "sum_deg_psi_1_to_B": 40610,
+        "deg_psi_B": 1798,
+        "lc_eds_seq": 30,
+        "lc_eds_over_B": 0.5,
+        "lc_x_kG_seq": 30,
+        "lc_x_kG_over_B": 0.5
+      },
+      "bases": {
+        "EAP": {
+          "B": 60,
+          "Bx": 60,
+          "meta": {},
+          "energies": {
+            "E_add": 7576,
+            "E_add_over_rand": 0.9892,
+            "E_mul": 7620,
+            "E_mul_over_rand": 0.9949,
+            "E_E": 144020,
+            "E_E_over_rand": 18.7925,
+            "S_field": 0.9949,
+            "S_ell": 18.7925,
+            "dual_orthogonality_min": 0.9949
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 2.9239,
+            "M_mul_over_sqrtBx": 2.9629,
+            "M_E_over_sqrtB": 7.7459,
+            "M_E_over_B": 1.0
+          },
+          "vanishing_poly": {
+            "degree": 60,
+            "nnz_ratio": 1.0,
+            "lc_phi": 31,
+            "lc_phi_ratio": 0.5082,
+            "lc_seq": 30,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": null
+          }
+        },
+        "GLV_BALL": {
+          "B": 60,
+          "Bx": 30,
+          "meta": {
+            "R2": 16
+          },
+          "energies": {
+            "E_add": 1770,
+            "E_add_over_rand": 0.9826,
+            "E_mul": 5130,
+            "E_mul_over_rand": 2.8479,
+            "E_E": 96540,
+            "E_E_over_rand": 12.597,
+            "S_field": 2.8479,
+            "S_ell": 12.597,
+            "dual_orthogonality_min": 2.8479
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 2.7849,
+            "M_mul_over_sqrtBx": 4.8226,
+            "M_E_over_sqrtB": 7.7098,
+            "M_E_over_B": 0.9953
+          },
+          "vanishing_poly": {
+            "degree": 30,
+            "nnz_ratio": 0.3548,
+            "lc_phi": 16,
+            "lc_phi_ratio": 0.5161,
+            "lc_seq": 15,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": {
+              "num_c_orbits": 10,
+              "exact_x3j_vanishing_asserted": true,
+              "reduced_Phi_c_nnz_ratio": 1.0,
+              "reduced_Phi_c_lc_ratio": 0.5455
+            }
+          }
+        },
+        "GAP_2D": {
+          "B": 56,
+          "Bx": 56,
+          "meta": {
+            "B1": 8,
+            "B2": 7,
+            "step": 154
+          },
+          "energies": {
+            "E_add": 6612,
+            "E_add_over_rand": 1.0005,
+            "E_mul": 6542,
+            "E_mul_over_rand": 0.9899,
+            "E_E": 79464,
+            "E_E_over_rand": 12.0174,
+            "S_field": 1.0005,
+            "S_ell": 12.0174,
+            "dual_orthogonality_min": 1.0005
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 2.9762,
+            "M_mul_over_sqrtBx": 2.9916,
+            "M_E_over_sqrtB": 7.4589,
+            "M_E_over_B": 0.9967
+          },
+          "vanishing_poly": {
+            "degree": 56,
+            "nnz_ratio": 1.0,
+            "lc_phi": 29,
+            "lc_phi_ratio": 0.5088,
+            "lc_seq": 28,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": null
+          }
+        },
+        "AP": {
+          "B": 60,
+          "Bx": 60,
+          "meta": {},
+          "energies": {
+            "E_add": 86872,
+            "E_add_over_rand": 11.3426,
+            "E_mul": 11728,
+            "E_mul_over_rand": 1.5313,
+            "E_E": 7680,
+            "E_E_over_rand": 1.0021,
+            "S_field": 11.3426,
+            "S_ell": 1.0021,
+            "dual_orthogonality_min": 1.0021
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 7.7457,
+            "M_mul_over_sqrtBx": 4.5263,
+            "M_E_over_sqrtB": 3.0744,
+            "M_E_over_B": 0.3969
+          },
+          "vanishing_poly": {
+            "degree": 60,
+            "nnz_ratio": 1.0,
+            "lc_phi": 31,
+            "lc_phi_ratio": 0.5082,
+            "lc_seq": 30,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": null
+          }
+        },
+        "GP": {
+          "B": 60,
+          "Bx": 60,
+          "meta": {
+            "kind": "multiplicative_subgroup",
+            "subgroup_order": 115
+          },
+          "energies": {
+            "E_add": 7564,
+            "E_add_over_rand": 0.9876,
+            "E_mul": 114172,
+            "E_mul_over_rand": 14.9071,
+            "E_E": 7712,
+            "E_E_over_rand": 1.0063,
+            "S_field": 14.9071,
+            "S_ell": 1.0063,
+            "dual_orthogonality_min": 1.0063
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 2.9269,
+            "M_mul_over_sqrtBx": 7.746,
+            "M_E_over_sqrtB": 2.9499,
+            "M_E_over_B": 0.3808
+          },
+          "vanishing_poly": {
+            "degree": 60,
+            "nnz_ratio": 1.0,
+            "lc_phi": 31,
+            "lc_phi_ratio": 0.5082,
+            "lc_seq": 30,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": null
+          }
+        },
+        "RANDOM": {
+          "B": 60,
+          "Bx": 60,
+          "meta": {},
+          "energies": {
+            "E_add": 7628,
+            "E_add_over_rand": 0.996,
+            "E_mul": 7612,
+            "E_mul_over_rand": 0.9939,
+            "E_E": 7576,
+            "E_E_over_rand": 0.9886,
+            "S_field": 0.996,
+            "S_ell": 0.9886,
+            "dual_orthogonality_min": 0.9886
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 3.1159,
+            "M_mul_over_sqrtBx": 3.1761,
+            "M_E_over_sqrtB": 3.0804,
+            "M_E_over_B": 0.3977
+          },
+          "vanishing_poly": {
+            "degree": 60,
+            "nnz_ratio": 1.0,
+            "lc_phi": 31,
+            "lc_phi_ratio": 0.5082,
+            "lc_seq": 30,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": null
+          }
+        }
+      }
+    },
+    {
+      "p": 46351,
+      "n": 46279,
+      "is_amicable": true,
+      "B_target": 72,
+      "eds_and_divpoly": {
+        "verified_k_up_to": 72,
+        "eds_ward_recurrence_verified": true,
+        "sum_deg_psi_1_to_B": 68820,
+        "deg_psi_B": 2590,
+        "lc_eds_seq": 36,
+        "lc_eds_over_B": 0.5,
+        "lc_x_kG_seq": 36,
+        "lc_x_kG_over_B": 0.5
+      },
+      "bases": {
+        "EAP": {
+          "B": 72,
+          "Bx": 72,
+          "meta": {},
+          "energies": {
+            "E_add": 10768,
+            "E_add_over_rand": 0.9915,
+            "E_mul": 10892,
+            "E_mul_over_rand": 1.003,
+            "E_E": 248856,
+            "E_E_over_rand": 22.9135,
+            "S_field": 1.003,
+            "S_ell": 22.9135,
+            "dual_orthogonality_min": 1.003
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 3.1122,
+            "M_mul_over_sqrtBx": 3.2539,
+            "M_E_over_sqrtB": 8.4852,
+            "M_E_over_B": 1.0
+          },
+          "vanishing_poly": {
+            "degree": 72,
+            "nnz_ratio": 1.0,
+            "lc_phi": 37,
+            "lc_phi_ratio": 0.5068,
+            "lc_seq": 36,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": null
+          }
+        },
+        "GLV_BALL": {
+          "B": 72,
+          "Bx": 36,
+          "meta": {
+            "R2": 19
+          },
+          "energies": {
+            "E_add": 2568,
+            "E_add_over_rand": 0.9914,
+            "E_mul": 7452,
+            "E_mul_over_rand": 2.8769,
+            "E_E": 166200,
+            "E_E_over_rand": 15.3029,
+            "S_field": 2.8769,
+            "S_ell": 15.3029,
+            "dual_orthogonality_min": 2.8769
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 3.081,
+            "M_mul_over_sqrtBx": 4.8103,
+            "M_E_over_sqrtB": 8.4606,
+            "M_E_over_B": 0.9971
+          },
+          "vanishing_poly": {
+            "degree": 36,
+            "nnz_ratio": 0.3514,
+            "lc_phi": 19,
+            "lc_phi_ratio": 0.5135,
+            "lc_seq": 18,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": {
+              "num_c_orbits": 12,
+              "exact_x3j_vanishing_asserted": true,
+              "reduced_Phi_c_nnz_ratio": 1.0,
+              "reduced_Phi_c_lc_ratio": 0.5385
+            }
+          }
+        },
+        "GAP_2D": {
+          "B": 72,
+          "Bx": 72,
+          "meta": {
+            "B1": 8,
+            "B2": 9,
+            "step": 215
+          },
+          "energies": {
+            "E_add": 10808,
+            "E_add_over_rand": 0.9952,
+            "E_mul": 10876,
+            "E_mul_over_rand": 1.0015,
+            "E_E": 168216,
+            "E_E_over_rand": 15.4885,
+            "S_field": 1.0015,
+            "S_ell": 15.4885,
+            "dual_orthogonality_min": 1.0015
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 3.6488,
+            "M_mul_over_sqrtBx": 3.4372,
+            "M_E_over_sqrtB": 8.4648,
+            "M_E_over_B": 0.9976
+          },
+          "vanishing_poly": {
+            "degree": 72,
+            "nnz_ratio": 1.0,
+            "lc_phi": 37,
+            "lc_phi_ratio": 0.5068,
+            "lc_seq": 36,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": null
+          }
+        },
+        "AP": {
+          "B": 72,
+          "Bx": 72,
+          "meta": {},
+          "energies": {
+            "E_add": 114016,
+            "E_add_over_rand": 10.4989,
+            "E_mul": 14356,
+            "E_mul_over_rand": 1.3219,
+            "E_E": 10900,
+            "E_E_over_rand": 1.0036,
+            "S_field": 10.4989,
+            "S_ell": 1.0036,
+            "dual_orthogonality_min": 1.0036
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 8.4851,
+            "M_mul_over_sqrtBx": 4.7901,
+            "M_E_over_sqrtB": 3.1008,
+            "M_E_over_B": 0.3654
+          },
+          "vanishing_poly": {
+            "degree": 72,
+            "nnz_ratio": 1.0,
+            "lc_phi": 37,
+            "lc_phi_ratio": 0.5068,
+            "lc_seq": 36,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": null
+          }
+        },
+        "GP": {
+          "B": 72,
+          "Bx": 72,
+          "meta": {
+            "kind": "multiplicative_subgroup",
+            "subgroup_order": 150
+          },
+          "energies": {
+            "E_add": 11352,
+            "E_add_over_rand": 1.0453,
+            "E_mul": 184104,
+            "E_mul_over_rand": 16.9528,
+            "E_E": 10896,
+            "E_E_over_rand": 1.0033,
+            "S_field": 16.9528,
+            "S_ell": 1.0033,
+            "dual_orthogonality_min": 1.0033
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 3.2085,
+            "M_mul_over_sqrtBx": 8.4853,
+            "M_E_over_sqrtB": 3.2106,
+            "M_E_over_B": 0.3784
+          },
+          "vanishing_poly": {
+            "degree": 72,
+            "nnz_ratio": 1.0,
+            "lc_phi": 32,
+            "lc_phi_ratio": 0.4384,
+            "lc_seq": 27,
+            "lc_seq_ratio": 0.375,
+            "glv_reduced": null
+          }
+        },
+        "RANDOM": {
+          "B": 72,
+          "Bx": 72,
+          "meta": {},
+          "energies": {
+            "E_add": 10872,
+            "E_add_over_rand": 1.0011,
+            "E_mul": 10880,
+            "E_mul_over_rand": 1.0019,
+            "E_E": 10936,
+            "E_E_over_rand": 1.0069,
+            "S_field": 1.0019,
+            "S_ell": 1.0069,
+            "dual_orthogonality_min": 1.0019
+          },
+          "spectra": {
+            "M_add_over_sqrtBx": 3.0963,
+            "M_mul_over_sqrtBx": 3.3548,
+            "M_E_over_sqrtB": 3.2304,
+            "M_E_over_B": 0.3807
+          },
+          "vanishing_poly": {
+            "degree": 72,
+            "nnz_ratio": 1.0,
+            "lc_phi": 37,
+            "lc_phi_ratio": 0.5068,
+            "lc_seq": 36,
+            "lc_seq_ratio": 0.5,
+            "glv_reduced": null
+          }
+        }
+      }
+    }
+  ]
+}

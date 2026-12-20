@@ -1,0 +1,164 @@
+{
+  "elapsed_sec": 13.48,
+  "secp256k1_certified_invariants": {
+    "p_bits": 256,
+    "n_bits": 256,
+    "t_p": "432420386565659656852420866390673177327",
+    "t_n": "-432420386565659656852420866390673177325",
+    "b_p": "303414439467246543595250775667605759171",
+    "b_p_bits": 128,
+    "b_p_factors_5primes": [
+      {
+        "prime": "3",
+        "exp": 1,
+        "bits": 2
+      },
+      {
+        "prime": "79",
+        "exp": 1,
+        "bits": 7
+      },
+      {
+        "prime": "349",
+        "exp": 1,
+        "bits": 9
+      },
+      {
+        "prime": "2698097",
+        "exp": 1,
+        "bits": 22
+      },
+      {
+        "prime": "1359580455984873519493666411",
+        "exp": 1,
+        "bits": 91
+      }
+    ],
+    "kohel_volcano_depth_all_5_primes": 1,
+    "E7_Q_conductor_N_E": 21168,
+    "E7_Q_modular_degree_known": 1296,
+    "E7_Q_rank": 0,
+    "E7_Q_torsion": 1,
+    "E7_Q_sha_order": 1,
+    "solinas_poly": "T^8 - T - 977",
+    "solinas_root_inflation_bits_x": 69.53,
+    "solinas_root_inflation_bits_disc": 417.15,
+    "exact_MOV_embedding_deg_secp256k1": {
+      "k_mov": "19298681539552699237261830834781317975472927379845817397100860523586360249056",
+      "k_mov_bits": 254,
+      "index_in_n_minus_1": "6"
+    },
+    "exact_MOV_embedding_deg_secq256k1": {
+      "k_mov": "19298681539552699237261830834781317975544997444273427339909597334651472445277",
+      "k_mov_bits": 254,
+      "index_in_p_minus_1": "6"
+    },
+    "generic_mu6_pollard_log2_ops": 127.0333
+  },
+  "crack_anatomy_matrix_8": [
+    {
+      "id": 1,
+      "mechanism": "Solinas Asalı p = 2^256 - 2^32 - 977 & O_L-Xedni / SNFS",
+      "required_threshold": "Diskriminant normu <= 1..2 * log2(p) (~256..512 bit) ve rank(E_tilde) >= 3 kolay kaldırma",
+      "best_achieved": "Z-Xedni: 5.98x (r=1), 11.29x (r=2), 19.36x (r=3); Solinas O_L-Xedni: 7.55x / 14.01x / 23.42x (+402..+1039 bit CEZA!)",
+      "quantitative_gap": "6x..19x diskriminant normu (+1,275..+4,400 bit); Solinas 977^7 kök-şişmesi (+417 bit) zarar verir",
+      "wall_class": "KALICI DUVAR (İdeal Norm Korunumu + Arşimetçi Kök-Şişme Teoremi)",
+      "required_miracle": "İdeal norm korunumunu ve |rho_k| = 977^{1/8} > 1 şişmesini delmeden p-katlı kaldırmayı O(1) yüksekliğe indirmek (cebirsel olarak imkânsız)"
+    },
+    {
+      "id": 2,
+      "mechanism": "j = 0 / Z[omega] CM Endomorfizması (mu_6 Simetri + GLV + Hex-Kangaroo)",
+      "required_threshold": "Asimptotik üssü < 0.500 indirmek (ör. O(p^{0.45}) = 2^{115})",
+      "best_achieved": "Kısıtsız: sqrt(pi*n/12) = 2^{127.033} (üs 0.5000, yalnızca -1.29 bit sabit!); kısıtlı 2D-GLV: 0.737*sqrt(W) (üs 0.5000)",
+      "quantitative_gap": "Üs kazancı = 0.000 (sabit çarpan sqrt(6) = 2.45x; kara-kutu alt sınırı Omega(sqrt(n/6)) sabit!)",
+      "wall_class": "KALICI DUVAR (Shoup-Nechaev + Otomorfizm Jenerik Grup Alt Sınırı)",
+      "required_miracle": "Kara-kutu modelinden çıkıp grup işlemini beyaz-kutu faktör tabanıyla parçalamak (mu_6 tek başına 6x'ten fazlasını veremez)"
+    },
+    {
+      "id": 3,
+      "mechanism": "Amicable (Dost) Çift (pi_p + pi_n = 1, E_7(Z/pnZ) Çapraz-Anomal & 2B Ağ)",
+      "required_threshold": "Bölünmeyen Ext^1_{Z[omega]}(Z[omega]/pi_n, Z[omega]/pi_p) != 0 (Smart p-adik log) VEYA düşük dereceli psi_{pi_p}",
+      "best_achieved": "gcd(p, n) = 1 => Ext^1 = 0 (tüm deformasyonlarda %100 bölünür, 0 bit DLP sızıntısı!); deg_u(psi_{pi_p}) = (p-1)/6 ~ 2^{253.4}",
+      "quantitative_gap": "SONSUZ (kesin kohomolojik/şematik imkânsızlık: Spec(Z/(pn)^2) bağlantısız!)",
+      "wall_class": "KALICI DUVAR (Teorem: Kohomolojik Katılık & Şematik Bağlantısızlık)",
+      "required_miracle": "gcd(p, n) = 1 iken Ext^1(Z/n, Z/p) != 0 üretmek (temel homolojik cebirle çelişir -> 0 olasılık)"
+    },
+    {
+      "id": 4,
+      "mechanism": "Modüler Parametrizasyon (X_0(21168) -> E_7, deg(phi) = 1296, f_21168, BSD |Sha|=1)",
+      "required_threshold": "rank(E_7(Q)) >= 1 (küçük yükseklikli rasyonel taban) VEYA Heegner noktası kaldırma derecesi O(log p)",
+      "best_achieved": "rank(E_7(Q)) = 0, E_7(Q)_tors = {O}, |Sha| = 1; rastgele P in E_7(F_p) için Heegner sınıf sayısı h(D) >= p => |D| >= p^2",
+      "quantitative_gap": "p / deg(phi) = 2^{245.7} kat; Heegner diskriminantı ~ 2^{512}",
+      "wall_class": "KALICI DUVAR (BSD Rank=0 & Brauer-Siegel h(D) ~ sqrt(|D|) Büyümesi)",
+      "required_miracle": "Rank-0 eğri üzerinde F_p noktalarını düşük dereceli global Heegner/modüler noktalara polinom zamanda kaldırmak"
+    },
+    {
+      "id": 5,
+      "mechanism": "5-Asallı Kohel Volkanı (|b_p| = 3*79*349*2698097*P_91b) & MOV Gömme Derecesi",
+      "required_threshold": "MOV/Frey-Rück eşleşme için k_MOV <= 50 VEYA DLP'yi zayıflatan izojeni yürüyüşü",
+      "best_achieved": "Exact k_MOV(secp256k1) = 2^254 (neredeyse tam n-1!); tüm 5 asalda v_l(b_p)=1 (derinlik=1), izojeni DLP ve k_MOV değişmezi!",
+      "quantitative_gap": "log2(k_MOV) = 254 bit (gerekli <= 5.6 bit'e karşı +248 bit duvar!); 288-eğri atlası tek grup",
+      "wall_class": "KALICI DUVAR (Exact MOV Gömme Derecesi & İzojeni DLP-Değişmezliği)",
+      "required_miracle": "Eşleşme için k_MOV'u düşüremeyen izojeninin yerine n'yi değiştiren (artık izojeni olmayan!) bir harita kurmak"
+    },
+    {
+      "id": 6,
+      "mechanism": "p±1, n±1 Çarpanları & Çarpımsal Alt-Grup (x^B = 1) Semaev-FFT / Cheon",
+      "required_threshold": "Standart ECDLP: B | (p-1), B <= p^{1/5} = 2^{51.2} VE ilişki başı o(B) çözücü; (Cheon için ek k^d G oracle)",
+      "best_achieved": "p-1'de [2^20..2^128] arası 0 bölen (2^19.1100000000000 ve 2^237); MITM O(p^2/3)=2^170.700000000000; [n-1'de d=2^85.3500000000000 -> yalnızca Cheon d-SDH oracle'lı modelde 2^85.35!]",
+      "quantitative_gap": "Standart ECDLP'de +43.6 bit algoritma (Wiedemann B^2) + 66.2 bit alt-grup yokluğu! (Sum-Product 2D-DFT H_norm=0.956)",
+      "wall_class": "ÇİFT KİLİT DUVAR (p-1 Asal Boşluğu + Wiedemann B^2 + Sum-Product Engeli) [Cheon: sadece yanlış oracle protokolünde!]",
+      "required_miracle": "Hem p-1 dışı faktör tabanı hem m>=6 eliptik-kSUM için Sum-Product engelini delen o(B) çözücü (bkz. Mekanizma #7)"
+    },
+    {
+      "id": 7,
+      "mechanism": "★ Semaev / Norm-Semaev / T_4 Coppersmith & Asal-Cisim İndeks Kalkülüsü (PDP, m >= 6)",
+      "required_threshold": "(a) Coppersmith gamma = a_Copp/a_exist >= 1.0; (b) Alt-sqrt(p) için ZORUNLU m >= 6 (B <= p^{1/5} = 2^{51.2}, B^2 = 2^{102.4}) ve ilişki başı < B = 2^{51.2} op PDP çözücüsü!",
+      "best_achieved": "Coppersmith: en iyi S_3/SymS_3 gamma = 1/3 (0.3333, 3x boşluk!), S_4/SymS_4/Ed gamma = 1/8 (0.1250), Norm-Semaev 1/9 (0.1111), T_4-y 1/18 (0.0556), m=6 gamma = 1/48 (0.0208); m->inf: gamma(m) = 1/(m*2^(m-3)) -> 0!",
+      "quantitative_gap": "S_3 Coppersmith'te yalnızca 3x (1.58 bit oran) — AMA m=3 Wiedemann B^2=p! Alt-sqrt(p) için m>=6 PDP'de gamma=1/48 (48x) ve derece 2^{m-2}=16 üstel duvarı",
+      "wall_class": "★ EN DAR AÇIK KLASİK CEPHE (İmkânsızlık ispatı YOK — yalnızca bilinen Coppersmith/Gröbner/Weil yöntemleri yetersiz!)",
+      "required_miracle": "Asal cisim F_p üzerinde S_m'nin 2^{m-2} derece patlamasını aşan YENİ bir pürüzsüz faktör-tabanı koordinatı (x^B=1 ve [0,B] dışı) + m>=6 için o(p^{1/5}) Nokta Ayrıştırma (PDP) algoritması!"
+    },
+    {
+      "id": 8,
+      "mechanism": "★★ Kuantum (Shor / Regev-Ekerå Kafes Hibriti) & Kuantum-Dequantization / Düşük-Derinlikli Devre",
+      "required_threshold": "(a) Kuantum donanım: ~2,330 mantıksal kubit + ~10^{10} Toffoli (Shor/Häner) veya Regev-Ekerå O(d^{3/2}) düşük-derinlik + BKZ; (b) Klasik Dequantization: QFT dual periyot örneklemesinin klasik simülasyonu",
+      "best_achieved": "Algoritmik boşluk: 0.00 BİT (polinom zaman O((log p)^3) / O((log p)^{3/2}) ZATEN VAR!); donanım: ~50-100 mantıksal kubit (~25x-50x ölçek farkı). Klasik dequantization: O(sqrt(p)) Abelian-HSP duvarı!",
+      "quantitative_gap": "Matematiksel boşluk = 0 BİT (kuantumda kırık!); Donanım boşluğu ~ 25x-50x mantıksal kubit; Klasik dequantization boşluğu = tam 127 bit",
+      "wall_class": "★★ MUTLAK EN DAR ÇATLAK (Kuantumda matematiksel duvar YOK — tek bariyer fiziksel ölçekleme!)",
+      "required_miracle": "(a) Kuantum: Hata-düzeltmeli ~2,330 mantıksal kubit mühendisliği; (b) Klasik Dequantization: QFT olmadan L^perp dual periyot kafesinden kısa vektör örneklemek (= DLP/LWE kırıcı mucize)"
+    }
+  ],
+  "multi_curve_low_depth_and_quantum": {
+    "parallel_low_depth_classical_rho": {
+      "processors_M_example": "2^40",
+      "wall_clock_depth_log2": 87.033,
+      "total_work_M_times_T_log2": 127.0333,
+      "breaks_sqrt_p_work": false,
+      "note": "van Oorschot-Wiener paralelleştirme derinliği M kat düşürür ama toplam iş Theta(sqrt(n)) kesin değişmez."
+    },
+    "multi_curve_union_amicable_and_isogeny_atlas": {
+      "amicable_pair_secp_plus_secq": "Farklı karakteristikli (p != n) ayrık gruplar -> ortak ilişki veya faktör tabanı 0!",
+      "kohel_288_curve_isogeny_atlas": "İzojeni phi: E_7 -> E' grup izomorfizmasıdır (n asal) -> 288 eğri tek bir DLP örneğidir (0 bit kazanç)!",
+      "multi_target_K_bitcoin_pubkeys_example": {
+        "K_targets": "2^22 (~4.2M açık anahtar)",
+        "cost_for_first_key_log2": 116.033,
+        "cost_for_specific_single_key_log2": 127.0333,
+        "note": "Çok-hedefli Pollard-rho ilk anahtarı sqrt(K) hızlandırır (2^116), belirli tek hedefi hızlandırmaz."
+      }
+    },
+    "regev_2023_ekera_2024_quantum_lattice_parameters": {
+      "d_dimension_sqrt_log2_n": 16,
+      "quantum_circuit_depth_scaling": "O(n^{3/2}) -> Regev: O(d^{3/2} * ...) tek çalıştırma yerine d+4 düşük-derinlikli çalıştırma + klasik BKZ/LLL",
+      "logical_qubits_shor_haner_2020": 2330,
+      "toffoli_count_approx_log2": 33.2,
+      "dequantization_obstruction": "Regev kafesinde post-processing (LLL/BKZ) zaten klasiktir; ancak girişteki periyodik dual vektörlerin (a_i * k + b_i ~ 0 mod n, kısa gürültülü!) üretimi QFT girişimine dayanır. Klasik olarak rastgele (a_i, b_i) ile kısa dual vektör üretmek tam olarak gizli-sayı / DLP problemine indirgenir."
+    }
+  },
+  "final_diagnosis": {
+    "absolute_narrowest_crack": "Mekanizma #8 — Kuantum Shor / Regev-Ekerå Kafes Hibriti (0 bit matematiksel boşluk; yalnızca ~25x-50x mantıksal kubit mühendislik ölçeği)",
+    "narrowest_classical_mathematical_crack": "Mekanizma #7 — Asal Cisim F_p Üzerinde m >= 6 (B <= p^{1/5}) Semaev / İndeks Kalkülüsü Nokta Ayrıştırma Problemi (PDP) [imkânsızlık teoremiyle kapalı OLMAYAN tek klasik cephe!]",
+    "sharpest_classical_structural_paradox": "Coppersmith-Wiedemann Makas Paradoksu: Coppersmith'in varoluş eşiğine en yakın olduğu yer m=3 (gamma = 1/3, yalnızca 3x boşluk!) ama m=3'te faktör tabanı B = p^{1/2} olduğu için Wiedemann lineer cebiri B^2 = p olup sqrt(p)'yi KIRAMAZ! Buna karşın Wiedemann B^2 = p^{2/(m-1)} < p^{1/2} eşiğinin açıldığı ilk nokta m = 6 (B = p^{1/5} = 2^{51.2}, B^2 = 2^{102.4}) iken, orada Coppersmith boşluğu gamma(6) = 1/(6 * 2^3) = 1/48'e (ve m -> inf'da 1/(m*2^{m-3}) -> 0'a) üstel olarak çöker!",
+    "protocol_only_concrete_bit_loss": "Mekanizma #6 (n-1 Asimetrisi): secp256k1'in n-1 çarpanlamasındaki d = 2^85.35 böleni (n^{1/3}'e 0.02 bit fark!), YALNIZCA k^d G oracle'ı sızdıran yanlış protokollerde Cheon saldırısıyla güvenliği 2^127.03 -> 2^85.35'ye (-41.7 bit) düşürür (standart ECDSA/Schnorr etkilenmez)."
+  }
+}

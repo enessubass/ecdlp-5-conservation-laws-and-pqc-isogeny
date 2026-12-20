@@ -1,0 +1,62 @@
+{
+  "package": "repo11_ecdlp_5_conservation_laws_and_pqc_isogeny",
+  "title": "Five Structural Conservation Laws of Prime-Field ECDLP on secp256k1 and Constructive Bridges to Post-Quantum Isogeny Cryptography (CSIDH & SQISign)",
+  "target_venues": ["Journal of Cryptology", "EUROCRYPT", "PQCrypto"],
+  "author": "Enes Subas",
+  "lean4": {
+    "bundled_lean_files": 0,
+    "verification_mode": "100pct_assert_sagemath_and_python_certificates"
+  },
+  "law1_solinas_and_whitebox": {
+    "solinas_r2_fit": 0.98614,
+    "secp256k1_coeff_compression": 8.23,
+    "secp256k1_norm_penalty_bits_r1_r2_r3": [402, 696, 1039],
+    "whitebox_rational_deg_floor": "floor(M/2) on 35/35 instances",
+    "bivariate_ideal_lock": "delta_min = delta_sym = sqrt(2n) + O(1) on 20/20 curves",
+    "anomalous_mu3_sparsity": 0.333,
+    "non_anomalous_density": [0.974, 1.0]
+  },
+  "law2_coppersmith_wiedemann_and_factors": {
+    "gamma_formula": "gamma(m) = 1 / (m * 2^(m-3))",
+    "gamma_values": {"m3": "1/3", "m4": "1/8", "m5": "1/20", "m6": "1/48"},
+    "secp256k1_p_minus_1_divisors_20_to_128bit": 0,
+    "secp256k1_exact_k_MOV": "(n-1)/6 (~2^253.4)",
+    "secp256k1_cheon_n_minus_1_oracle_cost_bits": 85.35,
+    "subgroup_2d_dft_entropy_B128": 0.9558
+  },
+  "law3_riemann_roch_birational_and_wagner": {
+    "riemann_roch_beta_max": "(m-1) / (2*(m-2)) (< 1 for all m >= 4; 5/8 at m=6)",
+    "divisor_lift_Z_irreducibility": "1510/1510 (100.0%)",
+    "secp256k1_m6_small_split_prob": "2^-1030.9",
+    "birational_deterioration": "gamma(N/D) = gamma / max(deg N, deg D)",
+    "inverse_cover_deterioration": "gamma(u=x^r) = gamma / r^(k-1)",
+    "wagner_prime_order_ec_lower_bound": 0.5,
+    "wagner_lsb6_tvd": 0.0577
+  },
+  "law4_two_world_orthogonality_and_paradox": {
+    "orthogonality_bound_non_mu3": 1.0704,
+    "secp256k1_eap_3F_collapse": "79.58x",
+    "secp256k1_glv_3F_collapse": "31.13x",
+    "escape_hatch_conditions": ["K1: alpha < 1/4 (k >= 5)", "K2: low E_E (quasi-random coverage)", "K3: T_PDP = o(p^(1/2 - 1/k))", "K4: non-orthogonal F_p algebraic bridge"]
+  },
+  "law5_smart_realdiv_and_wraparound": {
+    "smart_phase_transition": "1.0000 (a=0) -> 0.0077 (a=1) discontinuous OTP mask",
+    "secp256k1_a_mod_6": 0,
+    "real_division_A3_constancy": "35664/35664 (100%)",
+    "observables_weil_slopes": {"parity": 0.4906, "mod3": 0.5190},
+    "eds_wraparound_E_neg7_256bit": 15.279,
+    "eds_wraparound_secp256k1_G": 2,
+    "post_wrap_berlekamp_massey_lc": 0.5
+  },
+  "pqc1_isogeny_bridge": {
+    "supersingular_v4_collapse_class_A": "1596/1596 (100.0%) across 532/532 nodes",
+    "csidh_spine_z_scores": [2.28, 5.43, 6.18, 8.15],
+    "csidh_floor_vs_surface_Fp_edwards": "66/66 (100%) vs 0/23 (0%) for p = 3 mod 8",
+    "landen_psi4_point_push_speedup_128_256bit": [103.0, 82.0],
+    "landen_psi4_2p96_chain_speedup_128_256bit": [26.9, 52.9],
+    "sqisign_klpt_4d_bdd_ideals_verified": "300/300",
+    "sqisign_klpt_mu6_dedup": 6.0,
+    "sqisign_klpt_256bit_miss_rate_vs_lll99_box2": "0/100 vs 37/100",
+    "sqisign_klpt_256bit_quadratic_degree_compression": "3.09x (39.47 ms/ideal)"
+  }
+}

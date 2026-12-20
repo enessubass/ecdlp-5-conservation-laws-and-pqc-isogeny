@@ -1,0 +1,395 @@
+{
+  "elapsed_sec": 13.01,
+  "secp256k1_factorizations": {
+    "p-1": {
+      "num_distinct_primes": 5,
+      "total_divisors": 32,
+      "factors": [
+        {
+          "prime": "2",
+          "bits": 2,
+          "exp": 1
+        },
+        {
+          "prime": "3",
+          "bits": 2,
+          "exp": 1
+        },
+        {
+          "prime": "7",
+          "bits": 3,
+          "exp": 1
+        },
+        {
+          "prime": "13441",
+          "bits": 14,
+          "exp": 1
+        },
+        {
+          "prime": "205115282021455665897114700593932402728804164701536103180137503955397371",
+          "bits": 237,
+          "exp": 1
+        }
+      ],
+      "largest_prime_bits": 237,
+      "cofactor_excl_largest_bits": 19.11,
+      "divisors_in_20_to_128_bits_count": 0,
+      "closest_to_one_third": {
+        "target_bits": 85.333,
+        "divisor": "564522",
+        "divisor_bits": 19.107,
+        "abs_bit_gap": 66.227,
+        "largest_prime_factor_bits": 14
+      },
+      "closest_to_one_fourth": {
+        "target_bits": 64.0,
+        "divisor": "564522",
+        "divisor_bits": 19.107,
+        "abs_bit_gap": 44.893
+      },
+      "cheon_strong_dh_optimum": {
+        "best_d": "564522",
+        "best_d_bits": 19.107,
+        "log2_cost_sqrt_n_over_d_plus_d": 118.447
+      }
+    },
+    "p+1": {
+      "num_distinct_primes": 4,
+      "total_divisors": 40,
+      "factors": [
+        {
+          "prime": "2",
+          "bits": 2,
+          "exp": 4
+        },
+        {
+          "prime": "7322137",
+          "bits": 23,
+          "exp": 1
+        },
+        {
+          "prime": "45422601869677",
+          "bits": 46,
+          "exp": 1
+        },
+        {
+          "prime": "21759506893163426790183529804034058295931507131047955271",
+          "bits": 184,
+          "exp": 1
+        }
+      ],
+      "largest_prime_bits": 184,
+      "cofactor_excl_largest_bits": 72.17,
+      "divisors_in_20_to_128_bits_count": 15,
+      "closest_to_one_third": {
+        "target_bits": 85.333,
+        "divisor": "5321448220579698235984",
+        "divisor_bits": 72.172,
+        "abs_bit_gap": 13.161,
+        "largest_prime_factor_bits": 46
+      },
+      "closest_to_one_fourth": {
+        "target_bits": 64.0,
+        "divisor": "332590513786231139749",
+        "divisor_bits": 68.172,
+        "abs_bit_gap": 4.172
+      },
+      "cheon_strong_dh_optimum": {
+        "best_d": "5321448220579698235984",
+        "best_d_bits": 72.172,
+        "log2_cost_sqrt_n_over_d_plus_d": 91.914
+      }
+    },
+    "n-1": {
+      "num_distinct_primes": 7,
+      "total_divisors": 448,
+      "factors": [
+        {
+          "prime": "2",
+          "bits": 2,
+          "exp": 6
+        },
+        {
+          "prime": "3",
+          "bits": 2,
+          "exp": 1
+        },
+        {
+          "prime": "149",
+          "bits": 8,
+          "exp": 1
+        },
+        {
+          "prime": "631",
+          "bits": 10,
+          "exp": 1
+        },
+        {
+          "prime": "107361793816595537",
+          "bits": 57,
+          "exp": 1
+        },
+        {
+          "prime": "174723607534414371449",
+          "bits": 68,
+          "exp": 1
+        },
+        {
+          "prime": "341948486974166000522343609283189",
+          "bits": 109,
+          "exp": 1
+        }
+      ],
+      "largest_prime_bits": 109,
+      "cofactor_excl_largest_bits": 147.92,
+      "divisors_in_20_to_128_bits_count": 176,
+      "closest_to_one_third": {
+        "target_bits": 85.333,
+        "divisor": "49282016570334314367790593",
+        "divisor_bits": 85.349,
+        "abs_bit_gap": 0.016,
+        "largest_prime_factor_bits": 68
+      },
+      "closest_to_one_fourth": {
+        "target_bits": 64.0,
+        "divisor": "20613464412786343104",
+        "divisor_bits": 64.16,
+        "abs_bit_gap": 0.16
+      },
+      "cheon_strong_dh_optimum": {
+        "best_d": "49282016570334314367790593",
+        "best_d_bits": 85.349,
+        "log2_cost_sqrt_n_over_d_plus_d": 85.349
+      }
+    },
+    "n+1": {
+      "num_distinct_primes": 6,
+      "total_divisors": 64,
+      "factors": [
+        {
+          "prime": "2",
+          "bits": 2,
+          "exp": 1
+        },
+        {
+          "prime": "13",
+          "bits": 4,
+          "exp": 1
+        },
+        {
+          "prime": "83",
+          "bits": 7,
+          "exp": 1
+        },
+        {
+          "prime": "45751",
+          "bits": 16,
+          "exp": 1
+        },
+        {
+          "prime": "509879",
+          "bits": 19,
+          "exp": 1
+        },
+        {
+          "prime": "2300168931843757888934889794142140465088020300168077349902139959",
+          "bits": 211,
+          "exp": 1
+        }
+      ],
+      "largest_prime_bits": 211,
+      "cofactor_excl_largest_bits": 45.52,
+      "divisors_in_20_to_128_bits_count": 19,
+      "closest_to_one_third": {
+        "target_bits": 85.333,
+        "divisor": "50340689170382",
+        "divisor_bits": 45.517,
+        "abs_bit_gap": 39.817,
+        "largest_prime_factor_bits": 19
+      },
+      "closest_to_one_fourth": {
+        "target_bits": 64.0,
+        "divisor": "50340689170382",
+        "divisor_bits": 45.517,
+        "abs_bit_gap": 18.483
+      },
+      "cheon_strong_dh_optimum": {
+        "best_d": "50340689170382",
+        "best_d_bits": 45.517,
+        "log2_cost_sqrt_n_over_d_plus_d": 105.242
+      }
+    }
+  },
+  "symbolic_s3_s4_proof": {
+    "S3_deg_X": 2.0,
+    "S3_disc_X_identity": "16 * (x1^3 + B) * (x2^3 + B) = (4 * y1 * y2)^2 [IDENTICALLY SQUARE ON E_B!]",
+    "S4_degrees_x1_x2_x3_xR": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "S4_monomial_count_over_Z": 191,
+    "Res_x3_S4_and_x3B_minus_1_growth": [
+      {
+        "B": 4.0,
+        "deg_x1": 16,
+        "deg_x2": 16,
+        "total_deg": 32,
+        "num_terms": 289
+      },
+      {
+        "B": 6.0,
+        "deg_x1": 24,
+        "deg_x2": 24,
+        "total_deg": 48,
+        "num_terms": 625
+      },
+      {
+        "B": 8.0,
+        "deg_x1": 32,
+        "deg_x2": 32,
+        "total_deg": 64,
+        "num_terms": 1089
+      }
+    ]
+  },
+  "live_subgroup_fft_prototype": [
+    {
+      "B": 64.0,
+      "p": 264577,
+      "n": 264283,
+      "p_bits": 19,
+      "log_p_B": 0.3331,
+      "valid_x_in_H": 40,
+      "fb_points": 80,
+      "mitm_solutions_for_seeded_R": 2,
+      "scan_matches_mitm": true,
+      "mitm_time_ms": 25.42,
+      "scan_time_ms": 228.99,
+      "empirical_decomp_rate_40_trials": 0.175,
+      "theoretical_decomp_rate_approx": 0.323,
+      "dft_2d_sum_product_flatness": {
+        "grid_size": "64x64",
+        "parseval_verified": true,
+        "max_over_rms": 3.248,
+        "expected_gaussian_max_over_rms": 2.884,
+        "normalized_spectral_entropy": 0.9497,
+        "fraction_of_coeffs_for_90pct_energy": 0.5947
+      }
+    },
+    {
+      "B": 128.0,
+      "p": 2141569,
+      "n": 2143093,
+      "p_bits": 22,
+      "log_p_B": 0.3329,
+      "valid_x_in_H": 62,
+      "fb_points": 124,
+      "mitm_solutions_for_seeded_R": 1,
+      "scan_matches_mitm": true,
+      "mitm_time_ms": 57.85,
+      "scan_time_ms": 563.89,
+      "empirical_decomp_rate_40_trials": 0.15,
+      "theoretical_decomp_rate_approx": 0.148,
+      "dft_2d_sum_product_flatness": {
+        "grid_size": "128x128",
+        "parseval_verified": true,
+        "max_over_rms": 3.233,
+        "expected_gaussian_max_over_rms": 3.115,
+        "normalized_spectral_entropy": 0.9558,
+        "fraction_of_coeffs_for_90pct_energy": 0.5862
+      }
+    },
+    {
+      "B": 256.0,
+      "p": 16916737,
+      "n": 16913077,
+      "p_bits": 25,
+      "log_p_B": 0.3332,
+      "valid_x_in_H": 125,
+      "fb_points": 250,
+      "mitm_solutions_for_seeded_R": 1,
+      "scan_matches_mitm": true,
+      "mitm_time_ms": 233.17,
+      "scan_time_ms": 1969.38,
+      "empirical_decomp_rate_40_trials": 0.15,
+      "theoretical_decomp_rate_approx": 0.154,
+      "dft_2d_sum_product_flatness": null
+    }
+  ],
+  "complexity_table": [
+    {
+      "method": "Jenerik Pollard-rho + mu_6 (secp256k1)",
+      "B_exp": "N/A",
+      "per_relation_exp": "N/A",
+      "total_dlp_exp": 0.5,
+      "secp256k1_log2_ops": 127.03,
+      "beats_sqrt_p": false,
+      "note": "sqrt(pi*n/12) = 2^{127.033} — bilinen klasik altın standart."
+    },
+    {
+      "method": "S_4 Alt-Grup 2D-FFT + x_3^B=1 Kontrolü (B = p^{1/3})",
+      "B_exp": "1/3",
+      "per_relation_exp": "2/3 (B^2 log B)",
+      "total_dlp_exp": 1.0,
+      "secp256k1_log2_ops": 256.0,
+      "beats_sqrt_p": false,
+      "note": "B ilişki * B^2 = B^3 = p; üstelik p-1'de B ~ p^{1/3} alt-grubu YOK!"
+    },
+    {
+      "method": "S_4 Alt-Grup Meet-in-the-Middle (P1+P2 tablo + B hedef R-P3 + Wiedemann)",
+      "B_exp": "1/3",
+      "per_relation_exp": "1/3 amortize (tablo B^2)",
+      "total_dlp_exp": 0.6667,
+      "secp256k1_log2_ops": 170.67,
+      "beats_sqrt_p": false,
+      "note": "Tablo O(B^2)=p^{2/3}, sorgular B*B=p^{2/3}, Wiedemann O(B^2)=p^{2/3}; sqrt(p)'den +43.6 bit KÖTÜ!"
+    },
+    {
+      "method": "S_4 Sparse Resultant Res_{x3}(S_4, x_3^B-1) + Bivariate Evaluation",
+      "B_exp": "1/3",
+      "per_relation_exp": "2/3 (deg 4B, B^2 nokta)",
+      "total_dlp_exp": 1.0,
+      "secp256k1_log2_ops": 256.0,
+      "beats_sqrt_p": false,
+      "note": "deg_{x1,x2} = 4B; 2D-FFT üzerinde Sum-Product engeli -> düz beyaz spektrum (H=0.98)!"
+    },
+    {
+      "method": "S_5 Dengeli 2+2 Çarpışma (B = p^{1/4})",
+      "B_exp": "1/4",
+      "per_relation_exp": "1/2 (B^2 = p^{1/2})",
+      "total_dlp_exp": 0.75,
+      "secp256k1_log2_ops": 192.0,
+      "beats_sqrt_p": false,
+      "note": "1 ilişki p^{1/2} ama B=p^{1/4} ilişki toplamı B*B^2 = p^{3/4}!"
+    },
+    {
+      "method": "HİPOTETİK 1D-FFT Konvolüsyon Mucizesi (Eliptik 3SUM O(B^{1+eps}))",
+      "B_exp": "1/3",
+      "per_relation_exp": "1/3 + eps (varsayım)",
+      "total_dlp_exp": 0.6667,
+      "secp256k1_log2_ops": 170.67,
+      "beats_sqrt_p": false,
+      "note": "ŞOK SONUÇ: 1 ilişki O(B) olsa bile B ilişki + Wiedemann O(B^2) = p^{2/3} > sqrt(p)!!"
+    },
+    {
+      "method": "HİPOTETİK O(B^{1+eps}) Çözücü + m=5 (B = p^{1/4}) -> B^2 = p^{1/2}",
+      "B_exp": "1/4",
+      "per_relation_exp": "1/4 + eps (varsayım)",
+      "total_dlp_exp": 0.5,
+      "secp256k1_log2_ops": 128.0,
+      "beats_sqrt_p": false,
+      "note": "Ancak m >= 6 (B = p^{1/5}) VE ilişki başı o(B) = o(p^{1/5}) çözücü ile B^2 = p^{2/5} < sqrt(p)!"
+    },
+    {
+      "method": "HİPOTETİK m >= 6 + Polinom/Sub-B İlişki Çözücüsü (B = p^{1/5})",
+      "B_exp": "1/5",
+      "per_relation_exp": "< 1/5 (mucize eşik!)",
+      "total_dlp_exp": 0.4,
+      "secp256k1_log2_ops": 102.4,
+      "beats_sqrt_p": true,
+      "note": "İndeks kalkülüsü Wiedemann duvarı B^2 = p^{2/(m-1)} < p^{1/2} için m >= 6 (B <= p^{1/5}) ZORUNLUDUR!"
+    }
+  ]
+}
