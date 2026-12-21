@@ -1,5 +1,7 @@
 # `ecdlp-5-conservation-laws-and-pqc-isogeny` (Repo 11 — Dalga 3)
 
+[![CI](https://github.com/enessubass/ecdlp-5-conservation-laws-and-pqc-isogeny/actions/workflows/ci.yml/badge.svg)](https://github.com/enessubass/ecdlp-5-conservation-laws-and-pqc-isogeny/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/enessubass/ecdlp-5-conservation-laws-and-pqc-isogeny)](https://github.com/enessubass/ecdlp-5-conservation-laws-and-pqc-isogeny/releases/tag/v1.0.0) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 **Target Venues:** Journal of Cryptology / EUROCRYPT / PQCrypto  
 **Author:** Enes Subas (`enessubass@gmail.com`)  
 **Paper PDF:** [paper/paper.pdf](paper/paper.pdf)
